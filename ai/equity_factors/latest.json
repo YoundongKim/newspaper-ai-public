@@ -5,7 +5,7 @@
     "note": "원문 기사 전문을 내보내지 않고 수치·짧은 요약·출처 링크만 기록"
   },
   "report_date": "2026-11-29",
-  "as_of": "2026-11-29T03:06:00+09:00",
+  "as_of": "2026-11-29T03:02:34+09:00",
   "run_kind": "scheduled",
   "status": "no_new_session",
   "kr_trade_date": "2026-11-27",
@@ -14,8 +14,8 @@
   "scheduled_cutoff": "2026-11-29T03:00:00+09:00",
   "timing": {
     "research_start": "2026-11-29T02:58:13+09:00",
-    "research_as_of": "2026-11-29T03:06:00+09:00",
-    "us_snapshot_collected_at": "2026-11-29T03:06:00+09:00",
+    "research_as_of": "2026-11-29T03:02:34+09:00",
+    "us_snapshot_collected_at": "2026-11-29T03:02:34+09:00",
     "note": "Claude 예약(02:57) 실행. 11/27 미국 조기폐장 종가는 11/28 03:00 KST(채권 04:00 KST) 확정치를 사후 조사."
   },
   "market_calendar": {
@@ -40,7 +40,7 @@
   "us_current": {
     "session_date": "2026-11-28",
     "status": "weekend",
-    "as_of": "2026-11-29T03:06:00+09:00",
+    "as_of": "2026-11-29T03:02:34+09:00",
     "regular_session_close_kst": null,
     "attribution_boundary": "진행 중인 미국 정규장이 없다. 11/27 미국 조기폐장 종가는 11/27 KRX 마감 뒤 확정돼 11/30 국내장 신호로만 쓴다.",
     "calendar_source_ids": [
@@ -188,7 +188,7 @@
         "value": null,
         "unit": "percent",
         "session_date": "2026-11-27",
-        "observed_at": "2026-11-29T03:06:00+09:00",
+        "observed_at": "2026-11-29T03:02:34+09:00",
         "available_at": null,
         "status": "unavailable",
         "source_ids": [],
@@ -200,7 +200,7 @@
         "value": null,
         "unit": "percent",
         "session_date": "2026-11-27",
-        "observed_at": "2026-11-29T03:06:00+09:00",
+        "observed_at": "2026-11-29T03:02:34+09:00",
         "available_at": null,
         "status": "unavailable",
         "source_ids": [],
@@ -212,7 +212,7 @@
         "value": null,
         "unit": "percent",
         "session_date": "2026-11-27",
-        "observed_at": "2026-11-29T03:06:00+09:00",
+        "observed_at": "2026-11-29T03:02:34+09:00",
         "available_at": null,
         "status": "unavailable",
         "source_ids": [],
@@ -378,7 +378,7 @@
       "value": null,
       "unit": "KRW_per_USD",
       "session_date": "2026-11-27",
-      "observed_at": "2026-11-29T03:06:00+09:00",
+      "observed_at": "2026-11-29T03:02:34+09:00",
       "available_at": null,
       "status": "unavailable",
       "source_ids": [],
@@ -390,7 +390,7 @@
       "value": null,
       "unit": "index",
       "session_date": "2026-11-27",
-      "observed_at": "2026-11-29T03:06:00+09:00",
+      "observed_at": "2026-11-29T03:02:34+09:00",
       "available_at": null,
       "status": "unavailable",
       "source_ids": [],
