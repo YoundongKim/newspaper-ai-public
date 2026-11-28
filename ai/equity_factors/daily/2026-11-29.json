@@ -1,0 +1,595 @@
+{
+  "schema_version": "1.0",
+  "copyright_policy": {
+    "full_article_text_exported": false,
+    "note": "원문 기사 전문을 내보내지 않고 수치·짧은 요약·출처 링크만 기록"
+  },
+  "report_date": "2026-11-29",
+  "as_of": "2026-11-29T03:02:34+09:00",
+  "run_kind": "scheduled",
+  "status": "no_new_session",
+  "kr_trade_date": "2026-11-27",
+  "us_previous_completed_trade_date": "2026-11-25",
+  "is_new_kr_session": false,
+  "scheduled_cutoff": "2026-11-29T03:00:00+09:00",
+  "timing": {
+    "research_start": "2026-11-29T02:58:13+09:00",
+    "research_as_of": "2026-11-29T03:02:34+09:00",
+    "us_snapshot_collected_at": "2026-11-29T03:02:34+09:00",
+    "note": "Claude 예약(02:57) 실행. 11/27 미국 조기폐장 종가는 11/28 03:00 KST(채권 04:00 KST) 확정치를 사후 조사."
+  },
+  "market_calendar": {
+    "kr_status": "weekend",
+    "kr_last_regular_open": "2026-11-27T09:00:00+09:00",
+    "kr_last_regular_close": "2026-11-27T15:30:00+09:00",
+    "kr_next_regular_open": "2026-11-30T09:00:00+09:00",
+    "us_latest_regular_open": "2026-11-27T23:30:00+09:00",
+    "us_latest_regular_close": "2026-11-28T03:00:00+09:00",
+    "us_status_at_as_of": "weekend",
+    "us_next_regular_open": "2026-11-30T23:30:00+09:00",
+    "us_early_close": true,
+    "us_eastern_offset": "-05:00",
+    "us_dst": false,
+    "us_equity_holiday": false,
+    "source_ids": [
+      "US_CALENDAR_NYSE",
+      "US27_STOCKTITAN"
+    ]
+  },
+  "summary": "11월 29일은 일요일이라 새 KRX 정규장 표본이 없다(최신 국내 거래일 11월 27일 유지). 국내 마감 뒤 끝난 11월 27일 미국 조기폐장 세션은 SOX +4.69%(9186.71), 나스닥 +2.31%, S&P500 +1.60%로 마감했고 MU +7.60%, AMD +4.56%, AVGO +3.82%, NVDA +0.80%로 메모리가 엔비디아보다 훨씬 강했다. 미 10년물은 4.94%(+9bp), 12월 인상 확률 97.4%(단일 출처). 국내에서는 11월 30일 금융위 긴급 점검회의에서 증안펀드 가동 방안이 논의될 예정이며 씨티는 20조~40조원 확대 가능성을 제시했다. 이는 모두 11월 30일 국내장 신호이며 11월 27일 국내장의 원인이 아니다. 주말 중 양사의 회사 확정 HBM·실적·주문 발표는 확인되지 않았다.",
+  "us_current": {
+    "session_date": "2026-11-28",
+    "status": "weekend",
+    "as_of": "2026-11-29T03:02:34+09:00",
+    "regular_session_close_kst": null,
+    "attribution_boundary": "진행 중인 미국 정규장이 없다. 11/27 미국 조기폐장 종가는 11/27 KRX 마감 뒤 확정돼 11/30 국내장 신호로만 쓴다.",
+    "calendar_source_ids": [
+      "US_CALENDAR_NYSE"
+    ],
+    "metrics": []
+  },
+  "us_latest_completed_after_kr": {
+    "session_date": "2026-11-27",
+    "status": "closed_early",
+    "regular_session_close_kst": "2026-11-28T03:00:00+09:00",
+    "role": "next_kr_signal_only",
+    "metrics": [
+      {
+        "id": "US_SP500_RETURN",
+        "value": 1.6,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US27_MEGA",
+          "US27_DDAILY",
+          "US27_CAPP"
+        ],
+        "predetermined": false,
+        "level": 7297.49
+      },
+      {
+        "id": "US_NASDAQ_RETURN",
+        "value": 2.31,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US27_MEGA",
+          "US27_DDAILY",
+          "US27_CAPP"
+        ],
+        "predetermined": false,
+        "level": 24129.5
+      },
+      {
+        "id": "US_DOW_RETURN",
+        "value": 1.18,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US27_MEGA",
+          "US27_DDAILY",
+          "US27_CAPP"
+        ],
+        "predetermined": false,
+        "level": 50774.94
+      },
+      {
+        "id": "US_SOX_RETURN",
+        "value": 4.69,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US27_MEGA",
+          "US27_CAPP",
+          "KR28_VLSI"
+        ],
+        "predetermined": false,
+        "level": 9186.71,
+        "note": "디지털데일리는 +4.7%로 반올림"
+      },
+      {
+        "id": "US_NVDA_RETURN",
+        "value": 0.8,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US27_STOCKTITAN",
+          "US27_MEGA",
+          "US27_CAPP"
+        ],
+        "predetermined": false,
+        "price_usd": 150.49,
+        "note": "StockTitan: 주간 월요일 종가 165.05달러 대비 약 -8.8%"
+      },
+      {
+        "id": "US_MU_RETURN",
+        "value": 7.6,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US27_STOCKTITAN",
+          "US27_MEGA",
+          "US27_CAPP"
+        ],
+        "predetermined": false,
+        "price_usd": 646.95
+      },
+      {
+        "id": "US_AMD_RETURN",
+        "value": 4.56,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US27_MEGA",
+          "US27_CAPP"
+        ],
+        "predetermined": false,
+        "price_usd": 424.54
+      },
+      {
+        "id": "US_AVGO_RETURN",
+        "value": 3.82,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US27_MEGA",
+          "US27_CAPP",
+          "US27_DDAILY"
+        ],
+        "predetermined": false,
+        "price_usd": 312.34
+      },
+      {
+        "id": "US_TSM_ADR_RETURN",
+        "value": null,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-29T03:02:34+09:00",
+        "available_at": null,
+        "status": "unavailable",
+        "source_ids": [],
+        "predetermined": false,
+        "missing_reason": "공개 출처에서 11/27 TSM ADR 종가를 확보하지 못함"
+      },
+      {
+        "id": "US_EWY_RETURN",
+        "value": null,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-29T03:02:34+09:00",
+        "available_at": null,
+        "status": "unavailable",
+        "source_ids": [],
+        "predetermined": false,
+        "missing_reason": "공개 출처에서 11/27 EWY 종가를 확보하지 못함"
+      },
+      {
+        "id": "US_SKHY_ADR_RETURN",
+        "value": null,
+        "unit": "percent",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-29T03:02:34+09:00",
+        "available_at": null,
+        "status": "unavailable",
+        "source_ids": [],
+        "predetermined": false,
+        "missing_reason": "SK하이닉스 ADR 종가 미확보"
+      },
+      {
+        "id": "US_VIX_CLOSE",
+        "value": 23.81,
+        "unit": "index",
+        "session_date": "2026-11-27",
+        "observed_at": "2026-11-28T03:00:00+09:00",
+        "available_at": "2026-11-28T03:00:00+09:00",
+        "status": "final_after_kr_close_single_source",
+        "source_ids": [
+          "US27_CAPP"
+        ],
+        "predetermined": false,
+        "change_pct": -15.84
+      }
+    ]
+  },
+  "market_context": [
+    {
+      "id": "US_SOX_RETURN",
+      "value": 4.69,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_CAPP",
+        "KR28_VLSI"
+      ],
+      "predetermined": false,
+      "level": 9186.71
+    },
+    {
+      "id": "US_NASDAQ_RETURN",
+      "value": 2.31,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_DDAILY",
+        "US27_CAPP"
+      ],
+      "predetermined": false,
+      "level": 24129.5
+    },
+    {
+      "id": "US_SP500_RETURN",
+      "value": 1.6,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_DDAILY",
+        "US27_CAPP"
+      ],
+      "predetermined": false,
+      "level": 7297.49
+    },
+    {
+      "id": "US_10Y_TREASURY",
+      "value": 4.94,
+      "unit": "percent_yield",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T04:00:00+09:00",
+      "available_at": "2026-11-28T04:00:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US27_CAPP",
+        "US27_MEGA"
+      ],
+      "predetermined": false,
+      "change_bp": 9,
+      "note": "채권 14:00 ET 조기 마감. 메가경제 4.933%, CappNotes 4.94%(+9bp). 전일 대비 bp는 CappNotes 단일"
+    },
+    {
+      "id": "US_2Y_TREASURY",
+      "value": 4.69,
+      "unit": "percent_yield",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T04:00:00+09:00",
+      "available_at": "2026-11-28T04:00:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US27_CAPP",
+        "US27_MEGA"
+      ],
+      "predetermined": false,
+      "note": "메가경제 약 4.70%"
+    },
+    {
+      "id": "US_VIX_CLOSE",
+      "value": 23.81,
+      "unit": "index",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final_after_kr_close_single_source",
+      "source_ids": [
+        "US27_CAPP"
+      ],
+      "predetermined": false,
+      "change_pct": -15.84
+    },
+    {
+      "id": "WTI_FRONT_FUTURE_CLOSE",
+      "value": 83.08,
+      "unit": "USD_per_barrel",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US27_DDAILY",
+        "US27_CAPP"
+      ],
+      "predetermined": false,
+      "change_pct": -0.72,
+      "note": "1월물, 11/25 정산가 대비. 브렌트 1월물 95.44달러는 일치하나 등락 방향이 매체 간 불일치(-1.2% vs +0.88%)"
+    },
+    {
+      "id": "DXY",
+      "value": 104.04,
+      "unit": "index",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final_after_kr_close_single_source",
+      "source_ids": [
+        "US27_CAPP"
+      ],
+      "predetermined": false,
+      "change_pct": 0.36
+    },
+    {
+      "id": "FED_DEC_HIKE_PROB",
+      "value": 97.4,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "reported_single_source",
+      "source_ids": [
+        "US27_CAPP"
+      ],
+      "predetermined": false,
+      "note": "CME FedWatch 12월 인상 확률(CappNotes 인용). FOMC 12/8~9"
+    },
+    {
+      "id": "USDKRW_NIGHT_CLOSE",
+      "value": null,
+      "unit": "KRW_per_USD",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-29T03:02:34+09:00",
+      "available_at": null,
+      "status": "unavailable",
+      "source_ids": [],
+      "predetermined": false,
+      "missing_reason": "11/28 새벽 서울 외환 야간거래 종가 원자료를 확보하지 못함"
+    },
+    {
+      "id": "KOSPI200_NIGHT_FUTURES_CLOSE",
+      "value": null,
+      "unit": "index",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-29T03:02:34+09:00",
+      "available_at": null,
+      "status": "unavailable",
+      "source_ids": [],
+      "predetermined": false,
+      "missing_reason": "코스피200 야간선물 종가 미확보"
+    }
+  ],
+  "equities": [],
+  "cross_stock_comparison": "새 KRX 세션이 없어 11월 27일 두 종목 기록은 수정하지 않았다. 미국장에서 MU(+7.60%)가 NVDA(+0.80%)를 크게 앞서 메모리 노출이 큰 하이닉스에 더 직접적인 신호일 수 있지만, 11/27 외국인 순매수는 삼성(4424억)이 하이닉스(3783억)보다 많았고 증안펀드 기대는 두 종목 공통 요인이다. 11/30 시초가·종가·종목별 수급으로 하이닉스 우위가 이어지는지 확인해야 한다. 미국 메모리 강세와 같은 주 NAND 계약가 하락 전망이 공존하는 점은 반례 후보다.",
+  "next_kr_signals": [
+    {
+      "factor_id": "F01_US_SEMI",
+      "direction": "positive",
+      "relation": "background",
+      "confidence": "high",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-11-28T03:00:00+09:00",
+      "new_or_repeated": "신규 확정(11/28 리포트의 11:01 ET 장중치 MU +5.57%·NVDA -1.28%보다 메모리 강세 확대, 엔비디아는 플러스 전환)",
+      "reason": "11/27 미국 조기폐장(13:00 ET) 종가: SOX +4.69%(9186.71), MU +7.60%, AMD +4.56%, AVGO +3.82%, NVDA +0.80%, 나스닥 +2.31%. 메모리·스토리지(샌디스크 약 +16%)가 반등을 주도했다. 11/27 KRX 마감 뒤 확정돼 11/30 국내장 신호다.",
+      "counterevidence": "거래량이 적은 단축 세션이었다. 국내는 11/27 이미 삼성 +4.55%, 하이닉스 +5.41%로 먼저 올라 일부를 선반영했을 수 있다. 엔비디아는 장 대부분 약세였고 TSM ADR·EWY·하이닉스 ADR 종가는 미확보다.",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_CAPP",
+        "US27_STOCKTITAN",
+        "US27_DDAILY"
+      ]
+    },
+    {
+      "factor_id": "F12_POLICY",
+      "direction": "positive",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "reported_interpretation",
+      "event_window": "after_kr_close",
+      "event_at": "2026-11-28T15:00:00+09:00",
+      "new_or_repeated": "지속(11/27 1순위 후보의 후속 일정)",
+      "reason": "금융위가 11/30(월) 금감원·5대 금융지주·산업은행 회장과 긴급 시장안정 점검회의를 열고 증안펀드 가동 방안을 논의할 예정(뉴스웍스). 씨티는 약정 10조7600억원이 20조~40조원으로 확대될 수 있고 12월 초 발표, 기존 약정 1~2조원은 이르면 12월 투입 가능하다고 봤다(연합뉴스 전재).",
+      "counterevidence": "추가 약정 확정에는 1~2개월이 걸린다는 같은 보고서의 전망이 있다. 11/27 급반등이 정책 기대를 이미 반영했을 수 있고, 조사 시점(일요일 03시)에는 11/29 투자관리위 결과가 나오지 않았다. 규모·집행 시기는 미확정이다.",
+      "source_ids": [
+        "KR28_NEWSWORKS",
+        "KR27_CITI_SUPPLE"
+      ]
+    },
+    {
+      "factor_id": "F03_RATES",
+      "direction": "negative",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-11-28T04:00:00+09:00",
+      "new_or_repeated": "지속",
+      "reason": "미 10년물 4.94%(+9bp), 2년물 4.69%. CME FedWatch 12월 인상 확률 97.4%(CappNotes). 11월 고용 12/4, FOMC 12/8~9.",
+      "counterevidence": "미국 주식은 금리 상승에도 주간 S&P500 +5.6%로 크게 올랐다. 인상 확률은 단일 출처다.",
+      "source_ids": [
+        "US27_CAPP",
+        "US27_MEGA",
+        "US27_DDAILY"
+      ]
+    },
+    {
+      "factor_id": "F02_GLOBAL_RISK",
+      "direction": "positive",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-11-28T03:00:00+09:00",
+      "new_or_repeated": "신규 확정",
+      "reason": "VIX 23.81(-15.84%), S&P500 주간 +5.6%(2025년 4월 이후 최대), 다우 주간 최대폭(2022년 10월 이후). WTI 1월물 83.08달러(-0.72%).",
+      "counterevidence": "VIX는 단일 출처다. 브렌트 등락 방향과 유가 주간 방향이 매체마다 다르다. 중동(후티·호르무즈) 위험은 해소되지 않았다.",
+      "source_ids": [
+        "US27_CAPP",
+        "US27_MEGA",
+        "US27_DDAILY"
+      ]
+    },
+    {
+      "factor_id": "F07_MEMORY_CYCLE",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "low",
+      "evidence_type": "reported_interpretation",
+      "event_window": "before_kr_open",
+      "event_at": null,
+      "new_or_repeated": "반복(11/25 보도 재확인)",
+      "reason": "미국 메모리주는 급등했지만 같은 주 보도된 트렌드포스(중국 클라우드 2027 주문 축소, NAND 현물 10월 중순 이후 약 -20%)와 BofA(2027년 1분기 범용 NAND 계약가 -5~10%, DRAM 4분기 +8%·1분기 +5%) 전망은 NAND 약세·DRAM 강세가 갈린다.",
+      "counterevidence": "11/25 보도를 VLSI가 재인용한 것으로 11/27 국내장 전에 이미 공개된 정보다. 새 가격 관측이 아니다.",
+      "source_ids": [
+        "KR28_VLSI"
+      ]
+    }
+  ],
+  "research_coverage": {
+    "F01_US_SEMI": "11/27 조기폐장 종가 SOX·NVDA·MU·AMD·AVGO 확인. TSM ADR·EWY·하이닉스 ADR 미확보.",
+    "F02_GLOBAL_RISK": "S&P500·나스닥·다우 종가와 주간 등락, VIX(단일), WTI·브렌트 확인.",
+    "F03_RATES": "미 2년·10년물, FedWatch 12월 인상 확률(단일) 확인. 다음 주 고용·FOMC 일정 확인.",
+    "F04_FX": "서울 야간 원달러 종가 미확보. DXY 104.04(단일).",
+    "F05_FOREIGN_FLOW": "새 KRX 세션 없음. 11/27 종목별 수급(삼성 4424억·하이닉스 3783억)은 VLSI 재인용으로 기존 값과 일치.",
+    "F06_INSTITUTION_FLOW": "새 KRX 세션 없음.",
+    "F07_MEMORY_CYCLE": "주말 신규 공식 계약가 발표 미확보. 11/25 트렌드포스·BofA 전망 재인용만 확인.",
+    "F08_HBM_EXECUTION": "주말 신규 회사 확정 HBM 인증·양산 발표 미확보.",
+    "F09_AI_CAPEX": "하이퍼스케일러 CAPEX 공식 변경 없음.",
+    "F10_EARNINGS": "양사 신규 실적·가이던스 없음.",
+    "F11_SUPPLY_CAPEX": "하이닉스 3D D램 장기 로드맵 보도(TradingKey 재인용)만 확인, 당일 신규 공시 없음.",
+    "F12_POLICY": "11/30 금융위 긴급회의 일정, 씨티 증안펀드 20~40조 확대 전망 확인. 11/29 투자관리위 결과는 조사 시점 미발표.",
+    "F13_CORPORATE": "VLSI가 11/27을 하이닉스 3분기 배당락일로 기재(공시 원문 미확인). S&P 엔비디아 CreditWatch negative(11/25)·젠슨 황 12/3 상원 청문회 일정 보도.",
+    "F14_POSITIONING": "미국 저가매수 해석 확인. 국내 포지셔닝 신규 자료 없음.",
+    "F15_NON_MEMORY": "신규 독립 촉매 없음."
+  },
+  "shorts_candidates": [
+    {
+      "hook": "블랙프라이데이 미국장, 마이크론 +7.6%인데 엔비디아는 +0.8%뿐이었습니다.",
+      "why_surprising": "AI 반도체 반등의 주인공이 엔비디아가 아니라 메모리였다. 같은 주 NAND 계약가 하락 전망(BofA 1분기 -5~10%)이 나왔는데도 메모리·스토리지(샌디스크 약 +16%)가 가장 많이 올랐다.",
+      "verified_facts": "11/27 미국 조기폐장 종가: SOX +4.69%(9186.71), MU +7.60%(646.95달러), AMD +4.56%, AVGO +3.82%, NVDA +0.80%(150.49달러). 국내는 그보다 먼저 11/27 삼성 +4.55%, 하이닉스 +5.41%로 마감.",
+      "caveat": "거래량이 적은 단축 세션 하루치다. 국내가 먼저 올라 선반영됐을 수 있고, 메모리 강세가 양사 주문·가격 변화로 확인된 것은 아니다.",
+      "next_check": "11/30 KRX 하이닉스 vs 삼성 수익률 차이와 종목별 외국인 수급, 12월 초 DRAM 고정가 발표.",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_CAPP",
+        "US27_STOCKTITAN",
+        "KR28_VLSI"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "US27_MEGA",
+      "publisher": "메가경제",
+      "title": "뉴욕증시, 블프 저가매수에 일제히 반등…나스닥 2.31%·필라델피아 반도체 4.69% 급등",
+      "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065572874083005",
+      "published_at": "2026-11-28T09:27:45+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US27_DDAILY",
+      "publisher": "디지털데일리",
+      "title": "美 증시, AI·반도체주 저가 매수에 반등…마이크론·마벨 7%대 급등",
+      "url": "https://www.ddaily.co.kr/page/view/2026112806262514799",
+      "published_at": "2026-11-28T06:26:40+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US27_CAPP",
+      "publisher": "CappNotes (Substack)",
+      "title": "Closing Look — Friday, November 27, 2026",
+      "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
+      "published_at": null,
+      "source_type": "market_recap_ai_assisted"
+    },
+    {
+      "id": "US27_STOCKTITAN",
+      "publisher": "Stock Titan",
+      "title": "Stock Market Today, November 27, 2026: Stocks Close Higher in a Short Black Friday Session",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026",
+      "published_at": "2026-11-28T05:08:00+09:00",
+      "source_type": "market_recap"
+    },
+    {
+      "id": "KR28_VLSI",
+      "publisher": "VLSI Korea",
+      "title": "코스피 4.34% 상승 4,915.68 마감, 삼성전자 4.55%·SK하이닉스 5.41% 상승 — 미국 SOX 4.69% 상승",
+      "url": "https://www.vlsi.kr/ko/daily-silicon-2026-11-28-ko/",
+      "published_at": "2026-11-28T10:32:00+09:00",
+      "source_type": "secondary_digest"
+    },
+    {
+      "id": "KR28_NEWSWORKS",
+      "publisher": "뉴스웍스",
+      "title": "다음주 증안펀드 가동 윤곽…'잠재성장률 추정치'도 발표돼",
+      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904797",
+      "published_at": "2026-11-28T15:00:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR27_CITI_SUPPLE",
+      "publisher": "서플(연합뉴스 전재)",
+      "title": "씨티 \"증안펀드 20∼40조 확대 가능…이르면 12월 1∼2조 투입\" · 주요 내용은?",
+      "url": "https://supple.kr/news/cmwyolfvfenb4kwp8gfe42jf3",
+      "published_at": "2026-11-27T16:50:05+09:00",
+      "source_type": "news_reporting_republished"
+    },
+    {
+      "id": "US_CALENDAR_NYSE",
+      "publisher": "NYSE",
+      "title": "Holidays & Trading Hours",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "published_at": null,
+      "source_type": "exchange_calendar"
+    }
+  ],
+  "limitations": [
+    "11월 29일은 일요일이라 새 KRX 정규장 가격·거래량·종목별 수급이 없다. equities=[]로 기록해 11월 27일을 중복 표본으로 세지 않았다.",
+    "미국 11월 27일 종가는 11월 27일 KRX 마감 뒤 확정됐다. 이미 끝난 국내장의 원인이나 선행 수치로 쓰지 않았다.",
+    "TSM ADR, EWY, SK하이닉스 ADR, 서울 야간 원달러 종가, 코스피200 야간선물은 확보하지 못했다. VIX·DXY·FedWatch 확률은 CappNotes(AI 보조 요약) 단일 출처다.",
+    "브렌트 1월물 95.44달러는 일치하나 등락 방향(-1.2% vs +0.88%)과 유가 주간 방향이 매체마다 다르다. 11/29 OPEC 회의 결과는 조사 시점에 확인하지 못했다.",
+    "11/29 증안펀드 투자관리위 결과는 조사 시점(일요일 03시)에 발표되지 않았다. 씨티 전망은 연합뉴스 전재본(서플)으로 확인했고 원보고서는 열람하지 않았다.",
+    "VLSI가 11/27을 하이닉스 3분기 배당락일로 기재했으나 공시 원문은 확인하지 못해 11/27 기록은 수정하지 않았다.",
+    "요인 선정 빈도는 설명력·인과·예측력이 아니다. 누적 국내 거래일 표본이 작다."
+  ]
+}
