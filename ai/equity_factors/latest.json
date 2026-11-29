@@ -4,22 +4,22 @@
     "full_article_text_exported": false,
     "note": "원문 기사 전문을 내보내지 않고 수치·짧은 요약·출처 링크만 기록"
   },
-  "report_date": "2026-11-29",
-  "as_of": "2026-11-29T03:02:34+09:00",
+  "report_date": "2026-11-30",
+  "as_of": "2026-11-30T03:06:00+09:00",
   "run_kind": "scheduled",
   "status": "no_new_session",
   "kr_trade_date": "2026-11-27",
   "us_previous_completed_trade_date": "2026-11-25",
   "is_new_kr_session": false,
-  "scheduled_cutoff": "2026-11-29T03:00:00+09:00",
+  "scheduled_cutoff": "2026-11-30T03:00:00+09:00",
   "timing": {
-    "research_start": "2026-11-29T02:58:13+09:00",
-    "research_as_of": "2026-11-29T03:02:34+09:00",
-    "us_snapshot_collected_at": "2026-11-29T03:02:34+09:00",
-    "note": "Claude 예약(02:57) 실행. 11/27 미국 조기폐장 종가는 11/28 03:00 KST(채권 04:00 KST) 확정치를 사후 조사."
+    "research_start": "2026-11-30T02:58:42+09:00",
+    "research_as_of": "2026-11-30T03:06:00+09:00",
+    "us_snapshot_collected_at": "2026-11-30T03:06:00+09:00",
+    "note": "Claude 예약(02:57) 실행. 월요일 03시 기준 직전 완료 KRX 정규장은 여전히 11/27(금). 새 미국 세션도 없다(11/27 조기폐장 이후 주말). 주말(11/28~11/29) 새 소식만 추가."
   },
   "market_calendar": {
-    "kr_status": "weekend",
+    "kr_status": "pre_open_monday",
     "kr_last_regular_open": "2026-11-27T09:00:00+09:00",
     "kr_last_regular_close": "2026-11-27T15:30:00+09:00",
     "kr_next_regular_open": "2026-11-30T09:00:00+09:00",
@@ -36,13 +36,13 @@
       "US27_STOCKTITAN"
     ]
   },
-  "summary": "11월 29일은 일요일이라 새 KRX 정규장 표본이 없다(최신 국내 거래일 11월 27일 유지). 국내 마감 뒤 끝난 11월 27일 미국 조기폐장 세션은 SOX +4.69%(9186.71), 나스닥 +2.31%, S&P500 +1.60%로 마감했고 MU +7.60%, AMD +4.56%, AVGO +3.82%, NVDA +0.80%로 메모리가 엔비디아보다 훨씬 강했다. 미 10년물은 4.94%(+9bp), 12월 인상 확률 97.4%(단일 출처). 국내에서는 11월 30일 금융위 긴급 점검회의에서 증안펀드 가동 방안이 논의될 예정이며 씨티는 20조~40조원 확대 가능성을 제시했다. 이는 모두 11월 30일 국내장 신호이며 11월 27일 국내장의 원인이 아니다. 주말 중 양사의 회사 확정 HBM·실적·주문 발표는 확인되지 않았다.",
+  "summary": "11월 30일(월) 03시 기준 새 KRX 정규장은 없다(최신 국내 거래일 11월 27일 유지, 누적 14거래일). 새 미국 세션도 없어 11/27 조기폐장 종가(SOX +4.69%, MU +7.60%, NVDA +0.80%)가 여전히 11/30 국내장의 최신 미국 신호다. 주말 새 소식은 정책 쪽이다. 11월 29일 오후 한국증권금융 투자관리위원회가 기존 약정 10조7600억원의 증안펀드 자금 납입(캐피털콜)을 결정했다고 보도됐고(헤럴드경제), 20조원대 확대와 가동 기준(코스피 1500선) 재검토는 미정이다. 11월 30일 금융위 긴급 점검회의가 이어진다. SK하이닉스 3분기 주당 2만원 배당(기준일 11/30, 배당락 11/27)은 서울경제로 확인됐다. 양사의 회사 확정 HBM·실적·주문 발표는 주말에 확인되지 않았다. 모두 11월 30일 국내장 확인 신호이며 11월 27일 국내장의 원인이 아니다.",
   "us_current": {
-    "session_date": "2026-11-28",
+    "session_date": "2026-11-30",
     "status": "weekend",
-    "as_of": "2026-11-29T03:02:34+09:00",
-    "regular_session_close_kst": null,
-    "attribution_boundary": "진행 중인 미국 정규장이 없다. 11/27 미국 조기폐장 종가는 11/27 KRX 마감 뒤 확정돼 11/30 국내장 신호로만 쓴다.",
+    "as_of": "2026-11-30T03:06:00+09:00",
+    "regular_session_close_kst": "2026-12-01T06:00:00+09:00",
+    "attribution_boundary": "조사 시점 미국은 일요일(ET 13시대)이라 진행 중인 정규장이 없다. 11/30 미국 정규장은 KST 11/30 23:30 개장, 12/1 06:00 마감 예정이며 11/30 국내장 이후 정보다.",
     "calendar_source_ids": [
       "US_CALENDAR_NYSE"
     ],
@@ -399,7 +399,7 @@
     }
   ],
   "equities": [],
-  "cross_stock_comparison": "새 KRX 세션이 없어 11월 27일 두 종목 기록은 수정하지 않았다. 미국장에서 MU(+7.60%)가 NVDA(+0.80%)를 크게 앞서 메모리 노출이 큰 하이닉스에 더 직접적인 신호일 수 있지만, 11/27 외국인 순매수는 삼성(4424억)이 하이닉스(3783억)보다 많았고 증안펀드 기대는 두 종목 공통 요인이다. 11/30 시초가·종가·종목별 수급으로 하이닉스 우위가 이어지는지 확인해야 한다. 미국 메모리 강세와 같은 주 NAND 계약가 하락 전망이 공존하는 점은 반례 후보다.",
+  "cross_stock_comparison": "새 KRX 세션이 없어 11월 27일 두 종목 기록은 그대로다. 주간(11/23~27) 기준 삼성전자 +0.9%, SK하이닉스 +2.3%로 하이닉스가 앞섰고(VLSI 주간), 11/27 미국에서도 MU(+7.60%)가 NVDA(+0.80%)를 크게 앞섰다. 반면 11/27 외국인 순매수는 삼성(4424억)이 하이닉스(3783억)보다 많았다. 증안펀드 납입 결정은 두 종목 공통 신호이고, 하이닉스는 11/30 배당 기준일이 겹친다. 11/30 시초가 갭과 종목별 수급으로 차이를 확인해야 한다.",
   "next_kr_signals": [
     {
       "factor_id": "F01_US_SEMI",
@@ -409,7 +409,7 @@
       "evidence_type": "observed",
       "event_window": "after_kr_close",
       "event_at": "2026-11-28T03:00:00+09:00",
-      "new_or_repeated": "신규 확정(11/28 리포트의 11:01 ET 장중치 MU +5.57%·NVDA -1.28%보다 메모리 강세 확대, 엔비디아는 플러스 전환)",
+      "new_or_repeated": "반복(11/29 리포트와 동일한 11/27 미국 종가, 이후 새 미국 세션 없음)",
       "reason": "11/27 미국 조기폐장(13:00 ET) 종가: SOX +4.69%(9186.71), MU +7.60%, AMD +4.56%, AVGO +3.82%, NVDA +0.80%, 나스닥 +2.31%. 메모리·스토리지(샌디스크 약 +16%)가 반등을 주도했다. 11/27 KRX 마감 뒤 확정돼 11/30 국내장 신호다.",
       "counterevidence": "거래량이 적은 단축 세션이었다. 국내는 11/27 이미 삼성 +4.55%, 하이닉스 +5.41%로 먼저 올라 일부를 선반영했을 수 있다. 엔비디아는 장 대부분 약세였고 TSM ADR·EWY·하이닉스 ADR 종가는 미확보다.",
       "source_ids": [
@@ -426,11 +426,12 @@
       "confidence": "medium",
       "evidence_type": "reported_interpretation",
       "event_window": "after_kr_close",
-      "event_at": "2026-11-28T15:00:00+09:00",
-      "new_or_repeated": "지속(11/27 1순위 후보의 후속 일정)",
-      "reason": "금융위가 11/30(월) 금감원·5대 금융지주·산업은행 회장과 긴급 시장안정 점검회의를 열고 증안펀드 가동 방안을 논의할 예정(뉴스웍스). 씨티는 약정 10조7600억원이 20조~40조원으로 확대될 수 있고 12월 초 발표, 기존 약정 1~2조원은 이르면 12월 투입 가능하다고 봤다(연합뉴스 전재).",
-      "counterevidence": "추가 약정 확정에는 1~2개월이 걸린다는 같은 보고서의 전망이 있다. 11/27 급반등이 정책 기대를 이미 반영했을 수 있고, 조사 시점(일요일 03시)에는 11/29 투자관리위 결과가 나오지 않았다. 규모·집행 시기는 미확정이다.",
+      "event_at": "2026-11-29T19:44:57+09:00",
+      "new_or_repeated": "신규 진전(11/29 투자관리위 납입 결정 보도)",
+      "reason": "11/29 오후 한국증권금융 투자관리위원회가 기존 약정 10조7600억원 자금 납입(캐피털콜)을 결정했다고 헤럴드경제가 전했다. 5대 금융지주 약정(4조7000억원) 최대 2배 확대·전체 20조원대 관측과 가동 기준(2020년 코스피 1500선) 재검토는 미정. 11/30 금융위 주재 긴급 점검회의가 예정돼 있다. 시가총액 비중이 큰 두 종목에 공통으로 작용할 수 있는 11/30 국내장 신호다.",
+      "counterevidence": "'전해졌다' 형식의 보도로 공식 보도자료는 확인하지 못했다. 실제 매수 시점·규모·종목 배분은 미정이고, 과거 증안펀드는 주가 반등보다 하단 지지 효과가 거론돼 왔다. 금융지주는 자본비율 부담으로 위험가중치 완화를 요구 중이다. 기대가 11/27 국내장(코스피 +4.34%)에 이미 반영됐을 수 있다.",
       "source_ids": [
+        "KR29_HERALD_FUND",
         "KR28_NEWSWORKS",
         "KR27_CITI_SUPPLE"
       ]
@@ -443,7 +444,7 @@
       "evidence_type": "observed",
       "event_window": "after_kr_close",
       "event_at": "2026-11-28T04:00:00+09:00",
-      "new_or_repeated": "지속",
+      "new_or_repeated": "반복(11/29 리포트와 동일한 11/27 미국 종가, 이후 새 미국 세션 없음)",
       "reason": "미 10년물 4.94%(+9bp), 2년물 4.69%. CME FedWatch 12월 인상 확률 97.4%(CappNotes). 11월 고용 12/4, FOMC 12/8~9.",
       "counterevidence": "미국 주식은 금리 상승에도 주간 S&P500 +5.6%로 크게 올랐다. 인상 확률은 단일 출처다.",
       "source_ids": [
@@ -460,7 +461,7 @@
       "evidence_type": "observed",
       "event_window": "after_kr_close",
       "event_at": "2026-11-28T03:00:00+09:00",
-      "new_or_repeated": "신규 확정",
+      "new_or_repeated": "반복(11/29 리포트와 동일한 11/27 미국 종가, 이후 새 미국 세션 없음)",
       "reason": "VIX 23.81(-15.84%), S&P500 주간 +5.6%(2025년 4월 이후 최대), 다우 주간 최대폭(2022년 10월 이후). WTI 1월물 83.08달러(-0.72%).",
       "counterevidence": "VIX는 단일 출처다. 브렌트 등락 방향과 유가 주간 방향이 매체마다 다르다. 중동(후티·호르무즈) 위험은 해소되지 않았다.",
       "source_ids": [
@@ -477,46 +478,78 @@
       "evidence_type": "reported_interpretation",
       "event_window": "before_kr_open",
       "event_at": null,
-      "new_or_repeated": "반복(11/25 보도 재확인)",
+      "new_or_repeated": "반복",
       "reason": "미국 메모리주는 급등했지만 같은 주 보도된 트렌드포스(중국 클라우드 2027 주문 축소, NAND 현물 10월 중순 이후 약 -20%)와 BofA(2027년 1분기 범용 NAND 계약가 -5~10%, DRAM 4분기 +8%·1분기 +5%) 전망은 NAND 약세·DRAM 강세가 갈린다.",
       "counterevidence": "11/25 보도를 VLSI가 재인용한 것으로 11/27 국내장 전에 이미 공개된 정보다. 새 가격 관측이 아니다.",
       "source_ids": [
         "KR28_VLSI"
       ]
-    }
-  ],
-  "research_coverage": {
-    "F01_US_SEMI": "11/27 조기폐장 종가 SOX·NVDA·MU·AMD·AVGO 확인. TSM ADR·EWY·하이닉스 ADR 미확보.",
-    "F02_GLOBAL_RISK": "S&P500·나스닥·다우 종가와 주간 등락, VIX(단일), WTI·브렌트 확인.",
-    "F03_RATES": "미 2년·10년물, FedWatch 12월 인상 확률(단일) 확인. 다음 주 고용·FOMC 일정 확인.",
-    "F04_FX": "서울 야간 원달러 종가 미확보. DXY 104.04(단일).",
-    "F05_FOREIGN_FLOW": "새 KRX 세션 없음. 11/27 종목별 수급(삼성 4424억·하이닉스 3783억)은 VLSI 재인용으로 기존 값과 일치.",
-    "F06_INSTITUTION_FLOW": "새 KRX 세션 없음.",
-    "F07_MEMORY_CYCLE": "주말 신규 공식 계약가 발표 미확보. 11/25 트렌드포스·BofA 전망 재인용만 확인.",
-    "F08_HBM_EXECUTION": "주말 신규 회사 확정 HBM 인증·양산 발표 미확보.",
-    "F09_AI_CAPEX": "하이퍼스케일러 CAPEX 공식 변경 없음.",
-    "F10_EARNINGS": "양사 신규 실적·가이던스 없음.",
-    "F11_SUPPLY_CAPEX": "하이닉스 3D D램 장기 로드맵 보도(TradingKey 재인용)만 확인, 당일 신규 공시 없음.",
-    "F12_POLICY": "11/30 금융위 긴급회의 일정, 씨티 증안펀드 20~40조 확대 전망 확인. 11/29 투자관리위 결과는 조사 시점 미발표.",
-    "F13_CORPORATE": "VLSI가 11/27을 하이닉스 3분기 배당락일로 기재(공시 원문 미확인). S&P 엔비디아 CreditWatch negative(11/25)·젠슨 황 12/3 상원 청문회 일정 보도.",
-    "F14_POSITIONING": "미국 저가매수 해석 확인. 국내 포지셔닝 신규 자료 없음.",
-    "F15_NON_MEMORY": "신규 독립 촉매 없음."
-  },
-  "shorts_candidates": [
+    },
     {
-      "hook": "블랙프라이데이 미국장, 마이크론 +7.6%인데 엔비디아는 +0.8%뿐이었습니다.",
-      "why_surprising": "AI 반도체 반등의 주인공이 엔비디아가 아니라 메모리였다. 같은 주 NAND 계약가 하락 전망(BofA 1분기 -5~10%)이 나왔는데도 메모리·스토리지(샌디스크 약 +16%)가 가장 많이 올랐다.",
-      "verified_facts": "11/27 미국 조기폐장 종가: SOX +4.69%(9186.71), MU +7.60%(646.95달러), AMD +4.56%, AVGO +3.82%, NVDA +0.80%(150.49달러). 국내는 그보다 먼저 11/27 삼성 +4.55%, 하이닉스 +5.41%로 마감.",
-      "caveat": "거래량이 적은 단축 세션 하루치다. 국내가 먼저 올라 선반영됐을 수 있고, 메모리 강세가 양사 주문·가격 변화로 확인된 것은 아니다.",
-      "next_check": "11/30 KRX 하이닉스 vs 삼성 수익률 차이와 종목별 외국인 수급, 12월 초 DRAM 고정가 발표.",
+      "factor_id": "F13_CORPORATE",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "high",
+      "evidence_type": "observed",
+      "event_window": "before_kr_open",
+      "event_at": null,
+      "new_or_repeated": "보완 확인(11/29 리포트에서 미확인으로 남긴 배당락 정보)",
+      "reason": "서울경제: SK하이닉스 3분기 현금배당 주당 2만원(정규 1만원+키옥시아 투자수익 특별 1만원, 총 약 14조원), 기준일 11/30, 배당락일 11/27, 지급 12/29 예정. 11/27 하이닉스 +5.41%는 배당락 이후 기준가 대비 상승이다.",
+      "counterevidence": "KRX 원표·회사 공시 원문은 직접 열람하지 못했다(언론 보도 기준). 배당락 기준가 처리 방식에 따라 11/27 수익률 해석이 달라질 수 있으나 기존 기록(전일 종가 105만3000원 기준)은 5개 매체 일치로 수정하지 않았다.",
       "source_ids": [
-        "US27_MEGA",
-        "US27_CAPP",
-        "US27_STOCKTITAN",
-        "KR28_VLSI"
+        "KR27_SEDAILY_DIV",
+        "KR29_VLSI_WEEKLY"
+      ]
+    },
+    {
+      "factor_id": "F08_HBM_EXECUTION",
+      "direction": "negative",
+      "relation": "background",
+      "confidence": "low",
+      "evidence_type": "reported_interpretation",
+      "event_window": "before_kr_open",
+      "event_at": null,
+      "new_or_repeated": "신규 배경(11/26 블룸버그 보도의 재인용)",
+      "reason": "화웨이가 삼성·SK하이닉스 양산 제품 대비 데이터 핀 밀도 2배인 HBM 설계를 2월 샌프란시스코 학회에서 공개할 예정이라고 TechNode가 블룸버그를 인용해 전했다. 장기 경쟁 서사 소재.",
+      "counterevidence": "설계 공개일 뿐 상용화·수율·양산 시점은 확인되지 않았다. 미국 제재로 중국 시장은 이미 한국 HBM 공급처가 아니어서 단기 실적 영향은 제한적일 수 있다. 11/27 국내장 이전에 보도됐지만 11/27 주가 반응 근거는 없다.",
+      "source_ids": [
+        "US27_TECHNODE_HUAWEI"
+      ]
+    },
+    {
+      "factor_id": "F14_POSITIONING",
+      "direction": "positive",
+      "relation": "confirmation",
+      "confidence": "low",
+      "evidence_type": "observed",
+      "event_window": "before_kr_open",
+      "event_at": null,
+      "new_or_repeated": "신규 관측(주간 집계)",
+      "reason": "키움증권 수익률 상위 고객 2만5000명의 11/23~27 순매수 1위 SK하이닉스 856억원(전주 대비 +37.4%), 2위 삼성전자 334억원(+38.9%), 합산 1190억원(파이낸셜뉴스).",
+      "counterevidence": "한 증권사 일부 고객의 사후 매매 집계로 시장 전체 수급이나 원인이 아니다. 같은 주 두 종목은 11/25 급락 후 반등했다.",
+      "source_ids": [
+        "KR29_FN_KIWOOM"
       ]
     }
   ],
+  "research_coverage": {
+    "F01_US_SEMI": "새 미국 세션 없음(주말). 11/27 조기폐장 종가 유지. TSM ADR·EWY·하이닉스 ADR 여전히 미확보.",
+    "F02_GLOBAL_RISK": "새 세션 없음. 11/27 종가·VIX(단일) 유지. 11/29 OPEC+ 결정은 조사 시점 확인 못함.",
+    "F03_RATES": "새 세션 없음. 12월 FOMC 인상 확률 97.4%(11/27, 단일) 이후 갱신 없음.",
+    "F04_FX": "서울 야간 원달러 종가 미확보. DXY 104.04(단일).",
+    "F05_FOREIGN_FLOW": "새 KRX 세션 없음. 11/27 외국인 1조1298억 순매수(삼성 4424억·하이닉스 3783억) VLSI 주간 재인용으로 일치.",
+    "F06_INSTITUTION_FLOW": "새 KRX 세션 없음.",
+    "F07_MEMORY_CYCLE": "주말 새 공식 계약가 없음. VLSI 주간이 낸드 현물가 약 20% 하락·BNP 마이크론 목표가 하향을 재인용.",
+    "F08_HBM_EXECUTION": "양사 확정 발표 없음. 화웨이 HBM 설계 공개 예정(블룸버그→TechNode) 배경만 추가.",
+    "F09_AI_CAPEX": "하이퍼스케일러 CAPEX 공식 변경 없음.",
+    "F10_EARNINGS": "양사 신규 실적·가이던스 없음.",
+    "F11_SUPPLY_CAPEX": "하이닉스 3D D램 장기 로드맵 보도(TradingKey 재인용)만 확인, 당일 신규 공시 없음.",
+    "F12_POLICY": "11/29 투자관리위 10조7600억 납입 결정 보도(헤럴드). 확대·가동 기준은 미정. 대통령 발언 기사(네이트)는 robots 차단으로 원문 미확인. 11/30 금융위 긴급회의 결과는 조사 시점 이후.",
+    "F13_CORPORATE": "하이닉스 3분기 주당 2만원 배당·11/27 배당락·12/29 지급(서울경제) 확인. 삼성 시안 낸드 증설 검토 보도는 회사 미확인.",
+    "F14_POSITIONING": "키움 상위 고객 주간 순매수(파이낸셜뉴스) 추가.",
+    "F15_NON_MEMORY": "신규 독립 촉매 없음."
+  },
+  "shorts_candidates": [],
   "sources": [
     {
       "id": "US27_MEGA",
@@ -581,15 +614,55 @@
       "url": "https://www.nyse.com/markets/hours-calendars",
       "published_at": null,
       "source_type": "exchange_calendar"
+    },
+    {
+      "id": "KR29_HERALD_FUND",
+      "publisher": "헤럴드경제",
+      "title": "금융권, 10조7600억 증안펀드 자금 납입 결정…20조 확대도 검토",
+      "url": "https://biz.heraldcorp.com/article/10953038",
+      "published_at": "2026-11-29T19:44:57+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR29_FN_KIWOOM",
+      "publisher": "파이낸셜뉴스",
+      "title": "폭락장 뒤집힌 한 주…삼전닉스에 1190억 더 몰렸다 [1% 고수의 선택]",
+      "url": "https://www.fnnews.com/news/202611282351456504",
+      "published_at": "2026-11-29T12:58:13+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR29_VLSI_WEEKLY",
+      "publisher": "VLSI Korea",
+      "title": "Weekly Silicon: 복귀 랠리의 한 주 — 규제는 물류로 내려왔다",
+      "url": "https://www.vlsi.kr/ko/weekly-silicon-2026-11-29-ko/",
+      "published_at": "2026-11-29T11:34:40+09:00",
+      "source_type": "news_analysis"
+    },
+    {
+      "id": "KR27_SEDAILY_DIV",
+      "publisher": "서울경제",
+      "title": "SK하이닉스 배당락 주의보…다음달 29일 배당 지급",
+      "url": "https://www.sedaily.com/article/20119695",
+      "published_at": "2026-11-27T09:35:56+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US27_TECHNODE_HUAWEI",
+      "publisher": "TechNode (Bloomberg 보도 인용)",
+      "title": "Huawei plans to unveil HBM design to challenge Samsung and SK hynix",
+      "url": "https://technode.com/2026/11/27/huawei-plans-to-unveil-hbm-design-to-challenge-samsung-and-sk-hynix",
+      "published_at": "2026-11-27T22:43:19+09:00",
+      "source_type": "news_reporting"
     }
   ],
   "limitations": [
-    "11월 29일은 일요일이라 새 KRX 정규장 가격·거래량·종목별 수급이 없다. equities=[]로 기록해 11월 27일을 중복 표본으로 세지 않았다.",
-    "미국 11월 27일 종가는 11월 27일 KRX 마감 뒤 확정됐다. 이미 끝난 국내장의 원인이나 선행 수치로 쓰지 않았다.",
-    "TSM ADR, EWY, SK하이닉스 ADR, 서울 야간 원달러 종가, 코스피200 야간선물은 확보하지 못했다. VIX·DXY·FedWatch 확률은 CappNotes(AI 보조 요약) 단일 출처다.",
-    "브렌트 1월물 95.44달러는 일치하나 등락 방향(-1.2% vs +0.88%)과 유가 주간 방향이 매체마다 다르다. 11/29 OPEC 회의 결과는 조사 시점에 확인하지 못했다.",
-    "11/29 증안펀드 투자관리위 결과는 조사 시점(일요일 03시)에 발표되지 않았다. 씨티 전망은 연합뉴스 전재본(서플)으로 확인했고 원보고서는 열람하지 않았다.",
-    "VLSI가 11/27을 하이닉스 3분기 배당락일로 기재했으나 공시 원문은 확인하지 못해 11/27 기록은 수정하지 않았다.",
-    "요인 선정 빈도는 설명력·인과·예측력이 아니다. 누적 국내 거래일 표본이 작다."
+    "11월 30일 03시 기준 새 KRX 정규장 가격·거래량·종목별 수급이 없다. equities=[]로 기록해 11월 27일을 중복 표본으로 세지 않았다.",
+    "11/27 미국 종가와 11/29 증안펀드 결정은 11/27 KRX 마감 뒤 정보다. 이미 끝난 국내장의 원인이나 선행 수치로 쓰지 않았다.",
+    "증안펀드 납입 결정은 헤럴드경제 단독 확인('전해졌다' 형식)이며 공식 보도자료는 확인하지 못했다. 네이트 전재 기사 2건은 robots 차단으로 원문을 열람하지 못했다.",
+    "TSM ADR, EWY, SK하이닉스 ADR, 서울 야간 원달러 종가, 코스피200 야간선물은 여전히 확보하지 못했다. VIX·DXY·FedWatch는 단일 출처다.",
+    "11/29 OPEC+ 회의 결과는 조사 시점에 확인하지 못했다.",
+    "쇼츠 후보는 11/29 리포트(MU vs NVDA) 이후 새로 검증된 소재가 부족해 비웠다.",
+    "요인 선정 빈도는 설명력·인과·예측력이 아니다. 누적 국내 거래일 표본(14일)이 작다."
   ]
 }
