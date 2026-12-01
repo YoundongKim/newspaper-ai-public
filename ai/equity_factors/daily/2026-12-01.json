@@ -1,0 +1,1041 @@
+{
+  "schema_version": "1.0",
+  "copyright_policy": {
+    "full_article_text_exported": false,
+    "summaries_independently_written": true
+  },
+  "report_date": "2026-12-01",
+  "as_of": "2026-12-02T03:05:12+09:00",
+  "run_kind": "recovery",
+  "status": "partial",
+  "kr_trade_date": "2026-11-30",
+  "us_previous_completed_trade_date": "2026-11-27",
+  "is_new_kr_session": true,
+  "scheduled_cutoff": "2026-12-01T02:57:00+09:00",
+  "timing": {
+    "research_start": "2026-12-02T02:58:14+09:00",
+    "research_as_of": "2026-12-02T03:05:12+09:00",
+    "research_caveat": "12/1 02:57 예약 실행 기록이 원본 저장소에 없어 12/2 예약 실행 중 사후 복구로 작성. 12/1 03시에 알 수 있던 자료처럼 소급하지 않으며, 11/30 국내장 원인 후보는 11/30 15:30 이전 사건만 사용했다. 11/30 미국장 이후 정보는 us_current(다음 국내장 신호)로만 둔다."
+  },
+  "market_calendar": {
+    "kr_regular_open": "2026-11-30T09:00:00+09:00",
+    "kr_regular_close": "2026-11-30T15:30:00+09:00",
+    "kr_session_note": "11/30(월) KRX 정규장 통상 운영",
+    "us_prior_regular_close": "2026-11-28T03:00:00+09:00",
+    "us_current_regular_open": "2026-11-30T23:30:00+09:00",
+    "us_current_regular_close": "2026-12-01T06:00:00+09:00",
+    "us_eastern_offset": "-05:00",
+    "us_dst": false,
+    "source_ids": [
+      "US_CALENDAR_NYSE",
+      "US27_STOCKTITAN"
+    ]
+  },
+  "summary": "사후 복구 기록. 11월 30일 코스피는 증안펀드 가동(11/29 저녁 10조7600억원 납입 결정 보도, 11/30 오전 긴급회의서 즉시 납입·확대 방침)과 11/27 미국 반도체 반등(SOX +4.69%)에 +6.21%(5221.17) 급등했다. 삼성전자 +7.04%(19만1700원), SK하이닉스 +11.44%(123만7000원)로 하이닉스가 코스피 대비 +5.23%p 앞섰다. 외국인은 하이닉스 1조3741억, 삼성 9484억을 순매수했고 하이닉스는 자사주 일일 매입을 늘렸다는 보도가 있다. 원달러는 13.1원 내린 1324.8원.",
+  "us_current": {
+    "session_date": "2026-11-30",
+    "status": "closed",
+    "as_of": "2026-12-02T03:05:12+09:00",
+    "attribution_boundary": "11/30 미국 정규장은 23:30 KST 개장, 12/1 06:00 KST 마감. 11/30 국내장 마감 뒤라 12/1 국내장 신호로만 기록.",
+    "calendar_source_ids": [
+      "US_CALENDAR_NYSE"
+    ],
+    "metrics": [
+      {
+        "id": "US_SOX_RETURN",
+        "value": 2.74,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CEO",
+          "US30_CAPP"
+        ],
+        "predetermined": false,
+        "level": 9438.71,
+        "note": "CEO Economy 9438.71(+2.74%), CappNotes는 Reuters 인용 +2.7%. 11월 월간 SOX -11.70%(CEO Economy)"
+      },
+      {
+        "id": "US_NASDAQ_RETURN",
+        "value": 1.45,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP",
+          "US30_CEO"
+        ],
+        "predetermined": false,
+        "level": 24479.21
+      },
+      {
+        "id": "US_SP500_RETURN",
+        "value": 0.65,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP",
+          "US30_CEO"
+        ],
+        "predetermined": false,
+        "level": 7344.73,
+        "note": "11월 월간 -3.10%(CEO Economy)"
+      },
+      {
+        "id": "US_NVDA_RETURN",
+        "value": 1.37,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP",
+          "US30_STOCKTITAN"
+        ],
+        "predetermined": false,
+        "note": "CappNotes +1.37%, Stock Titan +1.4%. 종가 수준 미확보"
+      },
+      {
+        "id": "US_MU_RETURN",
+        "value": 6.73,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP",
+          "US30_CEO"
+        ],
+        "predetermined": false,
+        "note": "CappNotes +6.73%, CEO Economy 6% 넘게. WDC +10.11%, STX +10.58%, SNDK +5.24%(CappNotes)"
+      },
+      {
+        "id": "US_AMD_RETURN",
+        "value": null,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": null,
+        "status": "unavailable",
+        "source_ids": [],
+        "predetermined": false,
+        "missing_reason": "읽은 마감 기사에 11/30 AMD 등락 없음"
+      },
+      {
+        "id": "US_AVGO_RETURN",
+        "value": 3.83,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP"
+        ],
+        "predetermined": false,
+        "note": "단일 출처"
+      },
+      {
+        "id": "US_TSM_RETURN",
+        "value": null,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": null,
+        "status": "unavailable",
+        "source_ids": [],
+        "predetermined": false,
+        "missing_reason": "읽은 마감 기사에 11/30 TSM ADR 등락 없음"
+      },
+      {
+        "id": "US_VIX_CLOSE",
+        "value": 21.96,
+        "unit": "index",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP",
+          "US30_CEO"
+        ],
+        "predetermined": false,
+        "note": "-7.77%"
+      },
+      {
+        "id": "US_10Y_TREASURY",
+        "value": 4.93,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP",
+          "US30_CEO"
+        ],
+        "predetermined": false,
+        "note": "-1bp"
+      },
+      {
+        "id": "US_2Y_TREASURY",
+        "value": 4.74,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP",
+          "US30_CEO"
+        ],
+        "predetermined": false,
+        "note": "+5bp"
+      },
+      {
+        "id": "WTI_FRONT_FUTURE_CLOSE",
+        "value": 82.4,
+        "unit": "USD_per_bbl",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP"
+        ],
+        "predetermined": false,
+        "note": "-0.82%. 브렌트 2월물 90.44달러(-0.44%), 만기 1월물 95.66달러(+0.23%)"
+      },
+      {
+        "id": "DXY",
+        "value": 104.43,
+        "unit": "index",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": "2026-12-01T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US30_CAPP"
+        ],
+        "predetermined": false,
+        "note": "+0.41%, 약 20개월 고점"
+      },
+      {
+        "id": "FED_DEC_HIKE_PROB",
+        "value": null,
+        "unit": "percent",
+        "session_date": "2026-11-30",
+        "observed_at": "2026-12-01T06:00:00+09:00",
+        "available_at": null,
+        "status": "unavailable",
+        "source_ids": [],
+        "predetermined": false,
+        "missing_reason": "CappNotes는 12/8~9 FOMC 최소 25bp 인상이 완전히 반영됐다고만 서술(50bp 1.6%, Polymarket 12월 인상 95%). 단일 확률 수치로 기록하지 않음"
+      }
+    ]
+  },
+  "market_context": [
+    {
+      "id": "US_SOX_RETURN",
+      "value": 4.69,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_CAPP",
+        "KR28_VLSI"
+      ],
+      "predetermined": true,
+      "level": 9186.71,
+      "note": "11/27 조기폐장 종가(11/30 국내장 개장 전 확정). 11/30 리포트에서 이어 씀. 디지털데일리는 +4.7%로 반올림"
+    },
+    {
+      "id": "US_NASDAQ_RETURN",
+      "value": 2.31,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_DDAILY",
+        "US27_CAPP"
+      ],
+      "predetermined": true,
+      "level": 24129.5,
+      "note": "11/27 조기폐장 종가(11/30 국내장 개장 전 확정). 11/30 리포트에서 이어 씀."
+    },
+    {
+      "id": "US_SP500_RETURN",
+      "value": 1.6,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_DDAILY",
+        "US27_CAPP"
+      ],
+      "predetermined": true,
+      "level": 7297.49,
+      "note": "11/27 조기폐장 종가(11/30 국내장 개장 전 확정). 11/30 리포트에서 이어 씀."
+    },
+    {
+      "id": "US_NVDA_RETURN",
+      "value": 0.8,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US27_STOCKTITAN",
+        "US27_MEGA",
+        "US27_CAPP"
+      ],
+      "predetermined": true,
+      "price_usd": 150.49,
+      "note": "11/27 조기폐장 종가(11/30 국내장 개장 전 확정). 11/30 리포트에서 이어 씀. StockTitan: 주간 월요일 종가 165.05달러 대비 약 -8.8%"
+    },
+    {
+      "id": "US_MU_RETURN",
+      "value": 7.6,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US27_STOCKTITAN",
+        "US27_MEGA",
+        "US27_CAPP"
+      ],
+      "predetermined": true,
+      "price_usd": 646.95,
+      "note": "11/27 조기폐장 종가(11/30 국내장 개장 전 확정). 11/30 리포트에서 이어 씀."
+    },
+    {
+      "id": "US_AMD_RETURN",
+      "value": 4.56,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_CAPP"
+      ],
+      "predetermined": true,
+      "price_usd": 424.54,
+      "note": "11/27 조기폐장 종가(11/30 국내장 개장 전 확정). 11/30 리포트에서 이어 씀."
+    },
+    {
+      "id": "US_AVGO_RETURN",
+      "value": 3.82,
+      "unit": "percent",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US27_MEGA",
+        "US27_CAPP",
+        "US27_DDAILY"
+      ],
+      "predetermined": true,
+      "price_usd": 312.34,
+      "note": "11/27 조기폐장 종가(11/30 국내장 개장 전 확정). 11/30 리포트에서 이어 씀."
+    },
+    {
+      "id": "US_VIX_CLOSE",
+      "value": 23.81,
+      "unit": "index",
+      "session_date": "2026-11-27",
+      "observed_at": "2026-11-28T03:00:00+09:00",
+      "available_at": "2026-11-28T03:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US27_CAPP"
+      ],
+      "predetermined": true,
+      "change_pct": -15.84,
+      "note": "11/27 조기폐장 종가(11/30 국내장 개장 전 확정). 11/30 리포트에서 이어 씀."
+    },
+    {
+      "id": "KOSPI_RETURN",
+      "value": 6.21,
+      "unit": "percent",
+      "session_date": "2026-11-30",
+      "observed_at": "2026-11-30T15:30:00+09:00",
+      "available_at": "2026-11-30T16:07:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR30_FN_CLOSE",
+        "KR30_BIZKOREA_CLOSE",
+        "KR30_BIZWATCH_CLOSE",
+        "KR30_JOONGANG_CLOSE"
+      ],
+      "predetermined": false,
+      "level": 5221.17,
+      "note": "4915.68→5221.17(+305.49). 시가 5012.87(+1.98%)"
+    },
+    {
+      "id": "KOSDAQ_RETURN",
+      "value": 3.89,
+      "unit": "percent",
+      "session_date": "2026-11-30",
+      "observed_at": "2026-11-30T15:30:00+09:00",
+      "available_at": "2026-11-30T16:07:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR30_FN_CLOSE",
+        "KR30_BIZKOREA_CLOSE",
+        "KR30_BIZWATCH_CLOSE",
+        "KR30_JOONGANG_CLOSE"
+      ],
+      "predetermined": false,
+      "level": 736.55
+    },
+    {
+      "id": "KOSPI_FOREIGN_NET",
+      "value": 28952,
+      "unit": "KRW_100m",
+      "session_date": "2026-11-30",
+      "observed_at": "2026-11-30T15:30:00+09:00",
+      "available_at": "2026-11-30T17:40:00+09:00",
+      "status": "reported_conflicting",
+      "source_ids": [
+        "KR30_BIZKOREA_CLOSE",
+        "KR30_BIZWATCH_CLOSE",
+        "KR30_FN_CLOSE"
+      ],
+      "predetermined": false,
+      "note": "정규장 기준 +2조8952억(비즈니스코리아), +2조8823억(비즈워치). 시간외 대량매매 포함 +3조1736억(파이낸셜뉴스·비즈니스코리아). 15:30 잠정 +2조582억(중앙이코노미)"
+    },
+    {
+      "id": "KOSPI_INSTITUTION_NET",
+      "value": -10348,
+      "unit": "KRW_100m",
+      "session_date": "2026-11-30",
+      "observed_at": "2026-11-30T15:30:00+09:00",
+      "available_at": "2026-11-30T17:40:00+09:00",
+      "status": "reported_conflicting",
+      "source_ids": [
+        "KR30_BIZKOREA_CLOSE",
+        "KR30_BIZWATCH_CLOSE",
+        "KR30_FN_CLOSE"
+      ],
+      "predetermined": false,
+      "note": "-1조348억~-1조2135억(매체별)"
+    },
+    {
+      "id": "KOSPI_INDIVIDUAL_NET",
+      "value": -27056,
+      "unit": "KRW_100m",
+      "session_date": "2026-11-30",
+      "observed_at": "2026-11-30T15:30:00+09:00",
+      "available_at": "2026-11-30T17:40:00+09:00",
+      "status": "reported_conflicting",
+      "source_ids": [
+        "KR30_BIZKOREA_CLOSE",
+        "KR30_BIZWATCH_CLOSE",
+        "KR30_FN_CLOSE"
+      ],
+      "predetermined": false,
+      "note": "-2조7019억~-2조7954억(매체별)"
+    },
+    {
+      "id": "USDKRW_DAY_CLOSE",
+      "value": 1324.8,
+      "unit": "KRW_per_USD",
+      "session_date": "2026-11-30",
+      "observed_at": "2026-11-30T15:30:00+09:00",
+      "available_at": "2026-11-30T17:40:00+09:00",
+      "status": "reported_single_source",
+      "source_ids": [
+        "KR30_BIZKOREA_CLOSE"
+      ],
+      "predetermined": false,
+      "note": "-13.1원(1337.9→1324.8)"
+    }
+  ],
+  "equities": [
+    {
+      "ticker": "005930",
+      "company": "삼성전자",
+      "kr_trade_date": "2026-11-30",
+      "price": {
+        "venue": "KRX",
+        "session": "regular_close",
+        "currency": "KRW",
+        "previous_close": 179100,
+        "open": null,
+        "close": 191700,
+        "return_pct": 7.035176,
+        "gap_return_pct": null,
+        "intraday_return_pct": null,
+        "source_ids": [
+          "KR30_FN_CLOSE",
+          "KR30_BIZKOREA_CLOSE"
+        ],
+        "intraday_low": null,
+        "intraday_high": null,
+        "volume": null,
+        "volume_status": "unavailable",
+        "missing_reason": "KRX 원표 미접근. 종가 19만1700원(+7.04%)은 파이낸셜뉴스·비즈니스코리아 일치, 비즈워치는 19만600원(+6.42%)으로 달라 장중 기사 시세로 판단. 시가·고저·거래량 미확보."
+      },
+      "summary": "KRX 정규장 17만9100원→19만1700원(+7.04%), 코스피(+6.21%) 대비 +0.83%p. 증안펀드 가동이라는 시장 전체 요인과 거의 같이 움직였다. 외국인은 삼성 9484억 순매수(비즈니스코리아·파이낸셜뉴스).",
+      "top_driver_ids": [
+        "F12_POLICY",
+        "F01_US_SEMI",
+        "F14_POSITIONING"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "F12_POLICY",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "high",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-11-29T19:44:57+09:00",
+          "new_or_repeated": "신규 진전(납입 결정·즉시 집행)",
+          "reason": "11/29 저녁 한국증권금융 투자관리위원회가 기존 약정 10조7600억원 증안펀드 자금 납입(캐피털콜)을 결정했다는 보도가 개장 전에 나왔고, 11/30 오전 금융위원장 주재 긴급점검회의에서 즉시 납입 개시와 펀드 확대 방침이 나왔다(비즈니스코리아·중앙이코노미·비즈워치). 다수 매체가 코스피 +6.21%의 1차 배경으로 증안펀드 가동을 꼽았다.",
+          "counterevidence": "확대 규모·실제 매수 시점·종목 배분은 발표되지 않았다. 오전 회의의 정확한 공개 시각을 확인하지 못했다. 시장 전체 요인이라 하이닉스가 삼성보다 4.4%p 더 오른 차이는 설명하지 못한다. 기관은 코스피에서 1조원 넘게 순매도했다.",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE",
+            "KR30_JOONGANG_CLOSE",
+            "KR30_BIZWATCH_CLOSE",
+            "KR29_HERALD_FUND"
+          ]
+        },
+        {
+          "factor_id": "F01_US_SEMI",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "before_kr_open",
+          "event_at": "2026-11-28T03:00:00+09:00",
+          "new_or_repeated": "반복(11/28·29·30 리포트에서 다음 국내장 신호로 예고)",
+          "reason": "11/27 미국 조기폐장 종가 SOX +4.69%, MU +7.60%, AMD +4.56%, AVGO +3.82%, 나스닥 +2.31%가 11/30 국내장 개장 전 마지막 미국 정규장 신호였다(비즈워치·비즈니스코리아도 반등 배경으로 인용).",
+          "counterevidence": "거래량이 적은 단축 세션이었고 11/27 국내장이 이미 +4.55% 올라 일부를 선반영했을 수 있다. 삼성은 메모리 대표주 하이닉스보다 4.4%p 덜 올랐다.",
+          "source_ids": [
+            "US27_MEGA",
+            "US27_CAPP",
+            "KR30_BIZWATCH_CLOSE",
+            "KR30_BIZKOREA_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F14_POSITIONING",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "신규(MSCI 리밸런싱, 12/1 적용)",
+          "reason": "MSCI 정기 변경(12/1 적용)에 따른 패시브 자금이 종가 동시호가에 몰렸다는 해석(비즈니스코리아·중앙이코노미).",
+          "counterevidence": "두 종목에 대한 패시브 수요 규모를 확인하지 못했다. 종가 호가 쏠림은 등락률 일부만 설명할 수 있다.",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE",
+            "KR30_JOONGANG_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F05_FOREIGN_FLOW",
+          "direction": "positive",
+          "relation": "confirmation",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "반전 확대",
+          "reason": "외국인 삼성 9484억 순매수(비즈니스코리아·파이낸셜뉴스, 장중 기준 9500억), 코스피 전체 외국인 정규장 +2조8952억.",
+          "counterevidence": "수급은 매매 결과다. 집계 범위가 매체마다 다르다.",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE",
+            "KR30_FN_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F15_NON_MEMORY",
+          "direction": "positive",
+          "relation": "background",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "unknown",
+          "event_at": null,
+          "new_or_repeated": "반복(로봇 기대)",
+          "reason": "CES 2027 휴머노이드 공개 계획에 따른 로봇 기대를 비즈워치가 언급했다.",
+          "counterevidence": "단일 매체 해석이며 당일 새 발표는 확인하지 못했다.",
+          "source_ids": [
+            "KR30_BIZWATCH_CLOSE"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "KR_005930_RETURN",
+          "value": 7.035176,
+          "unit": "percent",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T15:30:00+09:00",
+          "available_at": "2026-11-30T16:11:42+09:00",
+          "status": "final",
+          "source_ids": [
+            "KR30_FN_CLOSE",
+            "KR30_BIZKOREA_CLOSE"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_005930_EXCESS_VS_KOSPI",
+          "value": 0.83,
+          "unit": "percentage_point",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T15:30:00+09:00",
+          "available_at": "2026-11-30T16:11:42+09:00",
+          "status": "computed",
+          "source_ids": [
+            "KR30_FN_CLOSE",
+            "KR30_BIZKOREA_CLOSE"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_005930_GAP_RETURN",
+          "value": null,
+          "unit": "percent",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T09:00:00+09:00",
+          "available_at": null,
+          "status": "unavailable",
+          "source_ids": [],
+          "predetermined": false,
+          "missing_reason": "시가 미확보"
+        },
+        {
+          "id": "KR_005930_FOREIGN_NET",
+          "value": 9484,
+          "unit": "KRW_100m",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T15:30:00+09:00",
+          "available_at": "2026-11-30T17:40:00+09:00",
+          "status": "reported",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE",
+            "KR30_FN_CLOSE"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_005930_INSTITUTION_NET",
+          "value": null,
+          "unit": "KRW_100m",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T15:30:00+09:00",
+          "available_at": null,
+          "status": "unavailable",
+          "source_ids": [],
+          "predetermined": false,
+          "missing_reason": "종목별 기관 수급 미확보"
+        }
+      ],
+      "next_checks": [
+        "증안펀드 확대 규모·집행 방식 발표 여부",
+        "11/30 미국장(SOX +2.74%, MU +6.73%)이 12/1 국내장에 이어지는지",
+        "3거래일 급등 뒤 차익실현 여부"
+      ]
+    },
+    {
+      "ticker": "000660",
+      "company": "SK하이닉스",
+      "kr_trade_date": "2026-11-30",
+      "price": {
+        "venue": "KRX",
+        "session": "regular_close",
+        "currency": "KRW",
+        "previous_close": 1110000,
+        "open": null,
+        "close": 1237000,
+        "return_pct": 11.441441,
+        "gap_return_pct": null,
+        "intraday_return_pct": null,
+        "source_ids": [
+          "KR30_FN_CLOSE",
+          "KR30_BIZKOREA_CLOSE"
+        ],
+        "intraday_low": null,
+        "intraday_high": null,
+        "volume": null,
+        "volume_status": "unavailable",
+        "missing_reason": "KRX 원표 미접근. 종가 123만7000원(+11.44%)은 파이낸셜뉴스·비즈니스코리아 일치, 비즈워치 123만8000원(+11.53%). 장 초반 120만1000원 터치 뒤 117만원대까지 밀렸다가 반등(비즈워치). 시가·거래량 미확보."
+      },
+      "summary": "KRX 정규장 111만원→123만7000원(+11.44%), 코스피 대비 +5.23%p로 크게 앞섰다. 증안펀드 가동에 더해 외국인 1조3741억 순매수, 자사주 매입 확대(하루 70만주, 전일의 2배) 보도가 겹쳤다.",
+      "top_driver_ids": [
+        "F12_POLICY",
+        "F01_US_SEMI",
+        "F13_CORPORATE"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "F12_POLICY",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "medium",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-11-29T19:44:57+09:00",
+          "new_or_repeated": "신규 진전(납입 결정·즉시 집행)",
+          "reason": "11/29 저녁 한국증권금융 투자관리위원회가 기존 약정 10조7600억원 증안펀드 자금 납입(캐피털콜)을 결정했다는 보도가 개장 전에 나왔고, 11/30 오전 금융위원장 주재 긴급점검회의에서 즉시 납입 개시와 펀드 확대 방침이 나왔다(비즈니스코리아·중앙이코노미·비즈워치). 다수 매체가 코스피 +6.21%의 1차 배경으로 증안펀드 가동을 꼽았다.",
+          "counterevidence": "확대 규모·실제 매수 시점·종목 배분은 발표되지 않았다. 오전 회의의 정확한 공개 시각을 확인하지 못했다. 시장 전체 요인이라 하이닉스가 삼성보다 4.4%p 더 오른 차이는 설명하지 못한다. 기관은 코스피에서 1조원 넘게 순매도했다.",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE",
+            "KR30_JOONGANG_CLOSE",
+            "KR30_BIZWATCH_CLOSE",
+            "KR29_HERALD_FUND"
+          ]
+        },
+        {
+          "factor_id": "F01_US_SEMI",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "before_kr_open",
+          "event_at": "2026-11-28T03:00:00+09:00",
+          "new_or_repeated": "반복(11/28·29·30 리포트에서 다음 국내장 신호로 예고)",
+          "reason": "11/27 미국 조기폐장 종가 SOX +4.69%, MU +7.60%, AMD +4.56%, AVGO +3.82%, 나스닥 +2.31%가 11/30 국내장 개장 전 마지막 미국 정규장 신호였다(비즈워치·비즈니스코리아도 반등 배경으로 인용). 메모리주(MU·샌디스크)가 반등을 주도해 하이닉스에 더 직접적이다.",
+          "counterevidence": "단축 세션이었고 11/27 국내장 +5.41%로 일부 선반영됐을 수 있다.",
+          "source_ids": [
+            "US27_MEGA",
+            "US27_CAPP",
+            "KR30_BIZWATCH_CLOSE",
+            "KR30_BIZKOREA_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F13_CORPORATE",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "신규(자사주 일일 한도 완화)",
+          "reason": "하이닉스가 자사주 일일 매입 한도를 완화해 70만주를 사들였고 이는 전일의 두 배라고 비즈니스코리아가 전했다.",
+          "counterevidence": "단일 매체이며 공시 원문을 확인하지 못했다. 매입 금액은 하루 외국인 순매수(1조3741억)보다 작을 가능성이 크다.",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F14_POSITIONING",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "신규(MSCI 리밸런싱, 12/1 적용)",
+          "reason": "MSCI 정기 변경(12/1 적용)에 따른 패시브 자금이 종가 동시호가에 몰렸다는 해석(비즈니스코리아·중앙이코노미).",
+          "counterevidence": "두 종목에 대한 패시브 수요 규모를 확인하지 못했다. 종가 호가 쏠림은 등락률 일부만 설명할 수 있다.",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE",
+            "KR30_JOONGANG_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F05_FOREIGN_FLOW",
+          "direction": "positive",
+          "relation": "confirmation",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "반전 확대",
+          "reason": "외국인 하이닉스 1조3741억 순매수(비즈니스코리아·파이낸셜뉴스, 장중 기준 1조3805억)로 삼성(9484억)보다 많았다.",
+          "counterevidence": "수급은 매매 결과다. 집계 범위가 매체마다 다르다.",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE",
+            "KR30_FN_CLOSE"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "KR_000660_RETURN",
+          "value": 11.441441,
+          "unit": "percent",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T15:30:00+09:00",
+          "available_at": "2026-11-30T16:11:42+09:00",
+          "status": "final",
+          "source_ids": [
+            "KR30_FN_CLOSE",
+            "KR30_BIZKOREA_CLOSE"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_000660_EXCESS_VS_KOSPI",
+          "value": 5.23,
+          "unit": "percentage_point",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T15:30:00+09:00",
+          "available_at": "2026-11-30T16:11:42+09:00",
+          "status": "computed",
+          "source_ids": [
+            "KR30_FN_CLOSE",
+            "KR30_BIZKOREA_CLOSE"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_000660_GAP_RETURN",
+          "value": null,
+          "unit": "percent",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T09:00:00+09:00",
+          "available_at": null,
+          "status": "unavailable",
+          "source_ids": [],
+          "predetermined": false,
+          "missing_reason": "시가 미확보"
+        },
+        {
+          "id": "KR_000660_FOREIGN_NET",
+          "value": 13741,
+          "unit": "KRW_100m",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T15:30:00+09:00",
+          "available_at": "2026-11-30T17:40:00+09:00",
+          "status": "reported",
+          "source_ids": [
+            "KR30_BIZKOREA_CLOSE",
+            "KR30_FN_CLOSE"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_000660_INSTITUTION_NET",
+          "value": null,
+          "unit": "KRW_100m",
+          "session_date": "2026-11-30",
+          "observed_at": "2026-11-30T15:30:00+09:00",
+          "available_at": null,
+          "status": "unavailable",
+          "source_ids": [],
+          "predetermined": false,
+          "missing_reason": "종목별 기관 수급 미확보"
+        }
+      ],
+      "next_checks": [
+        "자사주 매입 공시 원문과 일일 매입 지속 여부",
+        "11/30 미국 메모리주 강세(MU +6.73%)의 12/1 반영",
+        "120만원대 안착 여부와 차익실현"
+      ]
+    }
+  ],
+  "cross_stock_comparison": "하이닉스 +11.44%(코스피 대비 +5.23%p) vs 삼성 +7.04%(+0.83%p)로 하이닉스가 4.4%p 강했다. 외국인 순매수도 하이닉스(1조3741억)가 삼성(9484억)보다 많았다. 11/27에 이어 이틀 연속 하이닉스 우위이며, 시장 전체 정책 요인 위에 메모리 반등(11/27 MU +7.6%)과 하이닉스 자사주 매입이 더해진 모양이다. 코스닥(+3.89%)은 코스피보다 덜 올라 11/27(코스닥 +8.13%)과 반대였다. 하루 관측이며 기여율 추정이 아니다.",
+  "next_kr_signals": [
+    {
+      "factor_id": "F01_US_SEMI",
+      "direction": "positive",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-01T06:00:00+09:00",
+      "new_or_repeated": "신규(11/30 미국 종가)",
+      "reason": "11/30 미국 SOX +2.74%(9438.71), MU +6.73%, AVGO +3.83%, NVDA +1.37%, 나스닥 +1.45%. WDC·STX +10%대.",
+      "counterevidence": "국내 두 종목은 11/27~11/30 이틀간 이미 크게 올랐다(하이닉스 누적 약 +17%).",
+      "source_ids": [
+        "US30_CAPP",
+        "US30_CEO"
+      ]
+    },
+    {
+      "factor_id": "F03_RATES",
+      "direction": "negative",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-01T06:00:00+09:00",
+      "new_or_repeated": "반복",
+      "reason": "미 2년물 4.74%(+5bp), 12/8~9 FOMC 인상이 완전히 반영됐다는 평가(CappNotes). 달러지수 104.43(약 20개월 고점).",
+      "counterevidence": "10년물은 4.93%(-1bp)로 안정적이었고 주식은 올랐다.",
+      "source_ids": [
+        "US30_CAPP",
+        "US30_CEO"
+      ]
+    }
+  ],
+  "research_coverage": {
+    "F01_US_SEMI": "11/27 조기폐장 종가 이어 씀. 두 종목 2순위.",
+    "F05_FOREIGN_FLOW": "종목별 외국인 확보(2개 매체 일치). 확인 지표.",
+    "F06_INSTITUTION_FLOW": "코스피 기관 -1조원대. 종목별 미확보.",
+    "F07_MEMORY_CYCLE": "새 가격 자료 미검색(복구 범위 제한).",
+    "F08_HBM_EXECUTION": "신규 확정 발표 확인 못함.",
+    "F12_POLICY": "증안펀드 납입·확대. 두 종목 1순위.",
+    "F13_CORPORATE": "하이닉스 자사주 매입 확대(단일).",
+    "F14_POSITIONING": "MSCI 리밸런싱 종가 쏠림(2개 매체).",
+    "F15_NON_MEMORY": "삼성 로봇 기대(단일)."
+  },
+  "shorts_candidates": [
+    {
+      "hook": "증안펀드 하루 만에 코스피 +6%… 그런데 하이닉스는 +11%",
+      "why_surprising": "증안펀드는 시장 전체 대책인데 하이닉스가 삼성보다 4.4%p, 코스피보다 5.2%p 더 올랐다. 외국인 순매수도 하이닉스 쪽이 1.4배였다.",
+      "verified_facts": "코스피 5221.17(+6.21%), 삼성 19만1700원(+7.04%), 하이닉스 123만7000원(+11.44%). 외국인 하이닉스 1조3741억·삼성 9484억 순매수. 원달러 1324.8원(-13.1원).",
+      "caveat": "증안펀드 확대 규모는 미정이다. 자사주 매입 확대는 단일 매체 보도이며 MSCI 리밸런싱 종가 수요 크기도 확인하지 못했다.",
+      "next_check": "다음 날(12/1) 상승이 이어졌는지와 장중 되돌림 여부",
+      "source_ids": [
+        "KR30_BIZKOREA_CLOSE",
+        "KR30_FN_CLOSE",
+        "KR30_BIZWATCH_CLOSE"
+      ]
+    }
+  ],
+  "limitations": [
+    "12/1 예약 실행 기록이 없어 12/2 03시대에 사후 복구했다. 당시 실시간 조사가 아니다.",
+    "KRX 시세 원표 미접근. 두 종목 시가·고저·거래량 미확보로 갭/장중 수익률은 null.",
+    "삼성 종가는 비즈워치(19만600원)가 다른 매체(19만1700원)와 달랐다. 다수 일치값 사용.",
+    "코스피 외국인 순매수는 정규장/시간외 포함 여부로 2조582억~3조1736억까지 다르다.",
+    "하이닉스 자사주 매입 확대는 단일 매체이며 공시 원문 미확인.",
+    "메모리 가격·HBM 등 산업 자료는 복구 범위에서 새로 조사하지 않았다.",
+    "AMD·TSM 11/30 등락 미확보."
+  ],
+  "sources": [
+    {
+      "id": "KR30_FN_CLOSE",
+      "title": "증안펀드 가동에 외국인 3.2조 매수…코스피 6.21% 급등, 5200선 회복 [fn마감시황]",
+      "publisher": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202611301604406485",
+      "published_at": "2026-11-30T16:11:42+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR30_BIZKOREA_CLOSE",
+      "title": "[마감 시황] 코스피, '증안펀드' 가동에 6.21% 폭등하며 5,220선 탈환…원·달러 환율 13.1원 급락",
+      "publisher": "Businesskorea",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282528",
+      "published_at": "2026-11-30T17:40:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR30_BIZWATCH_CLOSE",
+      "title": "SK하이닉스 120만원 탈환…외국인 '사자'에 코스피 5200선 회복",
+      "publisher": "비즈니스워치",
+      "url": "https://news.bizwatch.co.kr/article/market/2026/11/30/0032",
+      "published_at": "2026-11-30T16:31:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR30_JOONGANG_CLOSE",
+      "title": "[마감시황] 코스피 5200선 마감…SK하이닉스 11% 급등",
+      "publisher": "중앙이코노미뉴스",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=567618",
+      "published_at": "2026-11-30T16:07:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR29_HERALD_FUND",
+      "publisher": "헤럴드경제",
+      "title": "금융권, 10조7600억 증안펀드 자금 납입 결정…20조 확대도 검토",
+      "url": "https://biz.heraldcorp.com/article/10953038",
+      "published_at": "2026-11-29T19:44:57+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US27_MEGA",
+      "publisher": "메가경제",
+      "title": "뉴욕증시, 블프 저가매수에 일제히 반등…나스닥 2.31%·필라델피아 반도체 4.69% 급등",
+      "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065572874083005",
+      "published_at": "2026-11-28T09:27:45+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US27_CAPP",
+      "publisher": "CappNotes (Substack)",
+      "title": "Closing Look — Friday, November 27, 2026",
+      "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
+      "published_at": null,
+      "source_type": "market_recap_ai_assisted"
+    },
+    {
+      "id": "US27_DDAILY",
+      "publisher": "디지털데일리",
+      "title": "美 증시, AI·반도체주 저가 매수에 반등…마이크론·마벨 7%대 급등",
+      "url": "https://www.ddaily.co.kr/page/view/2026112806262514799",
+      "published_at": "2026-11-28T06:26:40+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US27_STOCKTITAN",
+      "publisher": "Stock Titan",
+      "title": "Stock Market Today, November 27, 2026: Stocks Close Higher in a Short Black Friday Session",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026",
+      "published_at": "2026-11-28T05:08:00+09:00",
+      "source_type": "market_recap"
+    },
+    {
+      "id": "US_CALENDAR_NYSE",
+      "title": "Holidays & Trading Hours",
+      "publisher": "NYSE",
+      "url": "https://www.nyse.com/markets/hours-calendars",
+      "published_at": null,
+      "source_type": "exchange_calendar"
+    },
+    {
+      "id": "US30_CAPP",
+      "title": "Closing Look — Monday, November 30, 2026",
+      "publisher": "CappNotes",
+      "url": "https://cappnotes.substack.com/p/closing-look-monday-november-30-2026",
+      "published_at": null,
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US30_CEO",
+      "title": "S&P 500 gains 0.65% to 7,344.73 as Nasdaq jumps 1.45% on chip rally",
+      "publisher": "CEO Economy",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-11-30",
+      "published_at": "2026-11-30T17:30:00-05:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US30_STOCKTITAN",
+      "title": "Stock Market Today, November 30, 2026: Tech Stocks Lead the Market Higher",
+      "publisher": "Stock Titan",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026",
+      "published_at": "2026-11-30T07:19:00-05:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR28_VLSI",
+      "publisher": "VLSI Korea",
+      "title": "코스피 4.34% 상승 4,915.68 마감, 삼성전자 4.55%·SK하이닉스 5.41% 상승 — 미국 SOX 4.69% 상승",
+      "url": "https://www.vlsi.kr/ko/daily-silicon-2026-11-28-ko/",
+      "published_at": "2026-11-28T10:32:00+09:00",
+      "source_type": "secondary_digest"
+    }
+  ]
+}
