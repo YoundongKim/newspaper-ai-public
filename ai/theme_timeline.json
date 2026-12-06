@@ -1,8 +1,8 @@
 {
   "schema_version": "ai_public_export_v1",
-  "generated_at": "2026-12-05T03:19:29+00:00",
+  "generated_at": "2026-12-06T21:23:50+00:00",
   "data_start": "2026-04-01",
-  "data_cutoff": "2026-12-05",
+  "data_cutoff": "2026-12-07",
   "coverage": {
     "publishers": [
       "매일경제",
@@ -162,6 +162,10 @@
     {
       "week_id": "2026-W49",
       "observed_days": 6
+    },
+    {
+      "week_id": "2026-W50",
+      "observed_days": 1
     }
   ],
   "rows": [
@@ -22054,6 +22058,215 @@
       "cross_media_days": 3,
       "maekyung_count": 4,
       "hankyung_count": 4
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T001",
+      "theme": "금융지주 지배구조·CEO 승계",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T036",
+      "theme": "AI와 콘텐츠·창작의 역할 변화",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 0,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T037",
+      "theme": "고위공직자 인사검증·청문회",
+      "article_count": 2,
+      "daily_average": 2.0,
+      "distinct_dates": 1,
+      "cross_media_days": 1,
+      "maekyung_count": 1,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T046",
+      "theme": "중동 분쟁 대응·국제공조",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T048",
+      "theme": "북한 핵·미사일 위협 및 대북억지",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T052",
+      "theme": "검찰·사법제도 개편",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 0,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T055",
+      "theme": "도심 주택공급·용도규제 완화",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T062",
+      "theme": "기업 사업재편·지배구조 변화",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 0,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T067",
+      "theme": "미국 현지생산·제조 공급망 투자",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T068",
+      "theme": "청년고용 부진·고용 양극화",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 0,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T081",
+      "theme": "서울 주택가격 양극화·청년 주거부담",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 0,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T083",
+      "theme": "정당·여권 인사·연대 재편",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 0,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T087",
+      "theme": "글로벌 질서·지정학 리스크 재편",
+      "article_count": 2,
+      "daily_average": 2.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 2,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T089",
+      "theme": "국내 정치 지지율·여권 갈등",
+      "article_count": 2,
+      "daily_average": 2.0,
+      "distinct_dates": 1,
+      "cross_media_days": 1,
+      "maekyung_count": 1,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T091",
+      "theme": "트럼프 행정부 통상·환율·금리 압박",
+      "article_count": 2,
+      "daily_average": 2.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 2,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T092",
+      "theme": "상장제도·자본시장 구조·투자자보호 개편",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T101",
+      "theme": "K방산 수출·현지생산·공급망 협력",
+      "article_count": 2,
+      "daily_average": 2.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 2,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T111",
+      "theme": "한국 경제성장 전망·장기 성장 진단",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W50",
+      "theme_id": "T120",
+      "theme": "CPTPP 가입·메가 FTA 통상전략",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
     }
   ]
 }
