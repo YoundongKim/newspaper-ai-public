@@ -1,0 +1,685 @@
+{
+  "schema_version": "1.0",
+  "copyright_policy": {
+    "full_article_text_exported": false,
+    "summaries_independently_written": true
+  },
+  "report_date": "2026-12-04",
+  "as_of": "2026-12-07T03:05:03+09:00",
+  "run_kind": "recovery",
+  "status": "partial",
+  "kr_trade_date": "2026-12-03",
+  "us_previous_completed_trade_date": "2026-12-02",
+  "is_new_kr_session": true,
+  "revision_note": "신규 복구 기록: 12/4 03시 예약이 실행되지 않아 비어 있던 12/3 국내장 세션을 12/7 실행 중 사후 조사했다. 조사 기준시각은 as_of이며 12/4 03시 스냅샷이 아니다. 12/3 이후 정보(12/3·12/4 미국장, 12/4 국내장)는 12/3 국내장 원인으로 쓰지 않고 next_kr_signals에만 기록했다.",
+  "scheduled_cutoff": "2026-12-04T02:57:00+09:00",
+  "timing": {
+    "research_start": "2026-12-07T02:57:44+09:00",
+    "research_as_of": "2026-12-07T03:05:03+09:00",
+    "us_quote_times": "12/2 미국 정규장 종가(12/3 06:00 KST 확정). 12/3 미국장 종가는 다음 국내장 신호.",
+    "research_caveat": "사후 복구. 실제 조사는 12/7 새벽에 수행했고 이후에 알려진 사건은 소급해 원인으로 쓰지 않았다."
+  },
+  "market_calendar": {
+    "kr_regular_open": "2026-12-03T09:00:00+09:00",
+    "kr_regular_close": "2026-12-03T15:30:00+09:00",
+    "kr_session_note": "12/3(목) KRX 정규장 통상 운영",
+    "us_prior_regular_open": "2026-12-02T23:30:00+09:00",
+    "us_prior_regular_close": "2026-12-03T06:00:00+09:00",
+    "us_current_regular_open": "2026-12-03T23:30:00+09:00",
+    "us_current_regular_close": "2026-12-04T06:00:00+09:00",
+    "us_eastern_offset": "-05:00",
+    "us_dst": false,
+    "source_ids": [
+      "US02_HLKR"
+    ]
+  },
+  "summary": "12월 3일 코스피는 +3.17%(5518.27)로 6거래일 연속 올랐고 삼성전자는 +2.81%(20만1000원), SK하이닉스는 +3.56%(133만7000원)였다. 개장 전 미국 SOX는 -2.59%였는데 두 종목이 올라 미국 신호와 반대로 움직였다. 삼성은 외국인 약 3033억원 순매수, 하이닉스는 외국인 약 297억원 순매도였다. 상승 원인으로 보도된 낙폭 과대 가치 정상화는 근거가 약하며 지배적 설명은 불명확하다.",
+  "us_current": {
+    "session_date": "2026-12-03",
+    "status": "closed",
+    "as_of": "2026-12-07T03:05:03+09:00",
+    "attribution_boundary": "12/3 미국 정규장은 12/3 국내장 마감 이후(23:30 KST 개장, 12/4 06:00 KST 마감)에 진행됐다. 12/4 국내장 신호로만 사용하며 12/3 국내장 원인으로 쓰지 않는다.",
+    "calendar_source_ids": [
+      "US03_KUCOIN"
+    ],
+    "metrics": [
+      {
+        "id": "US_SOX_RETURN",
+        "value": 3.9,
+        "unit": "percent",
+        "session_date": "2026-12-03",
+        "observed_at": "2026-12-04T06:00:00+09:00",
+        "available_at": "2026-12-04T06:00:00+09:00",
+        "status": "final",
+        "source_ids": [
+          "US03_KUCOIN",
+          "US03_HLKR"
+        ],
+        "predetermined": false,
+        "level": 10002.29
+      },
+      {
+        "id": "US_MU_RETURN",
+        "value": 5.78,
+        "unit": "percent",
+        "session_date": "2026-12-03",
+        "observed_at": "2026-12-04T06:00:00+09:00",
+        "available_at": "2026-12-04T06:00:00+09:00",
+        "status": "final",
+        "source_ids": [
+          "US03_KUCOIN",
+          "US03_HLKR"
+        ],
+        "predetermined": false,
+        "price": 761.1
+      },
+      {
+        "id": "US_NVDA_RETURN",
+        "value": -0.81,
+        "unit": "percent",
+        "session_date": "2026-12-03",
+        "observed_at": "2026-12-04T06:00:00+09:00",
+        "available_at": "2026-12-04T06:00:00+09:00",
+        "status": "final",
+        "source_ids": [
+          "US03_HLKR"
+        ],
+        "predetermined": false,
+        "note": "KuCoin은 -0.76%(150.57달러)로 전함."
+      }
+    ]
+  },
+  "market_context": [
+    {
+      "id": "US_SOX_RETURN",
+      "value": -2.59,
+      "unit": "percent",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-03T06:00:00+09:00",
+      "available_at": "2026-12-03T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US02_HLKR",
+        "KR03_SPECIAL"
+      ],
+      "predetermined": true,
+      "level": 9626.74
+    },
+    {
+      "id": "US_NASDAQ_RETURN",
+      "value": -0.45,
+      "unit": "percent",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-03T06:00:00+09:00",
+      "available_at": "2026-12-03T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US02_HLKR",
+        "KR03_SPECIAL"
+      ],
+      "predetermined": true,
+      "level": 24689.01
+    },
+    {
+      "id": "US_SP500_RETURN",
+      "value": -0.04,
+      "unit": "percent",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-03T06:00:00+09:00",
+      "available_at": "2026-12-03T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR03_SPECIAL"
+      ],
+      "predetermined": true
+    },
+    {
+      "id": "US_DOW_RETURN",
+      "value": 0.63,
+      "unit": "percent",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-03T06:00:00+09:00",
+      "available_at": "2026-12-03T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR03_SPECIAL"
+      ],
+      "predetermined": true
+    },
+    {
+      "id": "US_NVDA_RETURN",
+      "value": -3.0,
+      "unit": "percent",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-03T06:00:00+09:00",
+      "available_at": "2026-12-03T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US02_HLKR"
+      ],
+      "predetermined": true,
+      "price": 151.72
+    },
+    {
+      "id": "US_MU_RETURN",
+      "value": null,
+      "unit": "percent",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-03T06:00:00+09:00",
+      "available_at": "2026-12-03T06:00:00+09:00",
+      "status": "unavailable",
+      "source_ids": [],
+      "predetermined": true,
+      "missing_reason": "12/2 미국 종가 MU 수익률을 확인한 원출처 미확보(HLKR 12/3 브리핑에 없음)."
+    },
+    {
+      "id": "US_10Y_TREASURY",
+      "value": 5.072,
+      "unit": "percent",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-03T06:00:00+09:00",
+      "available_at": "2026-12-03T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US02_HLKR"
+      ],
+      "predetermined": true
+    },
+    {
+      "id": "BRENT_FRONT_FUTURE_CLOSE",
+      "value": 95.33,
+      "unit": "usd_per_barrel",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-03T06:00:00+09:00",
+      "available_at": "2026-12-03T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US02_HLKR"
+      ],
+      "predetermined": true
+    },
+    {
+      "id": "USDKRW_PRIOR_DAY_CLOSE",
+      "value": 1326.2,
+      "unit": "krw",
+      "session_date": "2026-12-02",
+      "observed_at": "2026-12-02T15:30:00+09:00",
+      "available_at": "2026-12-03T07:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US02_HLKR"
+      ],
+      "predetermined": true
+    },
+    {
+      "id": "KOSPI_RETURN",
+      "value": 3.17,
+      "unit": "percent",
+      "session_date": "2026-12-03",
+      "observed_at": "2026-12-03T15:30:00+09:00",
+      "available_at": "2026-12-03T16:14:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR03_MONEYER"
+      ],
+      "predetermined": false,
+      "close_price": 5518.27
+    },
+    {
+      "id": "KOSDAQ_RETURN",
+      "value": 3.27,
+      "unit": "percent",
+      "session_date": "2026-12-03",
+      "observed_at": "2026-12-03T15:30:00+09:00",
+      "available_at": "2026-12-03T16:14:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR03_MONEYER"
+      ],
+      "predetermined": false
+    },
+    {
+      "id": "KOSPI_FOREIGN_NET",
+      "value": 7467,
+      "unit": "krw_100m",
+      "session_date": "2026-12-03",
+      "observed_at": "2026-12-03T15:30:00+09:00",
+      "available_at": "2026-12-03T16:14:00+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR03_SPECIAL"
+      ],
+      "predetermined": false,
+      "note": "집계 시점별로 약 6570억~1조1500억원(Naver 약 6570억, 저녁 집계 약 1조1500억)까지 차이. 방향은 일치."
+    },
+    {
+      "id": "KOSPI_INSTITUTION_NET",
+      "value": 7321,
+      "unit": "krw_100m",
+      "session_date": "2026-12-03",
+      "observed_at": "2026-12-03T15:30:00+09:00",
+      "available_at": "2026-12-03T16:14:00+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR03_SPECIAL",
+        "KR03_MONEYER"
+      ],
+      "predetermined": false
+    },
+    {
+      "id": "KOSPI_INDIVIDUAL_NET",
+      "value": -24043,
+      "unit": "krw_100m",
+      "session_date": "2026-12-03",
+      "observed_at": "2026-12-03T15:30:00+09:00",
+      "available_at": "2026-12-03T16:14:00+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR03_SPECIAL"
+      ],
+      "predetermined": false
+    },
+    {
+      "id": "USDKRW_DAY_CLOSE",
+      "value": 1321.3,
+      "unit": "krw",
+      "session_date": "2026-12-03",
+      "observed_at": "2026-12-03T15:30:00+09:00",
+      "available_at": "2026-12-04T03:43:00+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR03_MONEYER"
+      ],
+      "predetermined": false,
+      "note": "주간거래 종가, 전일 대비 -4.9원."
+    },
+    {
+      "id": "MEM_DRAM_PRICE_CHANGE",
+      "value": null,
+      "unit": "percent",
+      "session_date": "2026-12-03",
+      "observed_at": "2026-12-03T15:30:00+09:00",
+      "available_at": null,
+      "status": "unavailable",
+      "source_ids": [],
+      "predetermined": false,
+      "missing_reason": "12/3 신규 DRAM·NAND 가격 지표를 원출처로 확인하지 못함."
+    }
+  ],
+  "equities": [
+    {
+      "ticker": "005930",
+      "company": "삼성전자",
+      "kr_trade_date": "2026-12-03",
+      "price": {
+        "venue": "KRX",
+        "session": "regular_close",
+        "currency": "KRW",
+        "previous_close": 195500,
+        "open": null,
+        "close": 201000,
+        "return_pct": 2.813299,
+        "gap_return_pct": null,
+        "intraday_return_pct": null,
+        "source_ids": [
+          "KR03_SPECIAL",
+          "KR03_MONEYER"
+        ],
+        "intraday_low": null,
+        "intraday_high": null,
+        "volume": null,
+        "volume_status": "unavailable",
+        "missing_reason": "KRX 원표 미접근. 종가·등락률은 스페셜타임스와 moneyer(복수 보도)가 일치. 시가·장중 고저·거래량은 사후 복구 조사에서 확인하지 못함."
+      },
+      "summary": "KRX 정규장 19만5500원→20만1000원(+2.81%)으로 14거래일 만에 20만원을 넘겼다. 코스피(+3.17%)보다 0.36%p 덜 올랐다. 미국 SOX -2.59%에도 올랐고 외국인 약 3033억원 순매수가 확인됐다. 상승 원인은 낙폭 과대 해석이 보이나 약한 근거(낮음)이며 불명확한 부분이 크다.",
+      "top_driver_ids": [
+        "F14_POSITIONING"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "F14_POSITIONING",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "지속(고점 대비 낙폭 과대 인식)",
+          "reason": "대신증권 해석으로 삼성전자·SK하이닉스·코스피가 고점 대비 약 45%·54%·40% 낮은 상태라 외국인·기관의 가치 정상화 매수가 들어왔다고 보도됐다. 12/2까지 5거래일 급등한 뒤에도 매수가 이어졌다.",
+          "counterevidence": "직전 5거래일 급등 뒤라는 점에서 차익실현 압력도 같은 기사에서 언급됐다. 낙폭 과대라는 설명은 매수 결과를 사후 해석한 것으로, 그날 원인으로 검증되지 않았다.",
+          "source_ids": [
+            "KR03_SPECIAL"
+          ]
+        },
+        {
+          "factor_id": "F05_FOREIGN_FLOW",
+          "direction": "positive",
+          "relation": "confirmation",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "지속",
+          "reason": "삼성전자 외국인 약 3033억원 순매수, 코스피 외국인 약 7467억원·기관 약 7321억원 순매수, 개인 약 2조4043억원 순매도. 삼성은 장 마감에 걸쳐 20만원 위(종가 20만1000원)를 회복했다.",
+          "counterevidence": "수급은 가격 상승의 결과이기도 해 원인으로 단정하지 않는다. 시장 전체 수급과 종목별 수급은 구분했다. 같은 날 하이닉스는 외국인이 순매도했다.",
+          "source_ids": [
+            "KR03_SPECIAL",
+            "KR03_MONEYER"
+          ]
+        },
+        {
+          "factor_id": "F01_US_SEMI",
+          "direction": "negative",
+          "relation": "countervailing",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-03T06:00:00+09:00",
+          "new_or_repeated": "신규(미국 반도체 반락)",
+          "reason": "12/2 미국 정규장에서 SOX -2.59%, NVDA -3.00%, 나스닥 -0.45%였다. 개장 전 확정된 하락 신호였지만 삼성전자는 +2.81% 올랐다.",
+          "counterevidence": "국내 보도는 미국 반도체 약세를 상승 요인이 아니라 장 초반 부담으로 언급했다. 한 사례라 미국 신호가 약해졌다고 일반화할 수 없다.",
+          "source_ids": [
+            "US02_HLKR",
+            "KR03_SPECIAL"
+          ]
+        },
+        {
+          "factor_id": "F12_POLICY",
+          "direction": "negative",
+          "relation": "countervailing",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": null,
+          "new_or_repeated": "신규(엔비디아 중국 우회 반출 의혹·수출통제 경계)",
+          "reason": "엔비디아 젠슨 황의 비공개 청문 증언에서 일부 칩의 중국 우회 반출이 있었다는 하원 민주당 간사 발언과 수출통제 재경계가 미국 반도체 약세 원인으로 보도됐다.",
+          "counterevidence": "삼성전자는 이를 무시하고 상승했다. 국내 영향 경로는 기사 해석이며 직접 검증되지 않았다.",
+          "source_ids": [
+            "US02_HLKR",
+            "KR03_SPECIAL"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "KR_005930_RETURN",
+          "value": 2.813299,
+          "unit": "percent",
+          "session_date": "2026-12-03",
+          "observed_at": "2026-12-03T15:30:00+09:00",
+          "available_at": "2026-12-03T16:14:00+09:00",
+          "status": "final",
+          "source_ids": [
+            "KR03_SPECIAL",
+            "KR03_MONEYER"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_005930_EXCESS_VS_KOSPI",
+          "value": -0.36,
+          "unit": "percentage_point",
+          "session_date": "2026-12-03",
+          "observed_at": "2026-12-03T15:30:00+09:00",
+          "available_at": "2026-12-03T16:14:00+09:00",
+          "status": "computed",
+          "source_ids": [
+            "KR03_SPECIAL",
+            "KR03_MONEYER"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_005930_FOREIGN_NET",
+          "value": 3033,
+          "unit": "krw_100m",
+          "session_date": "2026-12-03",
+          "observed_at": "2026-12-03T15:30:00+09:00",
+          "available_at": "2026-12-03T16:14:00+09:00",
+          "status": "reported",
+          "source_ids": [
+            "KR03_SPECIAL"
+          ],
+          "predetermined": false
+        }
+      ],
+      "next_checks": [
+        "12/3 미국장 반등(SOX +3.90%) 이후 12/4 갭과 장중 흐름",
+        "20만원 안착 여부"
+      ]
+    },
+    {
+      "ticker": "000660",
+      "company": "SK하이닉스",
+      "kr_trade_date": "2026-12-03",
+      "price": {
+        "venue": "KRX",
+        "session": "regular_close",
+        "currency": "KRW",
+        "previous_close": 1291000,
+        "open": null,
+        "close": 1337000,
+        "return_pct": 3.563129,
+        "gap_return_pct": null,
+        "intraday_return_pct": null,
+        "source_ids": [
+          "KR03_SPECIAL",
+          "KR03_MONEYER"
+        ],
+        "intraday_low": null,
+        "intraday_high": null,
+        "volume": null,
+        "volume_status": "unavailable",
+        "missing_reason": "KRX 원표 미접근. 종가·등락률은 스페셜타임스와 moneyer(복수 보도)가 일치. 시가·장중 고저·거래량은 사후 복구 조사에서 확인하지 못함."
+      },
+      "summary": "KRX 정규장 129만1000원→133만7000원(+3.56%)으로 21거래일 만에 130만원 위에서 마감했고 코스피(+3.17%)보다 0.39%p 더 올랐다. 외국인은 약 297억원 순매도였는데도 올랐고 미국 SOX도 -2.59%였다. 외국인 순매도·미국 약세라는 반례가 겹쳐 상승 원인은 불명확하다.",
+      "top_driver_ids": [
+        "F14_POSITIONING"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "F14_POSITIONING",
+          "direction": "positive",
+          "relation": "candidate_driver",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "지속(고점 대비 낙폭 과대 인식)",
+          "reason": "SK하이닉스는 종가 133만7000원으로 21거래일 만에 130만원을 회복했다. 낙폭 과대(고점 대비 약 -54%)에 따른 가치 정상화 매수 해석이 보도됐다.",
+          "counterevidence": "외국인은 순매도(약 -297억원)였고 상승 원인을 직접 확인한 증거는 없다. 해석은 사후 기사에 근거한다.",
+          "source_ids": [
+            "KR03_SPECIAL"
+          ]
+        },
+        {
+          "factor_id": "F05_FOREIGN_FLOW",
+          "direction": "negative",
+          "relation": "countervailing",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "신규(외국인 순매도에도 상승)",
+          "reason": "하이닉스 외국인은 약 297억원 순매도였는데 주가는 +3.56% 올랐다. 같은 날 삼성전자는 외국인이 3033억원 순매수했다.",
+          "counterevidence": "다른 집계는 12/3 하이닉스 외국인 순매도를 약 748억원으로 전한다(범위·시점 차이로 보임). 방향은 같다. 기관·개인 종목별 수치는 미확보.",
+          "source_ids": [
+            "KR03_SPECIAL",
+            "KR04_KBTHINK"
+          ]
+        },
+        {
+          "factor_id": "F01_US_SEMI",
+          "direction": "negative",
+          "relation": "countervailing",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-03T06:00:00+09:00",
+          "new_or_repeated": "신규(미국 반도체 반락)",
+          "reason": "12/2 미국 SOX -2.59%, NVDA -3.00%인데도 하이닉스는 +3.56%였다.",
+          "counterevidence": "한 사례다. 12/3 미국장에서는 SOX가 +3.90%로 반등해 다음 국내장 신호로 기록한다.",
+          "source_ids": [
+            "US02_HLKR",
+            "KR03_SPECIAL"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "KR_000660_RETURN",
+          "value": 3.56313,
+          "unit": "percent",
+          "session_date": "2026-12-03",
+          "observed_at": "2026-12-03T15:30:00+09:00",
+          "available_at": "2026-12-03T16:14:00+09:00",
+          "status": "final",
+          "source_ids": [
+            "KR03_SPECIAL",
+            "KR03_MONEYER"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_000660_EXCESS_VS_KOSPI",
+          "value": 0.39,
+          "unit": "percentage_point",
+          "session_date": "2026-12-03",
+          "observed_at": "2026-12-03T15:30:00+09:00",
+          "available_at": "2026-12-03T16:14:00+09:00",
+          "status": "computed",
+          "source_ids": [
+            "KR03_SPECIAL",
+            "KR03_MONEYER"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_000660_FOREIGN_NET",
+          "value": -297,
+          "unit": "krw_100m",
+          "session_date": "2026-12-03",
+          "observed_at": "2026-12-03T15:30:00+09:00",
+          "available_at": "2026-12-03T16:14:00+09:00",
+          "status": "reported",
+          "source_ids": [
+            "KR03_SPECIAL"
+          ],
+          "predetermined": false,
+          "note": "kbthink는 같은 날 약 -748억원으로 전함(집계 범위 차이 추정)."
+        }
+      ],
+      "next_checks": [
+        "12/3 미국장 반등 후 12/4 갭",
+        "자사주 매입 진행(일 70만주, 12/15께 완료 예상 보도)과 외국인 순매수 전환 여부"
+      ]
+    }
+  ],
+  "cross_stock_comparison": "하이닉스 +3.56%(코스피 대비 +0.39%p) vs 삼성 +2.81%(-0.36%p). 외국인은 삼성 +3033억원·하이닉스 -297억원으로 갈렸지만 두 종목 모두 올랐다. 수급이 가격 방향과 일치하지 않은 반례다. 두 종목 모두 미국 SOX -2.59%를 무시했다.",
+  "next_kr_signals": [
+    {
+      "factor_id": "F01_US_SEMI",
+      "direction": "positive",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-04T06:00:00+09:00",
+      "new_or_repeated": "신규(미국 반도체 급반등)",
+      "reason": "12/3 미국 정규장 SOX +3.90%(10,002.29), MU +5.78%(761.10달러, 골드만삭스 매수 상향 언급), AMD +7.14%, SK하이닉스 ADR +6.88%. 국내 12/3 마감 이후 일이므로 12/4 국내장 신호로만 기록한다.",
+      "counterevidence": "NVDA는 -0.8%였고 장중 낙폭이 컸다. ADR은 KRX 종가와 별개 시장이다.",
+      "source_ids": [
+        "US03_KUCOIN",
+        "US03_HLKR"
+      ]
+    }
+  ],
+  "research_coverage": {
+    "F01_US_SEMI": "12/2 미국 종가 SOX -2.59%·NVDA -3.00% 확보. MU 종가는 미확보. 두 종목 반례(countervailing). 12/3 미국 반등은 다음 신호.",
+    "F02_GLOBAL_RISK": "코스피 전체 +3.17% 속 전력기기·방산 테마. 종목별 직접 근거 미확보로 미채택.",
+    "F03_RATES": "미 10년물 5.072%. 변화 크지 않아 미채택.",
+    "F04_FX": "원달러 1321.3원(-4.9원). 원화 강세이나 직접 근거 약해 미채택.",
+    "F05_FOREIGN_FLOW": "삼성 +3033억, 하이닉스 -297억(보도). 삼성은 확인 지표, 하이닉스는 반례.",
+    "F06_INSTITUTION_FLOW": "코스피 기관 약 +7321억원. 종목별 기관은 미확보.",
+    "F07_MEMORY_CYCLE": "신규 DRAM·NAND 가격 지표 없음. 미채택.",
+    "F08_HBM_EXECUTION": "당일 신규 HBM 인증·양산 보도 확인 못함.",
+    "F09_AI_CAPEX": "당일 신규 고객 CAPEX 자료 확인 못함.",
+    "F10_EARNINGS": "당일 신규 실적·추정 변화 원문 미확보.",
+    "F11_SUPPLY_CAPEX": "당일 신규 발주·증설 소식 미확인.",
+    "F12_POLICY": "엔비디아 중국 우회 반출 의혹 보도. 반례(낮음).",
+    "F13_CORPORATE": "SK하이닉스 자사주 매입은 진행 중이나 12/3 단일 집행·효과는 미확인.",
+    "F14_POSITIONING": "낙폭 과대 가치 정상화 해석(낮음). 두 종목 1순위.",
+    "F15_NON_MEMORY": "삼성 비메모리 신규 사건 확인 못함."
+  },
+  "shorts_candidates": [
+    {
+      "hook": "미국 반도체 -2.6%인데 삼성전자 20만원·하이닉스 130만원 회복",
+      "why_surprising": "개장 전 확정된 12/2 미국 SOX -2.59%, NVDA -3.00%였는데 두 종목이 +2.8%·+3.6% 올라 직전 5거래일 급등 뒤에도 코스피 +3.17%와 함께 움직였다.",
+      "verified_facts": "12/3 삼성전자 +2.81%(20만1000원, 14거래일 만에 20만원 위), SK하이닉스 +3.56%(133만7000원, 21거래일 만에 130만원 위). 외국인 삼성 약 +3033억원·하이닉스 약 -297억원.",
+      "caveat": "상승 이유는 낙폭 과대·수급 해석이 보도됐을 뿐 검증된 원인이 아니다. 하루 사례로 미국 반도체와의 관계를 일반화할 수 없다. 12/4에는 같은 종목이 -6%대로 크게 반전했다.",
+      "next_check": "12/4 국내장 갭과 장중 흐름(미국 SOX +3.90% 반등 이후)",
+      "source_ids": [
+        "KR03_SPECIAL",
+        "KR03_MONEYER",
+        "US02_HLKR"
+      ]
+    }
+  ],
+  "limitations": [
+    "KRX 시세·수급 원표 미접근. 가격·수급은 복수 보도 인용이며 코스피 수급은 집계 시점별로 차이가 있다.",
+    "삼성·하이닉스 시가·장중 고저·거래량과 종목별 기관·개인 순매매 미확보로 갭·장중 수익률은 null이다.",
+    "사후 복구 조사다. 12/3 이후 사건(12/4 국내 급락 등)은 12/3 원인으로 쓰지 않았다.",
+    "MU 12/2 종가 수익률 미확보. 상관계수에 쓸 수 있는 선행 지표만 predetermined=true로 표시했다.",
+    "SK하이닉스 12/3 외국인 순매도 금액은 출처별로 약 -297억원과 약 -748억원으로 다르다(집계 범위 추정)."
+  ],
+  "sources": [
+    {
+      "id": "KR03_SPECIAL",
+      "title": "삼성전자 20만원·SK하이닉스 130만원 회복…외국인·기관 순매수",
+      "publisher": "스페셜타임스",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493640",
+      "published_at": "2026-12-03T16:14:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR03_MONEYER",
+      "title": "오늘의 증시 — 12월 3일 코스피 3.17% 오른 5,518 마감·코스닥 756, 외국인·기관 쌍끌이와 전력기기·방산주가 올린 이유",
+      "publisher": "스타트업 사업정보(moneyer)",
+      "url": "https://moneyer.genaian.com/todays-stock-market-12-03-kospi-kosdaq-close/",
+      "published_at": "2026-12-04T03:43:00+09:00",
+      "source_type": "market_commentary"
+    },
+    {
+      "id": "US02_HLKR",
+      "title": "12/3 삼전닉스 — 미 반도체 2.6% 하락에 추정가 종가 부근 · HLKR",
+      "publisher": "HLKR 리서치",
+      "url": "https://hlkr.co.kr/report/2026-12-03-daily-market-summary",
+      "published_at": "2026-12-03T07:00:00+09:00",
+      "source_type": "market_commentary"
+    },
+    {
+      "id": "US03_KUCOIN",
+      "title": "U.S. tech stocks rally as the Philadelphia Semiconductor Index surpasses 10,000",
+      "publisher": "KuCoin News",
+      "url": "https://www.kucoin.com/news/flash/u-s-tech-stocks-rally-as-philly-semicon-index-surpasses-10-000",
+      "published_at": null,
+      "source_type": "market_commentary"
+    },
+    {
+      "id": "US03_HLKR",
+      "title": "12/4 삼전닉스 — 미 반도체 3.9% 반등에 추정가 종가 위 · HLKR",
+      "publisher": "HLKR 리서치",
+      "url": "https://hlkr.co.kr/report/2026-12-04-daily-market-summary",
+      "published_at": "2026-12-04T07:00:00+09:00",
+      "source_type": "market_commentary"
+    },
+    {
+      "id": "KR04_KBTHINK",
+      "title": "다시 돌아온 AI 우려…SK하이닉스 주가, 자사주 매입이 떠받칠까",
+      "publisher": "KB Think",
+      "url": "https://kbthink.com/news-list/view.html?newsId=20261206085517111",
+      "published_at": null,
+      "source_type": "news_reporting"
+    }
+  ]
+}
