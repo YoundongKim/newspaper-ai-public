@@ -3,7 +3,7 @@
 매일경제 × 한국경제 실제 지면(A1-A10) 기사에서 관측된 경제·산업 Theme, Candidate, Narrative의 읽기 전용 공개 데이터입니다.
 
 Collection period: 2026-04-01 ~ 2026-12-07
-Generated: 2026-12-06T21:23:50+00:00
+Generated: 2026-12-07T04:28:08+00:00
 Coverage: 매일경제, 한국경제 / A1-A10
 Verified articles exported for collection period: 12564
 
