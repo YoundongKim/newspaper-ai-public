@@ -4,706 +4,732 @@
     "full_article_text_exported": false,
     "summaries_independently_written": true
   },
-  "report_date": "2026-12-07",
-  "as_of": "2026-12-07T03:05:05+09:00",
+  "report_date": "2026-12-08",
+  "as_of": "2026-12-08T03:04:07+09:00",
   "run_kind": "scheduled",
   "status": "partial",
-  "kr_trade_date": "2026-12-04",
-  "us_previous_completed_trade_date": "2026-12-03",
+  "kr_trade_date": "2026-12-07",
+  "us_previous_completed_trade_date": "2026-12-04",
   "is_new_kr_session": true,
-  "scheduled_cutoff": "2026-12-07T02:57:00+09:00",
+  "scheduled_cutoff": "2026-12-08T02:57:00+09:00",
   "timing": {
-    "research_start": "2026-12-07T02:57:44+09:00",
-    "research_as_of": "2026-12-07T03:05:05+09:00",
-    "us_quote_times": "12/4 미국 정규장은 12/5 06:00 KST에 마감했다(다음 국내장 신호). 12/3 미국 종가는 12/4 06:00 KST에 확정됐고 12/4 국내장을 선행했다. 12/7 미국장은 12/7 23:30 KST 개장 예정이며 아직 열리지 않았다.",
-    "research_caveat": "Claude 예약(02:57) 실행이며 03:00 정각 스냅샷이 아닌 실제 조사 기준시각이다. 직전 완료 국내장은 12/4(금)이다. 12/5·12/6 주말은 국내 휴장이다."
+    "research_start": "2026-12-08T02:57:42+09:00",
+    "research_as_of": "2026-12-08T03:04:07+09:00",
+    "us_quote_times": "12/4 미국 종가는 12/7 국내장 개장 전에 확정됐다. 12/7 미국장은 12/7 23:30 KST에 개장해 조사 시점에 진행 중이며 12/8 06:00 KST 마감 예정이다.",
+    "research_caveat": "Claude 예약(02:57) 실행의 실제 조사 기준시각이다. 직전 완료 국내장은 12/7(월)이다. 12/7 미국장 수치는 확인 가능한 가장 늦은 장중 보도(11:31 ET까지)이며 종가가 아니다."
   },
   "market_calendar": {
-    "kr_regular_open": "2026-12-04T09:00:00+09:00",
-    "kr_regular_close": "2026-12-04T15:30:00+09:00",
-    "kr_session_note": "12/4(금) KRX 정규장 통상 운영. 코스피 매도 사이드카 14:43, 코스닥 14:13. 12/5·12/6은 주말 휴장, 12/7(월) 09:00 개장 예정.",
-    "us_prior_regular_open": "2026-12-03T23:30:00+09:00",
-    "us_prior_regular_close": "2026-12-04T06:00:00+09:00",
-    "us_current_regular_open": "2026-12-04T23:30:00+09:00",
-    "us_current_regular_close": "2026-12-05T06:00:00+09:00",
+    "kr_regular_open": "2026-12-07T09:00:00+09:00",
+    "kr_regular_close": "2026-12-07T15:30:00+09:00",
+    "kr_session_note": "12/7(월) KRX 정규장. 12/8(화) 09:00 개장 예정.",
+    "us_prior_regular_open": "2026-12-04T23:30:00+09:00",
+    "us_prior_regular_close": "2026-12-05T06:00:00+09:00",
+    "us_current_regular_open": "2026-12-07T23:30:00+09:00",
+    "us_current_regular_close": "2026-12-08T06:00:00+09:00",
     "us_eastern_offset": "-05:00",
     "us_dst": false,
     "source_ids": [
-      "US04_SWING"
+      "US04_SWING",
+      "US07_BNN_AP"
     ]
   },
-  "summary": "12월 4일 코스피는 +1.83%로 출발해 장중 +2.98%까지 올랐다가 -5.01%(5241.55)로 마감했고 6거래일 연속 상승이 끝났다. 삼성전자는 -6.07%(18만8800원), SK하이닉스는 -6.28%(125만3000원)였다. 개장 전 미국 SOX +3.90% 호재가 있었지만 WSJ의 OpenAI 매출 정체 보도가 AI 투자 기대를 흔들었다는 해석이 장중 반전의 계기로 지목됐다(확신도 중간, 시점 일치이며 원인 확정 아님). 12/4 미국장 마감 후 SOX -6.40%·NVDA -7.81%, 엔비디아의 늦은 10-Q와 약한 고용이 다음 국내장(12/7) 신호다.",
+  "summary": "12월 7일 코스피는 +1.90%로 출발했다가 -0.34%(5223.94)로 마감했다. 삼성전자는 -1.75%(18만5500원), SK하이닉스는 -1.52%(123만4000원)로 2거래일 연속 하락했다. 12/4 미국 SOX -6.40%에도 두 종목은 2%대 상승 출발했으나 시초가 대비 약 4% 밀렸다. AI 수익성 우려와 엔비디아의 보고 지연·대만 출하 재검토가 설명 후보로 거론되지만 모두 개장 전에 알려진 재료라 확신도는 낮다. SK하이닉스는 자사주 매입으로 추정되는 약 8410억원 순매수에도 내렸다.",
   "us_current": {
-    "session_date": "2026-12-04",
-    "status": "closed",
-    "as_of": "2026-12-07T03:05:05+09:00",
-    "attribution_boundary": "12/4 미국 정규장은 12/4 국내장 마감 이후(23:30 KST 개장, 12/5 06:00 KST 마감) 진행됐다. 12/7 국내장 신호로만 쓰며 12/4 국내장 원인으로 쓰지 않는다. 12/7 미국 세션은 12/7 23:30 KST 개장 예정으로 아직 열리지 않았다.",
+    "session_date": "2026-12-07",
+    "status": "intraday",
+    "as_of": "2026-12-08T03:04:07+09:00",
+    "attribution_boundary": "12/7 미국 정규장은 12/7 국내장 마감 이후 시작했다. 12/8 국내장 신호로만 쓰며 12/7 국내장 원인으로 쓰지 않는다.",
     "calendar_source_ids": [
-      "US04_SWING"
+      "US07_BNN_AP"
     ],
     "metrics": [
       {
         "id": "US_SOX_RETURN",
-        "value": -6.4,
+        "value": -4.72,
         "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-07T23:32:00+09:00",
+        "available_at": "2026-12-07T23:32:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_CEOECON",
-          "US04_SWING",
-          "US04_DAILYFIN"
+          "US07_CHICK_NDX"
         ],
         "predetermined": false,
-        "level": 9362.48,
-        "note": "주간 +1.91%, 2026-06-22 고점 대비 약 -36%(Daily Financial)."
+        "note": "개장 직후(09:32 ET) 값. 단일 출처이며 이후 값과 다를 수 있음."
       },
       {
         "id": "US_NASDAQ_RETURN",
-        "value": -2.37,
+        "value": -1.58,
         "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T01:31:00+09:00",
+        "available_at": "2026-12-08T01:31:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_CEOECON",
-          "US04_SWING"
+          "US07_FOOL"
         ],
         "predetermined": false,
-        "level": 24186.78
+        "level": 23804,
+        "note": "11:31 ET."
       },
       {
         "id": "US_SP500_RETURN",
-        "value": -1.47,
+        "value": -1.07,
         "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T01:31:00+09:00",
+        "available_at": "2026-12-08T01:31:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_CEOECON",
-          "US04_SWING"
+          "US07_FOOL"
         ],
         "predetermined": false,
-        "level": 7297.07
+        "level": 7219,
+        "note": "11:31 ET."
       },
       {
         "id": "US_DOW_RETURN",
-        "value": -0.77,
+        "value": -0.55,
         "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T01:31:00+09:00",
+        "available_at": "2026-12-08T01:31:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_CEOECON",
-          "US04_SWING"
+          "US07_FOOL"
         ],
         "predetermined": false,
-        "level": 50760.79
+        "level": 50480,
+        "note": "11:31 ET."
       },
       {
         "id": "US_NVDA_RETURN",
-        "value": -7.81,
+        "value": -5.84,
         "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T01:31:00+09:00",
+        "available_at": "2026-12-08T01:31:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_CEOECON",
-          "US04_SWING"
+          "US07_FOOL"
         ],
         "predetermined": false,
-        "price": 138.81
-      },
-      {
-        "id": "US_AMD_RETURN",
-        "value": -8.01,
-        "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US04_CEOECON",
-          "US04_SWING"
-        ],
-        "predetermined": false,
-        "note": "Swingfolio는 -8.02%."
-      },
-      {
-        "id": "US_AVGO_RETURN",
-        "value": -7.82,
-        "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US04_CEOECON",
-          "US04_SWING"
-        ],
-        "predetermined": false,
-        "price": 317.18
+        "note": "11:31 ET. 10:47 ET에는 -6.94%."
       },
       {
         "id": "US_MU_RETURN",
-        "value": -4.47,
+        "value": -8.78,
         "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T00:47:00+09:00",
+        "available_at": "2026-12-08T00:47:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_SWING"
+          "US07_TOPSTAR"
         ],
         "predetermined": false,
-        "note": "단일 출처."
+        "note": "10:47 ET. 10:06 ET -8.20%(더페어)."
+      },
+      {
+        "id": "US_AVGO_RETURN",
+        "value": -3.67,
+        "unit": "percent",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T00:47:00+09:00",
+        "available_at": "2026-12-08T00:47:00+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "US07_TOPSTAR"
+        ],
+        "predetermined": false,
+        "note": "10:47 ET."
+      },
+      {
+        "id": "US_AMD_RETURN",
+        "value": -5.8,
+        "unit": "percent",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T00:54:56+09:00",
+        "available_at": "2026-12-08T00:54:56+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "US07_CHIPDISPATCH"
+        ],
+        "predetermined": false,
+        "note": "정확한 시세 시각 미표기. 기사 게시 시각을 기준시각으로 기록."
       },
       {
         "id": "US_TSM_RETURN",
         "value": null,
         "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
+        "session_date": "2026-12-07",
+        "observed_at": null,
+        "available_at": null,
         "status": "unavailable",
         "source_ids": [],
         "predetermined": false,
-        "missing_reason": "12/4 TSMC ADR 종가 수익률을 다룬 원출처를 찾지 못함."
-      },
-      {
-        "id": "US_ORCL_RETURN",
-        "value": -9.44,
-        "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US04_CEOECON"
-        ],
-        "predetermined": false
+        "missing_reason": "시각·시간대가 분명한 TSMC ADR 장중 수익률 미확보."
       },
       {
         "id": "US_VIX_CLOSE",
-        "value": 21.67,
+        "value": 23.02,
         "unit": "index",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T00:47:00+09:00",
+        "available_at": "2026-12-08T00:47:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_CEOECON",
-          "US04_SWING"
+          "US07_TOPSTAR"
         ],
         "predetermined": false,
-        "change_pct": 17.4
+        "note": "종가가 아닌 10:47 ET 장중치(+6.23%)."
       },
       {
         "id": "US_10Y_TREASURY",
         "value": 5.02,
         "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T00:06:00+09:00",
+        "available_at": "2026-12-08T00:06:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_SWING",
-          "US04_DAILYFIN"
+          "US07_THEFAIR",
+          "US07_BNN_AP"
         ],
         "predetermined": false,
-        "note": "전일 5.08%."
+        "note": "10:06 ET 장중."
       },
       {
         "id": "WTI_FRONT_FUTURE_CLOSE",
-        "value": 83.0,
+        "value": 83.28,
         "unit": "usd_per_barrel",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-08T00:06:00+09:00",
+        "available_at": "2026-12-08T00:06:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_SWING"
-        ],
-        "predetermined": false
-      },
-      {
-        "id": "DXY",
-        "value": 104.94,
-        "unit": "index",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T06:00:00+09:00",
-        "available_at": "2026-12-05T06:00:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US04_SWING"
-        ],
-        "predetermined": false
-      },
-      {
-        "id": "US_NFP_NOV_CHANGE",
-        "value": -6,
-        "unit": "thousand_jobs",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-04T22:30:00+09:00",
-        "available_at": "2026-12-04T22:30:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US04_DAILYFIN"
+          "US07_THEFAIR"
         ],
         "predetermined": false,
-        "note": "예상 +90천명. 9~10월 합산 -78천명 하향 수정, 실업률 4.0%(예상 4.1%)."
+        "note": "종가가 아닌 장중치."
       },
       {
-        "id": "US_NVDA_AFTER_HOURS_RETURN",
-        "value": -2.7,
-        "unit": "percent",
-        "session_date": "2026-12-04",
-        "observed_at": "2026-12-05T07:44:00+09:00",
-        "available_at": "2026-12-05T07:48:00+09:00",
-        "status": "intraday_snapshot",
+        "id": "BRENT_FRONT_FUTURE_CLOSE",
+        "value": 92.17,
+        "unit": "usd_per_barrel",
+        "session_date": "2026-12-07",
+        "observed_at": "2026-12-07T23:58:00+09:00",
+        "available_at": "2026-12-07T23:58:00+09:00",
+        "status": "intraday",
         "source_ids": [
-          "US04_NVDA_SA"
+          "US07_BNN_AP"
         ],
         "predetermined": false,
-        "note": "NT 10-Q 제출 직후 시간외. Daily Financial은 약 -4%로 전함."
+        "note": "종가가 아닌 장중치(+0.6%, 09:58 ET)."
       }
     ]
   },
   "market_context": [
     {
       "id": "US_SOX_RETURN",
-      "value": 3.9,
+      "value": -6.4,
       "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_KUCOIN",
-        "US03_HLKR"
+        "US04_CEOECON",
+        "US04_SWING",
+        "US04_DAILYFIN"
       ],
       "predetermined": true,
-      "level": 10002.29
+      "level": 9362.48
     },
     {
       "id": "US_NASDAQ_RETURN",
-      "value": 0.34,
+      "value": -2.37,
       "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_KUCOIN",
-        "US03_HLKR"
+        "US04_CEOECON",
+        "US04_SWING"
       ],
       "predetermined": true,
-      "level": 24773.02
+      "level": 24186.78
     },
     {
       "id": "US_SP500_RETURN",
-      "value": 0.06,
+      "value": -1.47,
       "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_KUCOIN"
+        "US04_CEOECON",
+        "US04_SWING"
       ],
       "predetermined": true,
-      "level": 7405.98
+      "level": 7297.07
     },
     {
       "id": "US_DOW_RETURN",
-      "value": -0.2,
+      "value": -0.77,
       "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_KUCOIN"
+        "US04_CEOECON",
+        "US04_SWING"
       ],
       "predetermined": true,
-      "level": 51156.87
+      "level": 50760.79
     },
     {
       "id": "US_NVDA_RETURN",
-      "value": -0.81,
+      "value": -7.81,
       "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_HLKR"
+        "US04_CEOECON",
+        "US04_SWING"
       ],
-      "predetermined": true,
-      "price": 150.49,
-      "note": "KuCoin은 -0.76%(150.57달러)로 전함. 장중 최대 약 -4%."
-    },
-    {
-      "id": "US_MU_RETURN",
-      "value": 5.78,
-      "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US03_KUCOIN",
-        "US03_HLKR"
-      ],
-      "predetermined": true,
-      "price": 761.1,
-      "note": "골드만삭스 매수 상향 언급."
+      "predetermined": true
     },
     {
       "id": "US_AMD_RETURN",
-      "value": 7.14,
+      "value": -8.01,
       "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_KUCOIN"
+        "US04_CEOECON",
+        "US04_SWING"
       ],
       "predetermined": true
     },
     {
       "id": "US_AVGO_RETURN",
-      "value": 1.09,
+      "value": -7.82,
       "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_KUCOIN"
+        "US04_CEOECON",
+        "US04_SWING"
+      ],
+      "predetermined": true
+    },
+    {
+      "id": "US_MU_RETURN",
+      "value": -4.47,
+      "unit": "percent",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US04_SWING",
+        "US04_JOURNALARTA"
       ],
       "predetermined": true
     },
     {
       "id": "US_TSM_RETURN",
-      "value": 1.47,
-      "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US03_KUCOIN"
-      ],
-      "predetermined": true,
-      "note": "TSMC ADR."
-    },
-    {
-      "id": "US_SKHYNIX_ADR_RETURN",
-      "value": 6.88,
-      "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US03_KUCOIN"
-      ],
-      "predetermined": true,
-      "note": "미국 상장 SK하이닉스 ADR. KRX 정규장 종가와 별개 시장·시간대."
-    },
-    {
-      "id": "US_VIX_CLOSE",
       "value": null,
-      "unit": "index",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "unit": "percent",
+      "session_date": "2026-12-04",
+      "observed_at": null,
+      "available_at": null,
       "status": "unavailable",
       "source_ids": [],
       "predetermined": true,
-      "missing_reason": "12/3 VIX 종가 원출처 미확보."
+      "missing_reason": "12/4 TSMC ADR 종가 수익률 원출처를 이번에도 확보하지 못함."
+    },
+    {
+      "id": "US_VIX_CLOSE",
+      "value": 21.67,
+      "unit": "index",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US04_CEOECON",
+        "US04_SWING"
+      ],
+      "predetermined": true
     },
     {
       "id": "US_10Y_TREASURY",
-      "value": 5.08,
+      "value": 5.02,
       "unit": "percent",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_HLKR"
+        "US04_SWING",
+        "US04_DAILYFIN"
       ],
       "predetermined": true
     },
     {
       "id": "WTI_FRONT_FUTURE_CLOSE",
-      "value": 84.21,
+      "value": 83.0,
       "unit": "usd_per_barrel",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_HLKR"
-      ],
-      "predetermined": true,
-      "note": "KuCoin은 84.36달러(-3.02%)로 전함."
-    },
-    {
-      "id": "BRENT_FRONT_FUTURE_CLOSE",
-      "value": 92.77,
-      "unit": "usd_per_barrel",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US03_HLKR"
+        "US04_SWING"
       ],
       "predetermined": true
     },
     {
-      "id": "DXY",
+      "id": "BRENT_FRONT_FUTURE_CLOSE",
       "value": null,
-      "unit": "index",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-04T06:00:00+09:00",
-      "available_at": "2026-12-04T06:00:00+09:00",
+      "unit": "usd_per_barrel",
+      "session_date": "2026-12-04",
+      "observed_at": null,
+      "available_at": null,
       "status": "unavailable",
       "source_ids": [],
       "predetermined": true,
-      "missing_reason": "12/3 DXY 종가 원출처 미확보."
+      "missing_reason": "12/4 브렌트 결제가 원출처 미확보."
     },
     {
-      "id": "USDKRW_PRIOR_DAY_CLOSE",
-      "value": 1321.3,
-      "unit": "krw",
-      "session_date": "2026-12-03",
-      "observed_at": "2026-12-03T15:30:00+09:00",
-      "available_at": "2026-12-04T07:00:00+09:00",
+      "id": "DXY",
+      "value": 104.94,
+      "unit": "index",
+      "session_date": "2026-12-04",
+      "observed_at": "2026-12-05T06:00:00+09:00",
+      "available_at": "2026-12-05T06:00:00+09:00",
       "status": "final",
       "source_ids": [
-        "US03_HLKR"
+        "US04_SWING"
       ],
       "predetermined": true
     },
     {
       "id": "KOSPI_OPEN_RETURN",
-      "value": 1.83,
+      "value": 1.9046,
       "unit": "percent",
-      "session_date": "2026-12-04",
-      "observed_at": "2026-12-04T09:00:00+09:00",
-      "available_at": "2026-12-06T14:00:00+09:00",
-      "status": "reported",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T09:00:00+09:00",
+      "available_at": "2026-12-07T15:55:00+09:00",
+      "status": "computed",
       "source_ids": [
-        "KR04_FNNEWS"
+        "KR07_GOODKYUNG",
+        "KR07_SISAE"
       ],
       "predetermined": false,
-      "note": "개장 직후 코스피의 전일 종가 대비 상승률. 확인 기사는 사후 보도."
+      "level": 5341.38
     },
     {
       "id": "KOSPI_RETURN",
-      "value": -5.01,
+      "value": -0.336,
       "unit": "percent",
-      "session_date": "2026-12-04",
-      "observed_at": "2026-12-04T15:30:00+09:00",
-      "available_at": "2026-12-04T16:03:48+09:00",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T15:30:00+09:00",
+      "available_at": "2026-12-07T16:01:37+09:00",
       "status": "final",
       "source_ids": [
-        "KR04_BIZWATCH",
-        "KR04_ONBLANC",
-        "KR04_FNNEWS"
+        "KR07_SEDAILY_EN",
+        "KR07_SISAE",
+        "KR07_INEWS24"
       ],
       "predetermined": false,
-      "close_price": 5241.55,
-      "intraday_high_return_pct": 2.98
+      "level": 5223.94,
+      "intraday_low": 5128.12
     },
     {
       "id": "KOSDAQ_RETURN",
-      "value": -5.92,
+      "value": -0.58,
       "unit": "percent",
-      "session_date": "2026-12-04",
-      "observed_at": "2026-12-04T15:30:00+09:00",
-      "available_at": "2026-12-04T16:03:48+09:00",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T15:30:00+09:00",
+      "available_at": "2026-12-07T16:01:37+09:00",
       "status": "final",
       "source_ids": [
-        "KR04_BIZWATCH",
-        "KR04_FNNEWS"
+        "KR07_SEDAILY_EN",
+        "KR07_SISAE"
       ],
       "predetermined": false,
-      "close_price": 711.39
+      "level": 707.27
     },
     {
       "id": "KOSPI_FOREIGN_NET",
-      "value": -9579,
+      "value": -5863,
       "unit": "krw_100m",
-      "session_date": "2026-12-04",
-      "observed_at": "2026-12-04T15:30:00+09:00",
-      "available_at": "2026-12-04T15:54:00+09:00",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T15:30:00+09:00",
+      "available_at": "2026-12-07T16:52:00+09:00",
       "status": "reported",
       "source_ids": [
-        "KR04_BIZWATCH"
+        "KR07_SISAE"
       ],
       "predetermined": false,
-      "note": "장중 11:10 순매수 약 7010억원이 오후 순매도 전환. 머니레시피(pykrx 표기)는 약 -1조3456억원으로 달라 집계 범위(NXT 포함 여부 등) 차이로 추정."
+      "note": "매체별 -5818~-5891억원. 굿모닝경제·아주경제는 -7757~-7778억원(집계 범위·시점 차이로 추정, 미확인)."
     },
     {
       "id": "KOSPI_INSTITUTION_NET",
-      "value": 4633,
+      "value": -3037,
       "unit": "krw_100m",
-      "session_date": "2026-12-04",
-      "observed_at": "2026-12-04T15:30:00+09:00",
-      "available_at": "2026-12-04T15:54:00+09:00",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T15:30:00+09:00",
+      "available_at": "2026-12-07T16:52:00+09:00",
       "status": "reported",
       "source_ids": [
-        "KR04_BIZWATCH"
+        "KR07_SISAE",
+        "KR07_KDF"
       ],
-      "predetermined": false
+      "predetermined": false,
+      "note": "다른 집계는 -2676~-2710억원."
     },
     {
       "id": "KOSPI_INDIVIDUAL_NET",
-      "value": -4442,
+      "value": -17,
       "unit": "krw_100m",
-      "session_date": "2026-12-04",
-      "observed_at": "2026-12-04T15:30:00+09:00",
-      "available_at": "2026-12-04T15:54:00+09:00",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T15:30:00+09:00",
+      "available_at": "2026-12-07T16:52:00+09:00",
       "status": "reported",
       "source_ids": [
-        "KR04_BIZWATCH"
+        "KR07_SISAE"
+      ],
+      "predetermined": false,
+      "note": "다른 집계는 +1427~+1475억원으로 부호가 다름."
+    },
+    {
+      "id": "KOSPI_OTHER_CORP_NET",
+      "value": 8917,
+      "unit": "krw_100m",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T15:30:00+09:00",
+      "available_at": "2026-12-07T16:53:00+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR07_KDF",
+        "KR07_INEWS24"
       ],
       "predetermined": false
     },
     {
-      "id": "USDKRW_DAY_CLOSE",
+      "id": "USDKRW_PRIOR_DAY_CLOSE",
       "value": 1322.7,
-      "unit": "krw",
+      "unit": "krw_per_usd",
       "session_date": "2026-12-04",
       "observed_at": "2026-12-04T15:30:00+09:00",
-      "available_at": "2026-12-05T09:30:00+09:00",
-      "status": "reported",
+      "available_at": "2026-12-04T15:30:00+09:00",
+      "status": "computed",
       "source_ids": [
-        "KR04_ONBLANC",
-        "KR04_FNNEWS"
+        "KR07_EDAILY_FX"
+      ],
+      "predetermined": true,
+      "note": "12/7 종가 1314.4원과 전일 대비 -8.3원에서 역산."
+    },
+    {
+      "id": "USDKRW_DAY_CLOSE",
+      "value": 1314.4,
+      "unit": "krw_per_usd",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T15:30:00+09:00",
+      "available_at": "2026-12-07T17:12:27+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR07_EDAILY_FX"
       ],
       "predetermined": false,
-      "note": "전일 대비 +1.4원."
+      "note": "주간거래 15:30 종가, 장중 저점 1312.8원. 야간거래와 구분."
+    },
+    {
+      "id": "TAIEX_RETURN",
+      "value": -5.07,
+      "unit": "percent",
+      "session_date": "2026-12-07",
+      "observed_at": "2026-12-07T14:30:00+09:00",
+      "available_at": "2026-12-07T16:35:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "TW07_AJU",
+        "TW07_STARTUPFORTUNE"
+      ],
+      "predetermined": false,
+      "note": "대만장은 10:00 KST 개장. 국내장과 겹치며 개장 전 선행치가 아님."
     },
     {
       "id": "KOSPI200_NIGHT_FUTURES_CLOSE",
       "value": null,
-      "unit": "index",
-      "session_date": "2026-12-04",
-      "observed_at": "2026-12-05T06:00:00+09:00",
+      "unit": "percent",
+      "session_date": "2026-12-07",
+      "observed_at": null,
       "available_at": null,
       "status": "unavailable",
       "source_ids": [],
-      "predetermined": false,
-      "missing_reason": "출처 간 야간선물 수치·기준일이 상충해 사용하지 않음."
+      "predetermined": true,
+      "missing_reason": "원출처 수치 미확보."
     },
     {
       "id": "MEM_DRAM_PRICE_CHANGE",
       "value": null,
       "unit": "percent",
-      "session_date": "2026-12-04",
-      "observed_at": "2026-12-04T15:30:00+09:00",
+      "session_date": "2026-12-07",
+      "observed_at": null,
       "available_at": null,
       "status": "unavailable",
       "source_ids": [],
       "predetermined": false,
-      "missing_reason": "12/4 신규 DRAM·NAND 가격 지표를 원출처로 확인하지 못함."
+      "missing_reason": "당일 신규 DRAM 현물·계약 가격 원자료 미확보."
     }
   ],
   "equities": [
     {
       "ticker": "005930",
       "company": "삼성전자",
-      "kr_trade_date": "2026-12-04",
+      "kr_trade_date": "2026-12-07",
       "price": {
         "venue": "KRX",
         "session": "regular_close",
         "currency": "KRW",
-        "previous_close": 201000,
-        "open": null,
-        "close": 188800,
-        "return_pct": -6.069652,
-        "gap_return_pct": null,
-        "intraday_return_pct": null,
+        "previous_close": 188800,
+        "open": 193000,
+        "close": 185500,
+        "return_pct": -1.747881,
+        "gap_return_pct": 2.224576,
+        "intraday_return_pct": -3.88601,
         "source_ids": [
-          "KR04_BIZWATCH",
-          "KR04_ONBLANC",
-          "KR04_FNNEWS"
+          "KR07_SEDAILY_EN",
+          "KR07_INEWS24",
+          "KR07_GETNEWS",
+          "KR07_JKN_FLOW"
         ],
-        "intraday_low": null,
-        "intraday_high": 210500,
+        "intraday_low": 183100,
+        "intraday_high": null,
         "volume": null,
         "volume_status": "unavailable",
-        "missing_reason": "KRX 원표 미접근. 종가·등락률은 비즈워치·onblanc·파이낸셜뉴스가 일치. 장중 고점 21만500원은 복수 보도 일치. 시가·저가·거래량은 확인하지 못해 갭·장중 수익률은 null."
+        "missing_reason": "KRX 원표 미접근. 시가·저가는 getnews·재경일보 보도. 장중 고가·거래량 미확보. 미디어펜의 18만6900원(-1.01%)은 다수 보도와 달라 사용하지 않음."
       },
-      "summary": "KRX 정규장 20만1000원→18만8800원(-6.07%), 코스피(-5.01%)보다 1.06%p 더 내렸다. 장중 21만500원(+4.73%)까지 올랐다가 고점 대비 약 10.3% 반납했고 6거래일 연속 상승이 끝났다. WSJ의 OpenAI 매출 정체 보도 뒤 AI 투자 기대가 흔들렸다는 해석이 가장 많았지만 시점이 겹친 해석이며 원인으로 확정할 수 없다(확신도 중간). 외국인 순매도·기관 순매수가 확인됐다.",
+      "summary": "KRX 정규장 18만8800원→18만5500원(-1.75%), 코스피(-0.34%)보다 1.41%p 더 내렸다. 19만3000원(+2.22%)에 출발했지만 시초가 대비 -3.89%로 마감했다(저가 18만3100원). 설명 후보는 AI 투자 수익성 우려와 엔비디아발 수출통제 불확실성이며 둘 다 확신도 낮음이다. 알려진 악재에도 상승 출발했기 때문에 장중 반전의 원인은 특정하지 못했다.",
       "top_driver_ids": [
         "F09_AI_CAPEX",
-        "F14_POSITIONING"
+        "F12_POLICY"
       ],
       "factor_assessments": [
         {
           "factor_id": "F09_AI_CAPEX",
           "direction": "negative",
           "relation": "candidate_driver",
-          "confidence": "medium",
+          "confidence": "low",
           "evidence_type": "reported_interpretation",
-          "event_window": "during_kr",
-          "event_at": null,
-          "new_or_repeated": "신규(WSJ 보도: OpenAI 연환산 매출 약 500억달러로 정체, 4분기 내부 목표 약 20% 하회)",
-          "reason": "코스피는 +1.83%로 출발해 장중 +2.98%(5682.55)까지 올랐다가 11시경부터 밀려 -5.01%로 마감했고 14:43 코스피 매도 사이드카가 발동했다. 국내 마감·장중 보도 다수가 WSJ의 OpenAI 매출 정체 보도(AI 데이터센터·가속기·HBM 수요 우려)를 하락 계기로 지목했고 미래에셋증권도 해외발 위험회피와 외국인 이탈을 연결했다. 삼성전자 전용 사건이 아니라 AI 투자 사슬 전반의 기대 변화다.",
-          "counterevidence": "WSJ 보도 시각을 확인하지 못해 event_at은 null이다. 소식통 인용 보도이며 OpenAI는 기업(엔터프라이즈) 매출이 3분기에 2배가 됐다고 반박했다. 대신증권 이경민은 AI 산업 성장이 유효하다고 봤다. 코스닥이 -5.92%로 더 크게 빠져 반도체 고유 요인으로 보기 어렵고 하락의 시점 일치는 인과 증명이 아니다.",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-04T22:00:00+09:00",
+          "new_or_repeated": "지속(OpenAI 매출 정체 우려)+주말 신규(엔비디아 분기보고서 지연, TrendForce 2027 AI 서버 전망 하향)",
+          "reason": "마감 보도와 증권사 해설(대신·KB)은 OpenAI 매출 성장 정체 우려와 엔비디아 분기보고서 제출 지연을 반도체 약세 배경으로 꼽았다. TrendForce는 12/4 밤(KST) 2027년 AI 서버 출하 증가율 전망을 36%에서 약 30%로 낮췄다.",
+          "counterevidence": "모두 12/7 개장 전에 알려진 재료인데도 삼성전자는 상승 출발했다. 장중 반전의 새 계기를 특정하지 못했고 TrendForce 하향을 국내 마감 보도가 두 종목 원인으로 직접 지목하지는 않았다.",
           "source_ids": [
-            "KR04_BIZWATCH",
-            "KR04_MT",
-            "KR04_FNNEWS",
-            "KR04_ONBLANC",
-            "WSJ_TNW"
+            "KR07_SISAE",
+            "KR07_JKN_FLOW",
+            "KR07_GETNEWS",
+            "TRENDFORCE_1204",
+            "US04_NVDA_SA"
           ]
         },
         {
-          "factor_id": "F14_POSITIONING",
+          "factor_id": "F12_POLICY",
           "direction": "negative",
           "relation": "candidate_driver",
           "confidence": "low",
-          "evidence_type": "hypothesis",
-          "event_window": "during_kr",
-          "event_at": null,
-          "new_or_repeated": "신규(6거래일 연속 상승 뒤 장중 반전)",
-          "reason": "삼성전자는 6거래일 연속 상승 끝에 장중 고점(장중 21만500원, +4.73%)에서 크게 밀렸고 오후 사이드카가 발동했다. 단기 급등 뒤 차익실현·위험회피 매물이 증폭됐을 가능성은 가설이다.",
-          "counterevidence": "직접 증거는 없다. 같은 급락 시점의 뉴스(OpenAI 보도)와 구분되지 않으며, 자사주 매입 등 방어 매수도 있었다.",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-05T07:48:00+09:00",
+          "new_or_repeated": "신규(엔비디아의 대만 출하 통제품목 재검토)",
+          "reason": "엔비디아가 12/4 공시에서 대만에서 출하된 일부 수출통제 대상 제품을 재검토 중이라고 밝혔고, 12/7 대만 가권지수는 -5.07%, TSMC는 -5.31%였다. 국내 마감 보도도 수출통제 공조 검토를 반도체 변수로 꼽았다.",
+          "counterevidence": "SK하이닉스는 대만장 개장(10:00 KST) 전인 09:30에 이미 -1.52%였고 삼성전자도 10:00 무렵 -2.65%여서 대만 급락을 첫 반전의 계기로 보기 어렵다. 두 종목의 HBM 출하와의 직접 연결은 확인되지 않았고, 낙폭은 대만보다 훨씬 작았다.",
           "source_ids": [
-            "KR04_FNNEWS",
-            "KR04_BIZWATCH",
-            "KR04_ONBLANC"
+            "TW07_AJU",
+            "TW07_STARTUPFORTUNE",
+            "KR07_GOODKYUNG",
+            "KR07_SEDAILY_AM",
+            "KR07_FNNEWS_AM"
           ]
         },
         {
           "factor_id": "F01_US_SEMI",
-          "direction": "positive",
-          "relation": "countervailing",
-          "confidence": "medium",
+          "direction": "negative",
+          "relation": "background",
+          "confidence": "low",
           "evidence_type": "observed",
           "event_window": "before_kr_open",
-          "event_at": "2026-12-04T06:00:00+09:00",
-          "new_or_repeated": "신규(미국 반도체 급반등 직후 급락 반전)",
-          "reason": "개장 전 확정된 12/3 미국장에서 SOX +3.90%, MU +5.78%, AMD +7.14%, SK하이닉스 ADR +6.88%였고 코스피는 +1.83%로 갭 출발했다. 삼성전자은 장중 상승했지만 종가는 -6%대로 반전해 선행 미국 호재가 종가 방향을 설명하지 못했다.",
-          "counterevidence": "갭 상승 자체는 미국 반도체 반등과 일치해 시초 구간에는 기여했을 수 있다. 개별 종목 시가를 확보하지 못해 갭을 계산하지 못했다.",
+          "event_at": "2026-12-05T06:00:00+09:00",
+          "new_or_repeated": "신규(12/4 미국 반도체 급락)",
+          "reason": "개장 전 확정된 12/4 미국장은 SOX -6.40%, 엔비디아 -7.81%, 마이크론 -4.47%였다.",
+          "counterevidence": "삼성전자는 이 악재에도 상승 출발했다. 12/4 국내장이 이미 -6%대였던 만큼 선반영됐을 수 있어 12/7 하락의 직접 원인으로 올리지 않았다.",
           "source_ids": [
-            "US03_KUCOIN",
-            "US03_HLKR",
-            "KR04_FNNEWS"
+            "US04_CEOECON",
+            "US04_SWING",
+            "US04_JOURNALARTA"
+          ]
+        },
+        {
+          "factor_id": "F14_POSITIONING",
+          "direction": "mixed",
+          "relation": "background",
+          "confidence": "low",
+          "evidence_type": "hypothesis",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "지속(급락 뒤 반등 매수와 차익 매물)",
+          "reason": "12/4 급락 뒤 개장 초 반발 매수가 들어왔다가 매물에 밀렸고, 마감 보도는 11/26 이후 6거래일 연속 상승 뒤의 차익실현을 함께 언급했다.",
+          "counterevidence": "신용·공매도·거래량 자료를 확보하지 못해 포지션 변화를 확인할 수 없다.",
+          "source_ids": [
+            "KR07_GETNEWS",
+            "KR07_SEDAILY_AM"
+          ]
+        },
+        {
+          "factor_id": "F08_HBM_EXECUTION",
+          "direction": "negative",
+          "relation": "background",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "unknown",
+          "event_at": null,
+          "new_or_repeated": "신규(중국 CXMT HBM3E 양산 추정 보도)",
+          "reason": "모건스탠리 보고서를 인용한 보도는 CXMT가 11월 HBM3E 양산을 시작했고 초기 수율이 약 40%라고 추정했다.",
+          "counterevidence": "회사 확인이 없는 추정의 2차 인용이다. 국내 장중 공개 시각이 불명확하고, 같은 보도는 한국 업체 수율 70~80%·기술 격차 약 2년(중국 매체 평가)도 전한다.",
+          "source_ids": [
+            "KR07_CXMT",
+            "KR07_SEDAILY_EN"
+          ]
+        },
+        {
+          "factor_id": "F04_FX",
+          "direction": "mixed",
+          "relation": "background",
+          "confidence": "low",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "지속(원화 강세)",
+          "reason": "원/달러는 8.3원 내린 1314.4원으로 2024년 9월 30일 이후 가장 낮았다. 반도체 수출업체 달러 매도가 배경으로 보도됐다.",
+          "counterevidence": "원화 강세는 원화 환산 이익에는 부담, 외국인 환차익에는 유리해 방향이 갈린다. 당일 주가와의 연결은 확인하지 않았다.",
+          "source_ids": [
+            "KR07_EDAILY_FX"
           ]
         },
         {
@@ -714,178 +740,243 @@
           "evidence_type": "observed",
           "event_window": "during_kr",
           "event_at": null,
-          "new_or_repeated": "신규(순매수에서 순매도 전환)",
-          "reason": "코스피 외국인은 오전 11시께 순매수 약 7010억원이었다가 순매도로 돌아서 마감 약 -9579억원이 됐다. 삼성전자 외국인은 약 -2247억원(pykrx 표기 집계)이었다. 가격 하락과 함께 나타난 사후 확인 지표다.",
-          "counterevidence": "수급은 하락의 결과이기도 하다. 코스피 전체 수급(비즈워치)과 종목별 수급(머니레시피 단일 출처)은 집계가 달라 직접 비교가 어렵다.",
+          "new_or_repeated": "지속(외국인 순매도 2거래일째)",
+          "reason": "삼성전자 외국인 순매도 약 1469억원으로 보도됐다.",
+          "counterevidence": "수급은 매매 결과이며 원인이 아니다. 직전 주(11/30~12/4)에는 외국인이 두 종목을 순매수했었다. KRX 원표가 아닌 보도 수치다.",
           "source_ids": [
-            "KR04_BIZWATCH",
-            "KR04_MONEYRECIPE"
-          ]
-        },
-        {
-          "factor_id": "F06_INSTITUTION_FLOW",
-          "direction": "positive",
-          "relation": "countervailing",
-          "confidence": "low",
-          "evidence_type": "observed",
-          "event_window": "during_kr",
-          "event_at": null,
-          "new_or_repeated": "신규",
-          "reason": "삼성전자 기관 순매수 약 3707억원(코스피 기관 순매수 1위 종목으로 보도)으로 외국인 매도의 일부를 받았다. 코스피 전체 기관은 약 +4633억원이다.",
-          "counterevidence": "종목별 기관 수치는 단일 출처다. 매수에도 주가는 -6.07%였다.",
-          "source_ids": [
-            "KR04_MONEYRECIPE",
-            "KR04_BIZWATCH"
+            "KR07_JKN_FLOW",
+            "KR07_GETNEWS",
+            "KR07_ETODAY_WEEKLY"
           ]
         }
       ],
       "features": [
         {
           "id": "KR_005930_RETURN",
-          "value": -6.069652,
+          "value": -1.7479,
           "unit": "percent",
-          "session_date": "2026-12-04",
-          "observed_at": "2026-12-04T15:30:00+09:00",
-          "available_at": "2026-12-04T16:03:48+09:00",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
           "status": "final",
           "source_ids": [
-            "KR04_BIZWATCH",
-            "KR04_ONBLANC",
-            "KR04_FNNEWS"
+            "KR07_SEDAILY_EN",
+            "KR07_INEWS24",
+            "KR07_GETNEWS"
           ],
           "predetermined": false
         },
         {
           "id": "KR_005930_EXCESS_VS_KOSPI",
-          "value": -1.06,
+          "value": -1.41,
           "unit": "percentage_point",
-          "session_date": "2026-12-04",
-          "observed_at": "2026-12-04T15:30:00+09:00",
-          "available_at": "2026-12-04T16:03:48+09:00",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
           "status": "computed",
           "source_ids": [
-            "KR04_BIZWATCH",
-            "KR04_ONBLANC"
+            "KR07_SEDAILY_EN",
+            "KR07_INEWS24",
+            "KR07_GETNEWS"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_005930_GAP_RETURN",
+          "value": 2.2246,
+          "unit": "percent",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T09:00:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
+          "status": "computed",
+          "source_ids": [
+            "KR07_GETNEWS",
+            "KR07_JKN_FLOW"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_005930_INTRADAY_RETURN",
+          "value": -3.886,
+          "unit": "percent",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
+          "status": "computed",
+          "source_ids": [
+            "KR07_GETNEWS",
+            "KR07_JKN_FLOW",
+            "KR07_SEDAILY_EN"
           ],
           "predetermined": false
         },
         {
           "id": "KR_005930_FOREIGN_NET",
-          "value": -2247,
+          "value": -1469,
           "unit": "krw_100m",
-          "session_date": "2026-12-04",
-          "observed_at": "2026-12-04T15:30:00+09:00",
-          "available_at": "2026-12-04T16:03:48+09:00",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
           "status": "reported",
           "source_ids": [
-            "KR04_MONEYRECIPE"
+            "KR07_JKN_FLOW",
+            "KR07_GETNEWS"
           ],
           "predetermined": false,
-          "note": "pykrx 표기 블로그 집계. KRX 원표 아님."
+          "note": "KRX 원표 아님. 두 보도는 같은 원자료일 수 있음."
         },
         {
           "id": "KR_005930_INSTITUTION_NET",
-          "value": 3707,
+          "value": null,
           "unit": "krw_100m",
-          "session_date": "2026-12-04",
-          "observed_at": "2026-12-04T15:30:00+09:00",
-          "available_at": "2026-12-04T16:03:48+09:00",
-          "status": "reported",
-          "source_ids": [
-            "KR04_MONEYRECIPE"
-          ],
-          "predetermined": false
+          "session_date": "2026-12-07",
+          "observed_at": null,
+          "available_at": null,
+          "status": "unavailable",
+          "source_ids": [],
+          "predetermined": false,
+          "missing_reason": "12/7 종목별 기관 순매매 원출처 미확보."
         }
       ],
       "next_checks": [
-        "12/7 국내장 갭(12/4 미국 SOX -6.40%·NVDA -7.81% 반영 정도)",
-        "외국인 순매도 지속 여부(KRX 원표)",
-        "NVIDIA 10-Q 12/9 제출 기한과 회계통제 약점 후속",
-        "12/9~10 FOMC·CPI"
+        "12/8 국내장: 12/7 미국 반도체 종가와 대만장 반응",
+        "외국인 순매도 3거래일째 여부(KRX 원표)",
+        "12/9(미국) 브로드컴 실적·엔비디아 10-Q 기한",
+        "FOMC 결과(12/10 새벽 KST 예상)·12/10 선물옵션 동시 만기"
       ]
     },
     {
       "ticker": "000660",
       "company": "SK하이닉스",
-      "kr_trade_date": "2026-12-04",
+      "kr_trade_date": "2026-12-07",
       "price": {
         "venue": "KRX",
         "session": "regular_close",
         "currency": "KRW",
-        "previous_close": 1337000,
-        "open": null,
-        "close": 1253000,
-        "return_pct": -6.282723,
-        "gap_return_pct": null,
-        "intraday_return_pct": null,
+        "previous_close": 1253000,
+        "open": 1285000,
+        "close": 1234000,
+        "return_pct": -1.516361,
+        "gap_return_pct": 2.553871,
+        "intraday_return_pct": -3.968872,
         "source_ids": [
-          "KR04_BIZWATCH",
-          "KR04_ONBLANC",
-          "KR04_FNNEWS"
+          "KR07_SEDAILY_EN",
+          "KR07_INEWS24",
+          "KR07_GETNEWS",
+          "KR07_JOONGANG_E"
         ],
-        "intraday_low": null,
-        "intraday_high": 1431000,
+        "intraday_low": 1207000,
+        "intraday_high": null,
         "volume": null,
         "volume_status": "unavailable",
-        "missing_reason": "KRX 원표 미접근. 종가 125만3000원(-6.28%)은 비즈워치·onblanc·파이낸셜뉴스가 일치. KB Think는 종가 126만8000원(-5.16%)으로 전하나 다른 가격 산정 기준으로 보여 사용하지 않음. 시가·저가·거래량은 미확보라 갭·장중 수익률은 null."
+        "missing_reason": "KRX 원표 미접근. 시가 128만5000원은 장중 보도(네이버페이 증권 인용) 단일 출처. 09:35까지의 고가 129만원은 당일 고가로 확정하지 않음. 거래량 미확보. 미디어펜의 124만원(-1.04%)은 사용하지 않음."
       },
-      "summary": "KRX 정규장 133만7000원→125만3000원(-6.28%), 코스피보다 1.27%p 더 내렸다. 장중 143만1000원(+7.03%) 고점에서 12.4% 반납했다. 삼성보다 외국인 순매도(약 -7770억원)가 훨씬 컸고 자사주 매입(일 70만주 속도)으로도 급락은 막지 못했다. 설명은 삼성과 같은 AI 투자 기대 변화(확신도 중간)이며 SK 고유 원인은 확인하지 못했다.",
+      "summary": "KRX 정규장 125만3000원→123만4000원(-1.52%), 코스피보다 1.18%p 더 내렸다. 128만5000원(+2.55%)에 출발해 시초가 대비 -3.97%로 마감했고 저가는 120만7000원(-3.67%)이었다. 설명 후보는 삼성전자와 같고 확신도 낮음이다. 자사주 매입으로 추정되는 기타법인 순매수 약 8410억원이 있었는데도 내렸다.",
       "top_driver_ids": [
         "F09_AI_CAPEX",
-        "F14_POSITIONING"
+        "F12_POLICY"
       ],
       "factor_assessments": [
         {
           "factor_id": "F09_AI_CAPEX",
           "direction": "negative",
           "relation": "candidate_driver",
-          "confidence": "medium",
+          "confidence": "low",
           "evidence_type": "reported_interpretation",
-          "event_window": "during_kr",
-          "event_at": null,
-          "new_or_repeated": "신규(WSJ 보도: OpenAI 연환산 매출 약 500억달러로 정체, 4분기 내부 목표 약 20% 하회)",
-          "reason": "코스피는 +1.83%로 출발해 장중 +2.98%(5682.55)까지 올랐다가 11시경부터 밀려 -5.01%로 마감했고 14:43 코스피 매도 사이드카가 발동했다. 국내 마감·장중 보도 다수가 WSJ의 OpenAI 매출 정체 보도(AI 데이터센터·가속기·HBM 수요 우려)를 하락 계기로 지목했고 미래에셋증권도 해외발 위험회피와 외국인 이탈을 연결했다. SK하이닉스 전용 사건이 아니라 AI 투자 사슬 전반의 기대 변화다.",
-          "counterevidence": "WSJ 보도 시각을 확인하지 못해 event_at은 null이다. 소식통 인용 보도이며 OpenAI는 기업(엔터프라이즈) 매출이 3분기에 2배가 됐다고 반박했다. 대신증권 이경민은 AI 산업 성장이 유효하다고 봤다. 코스닥이 -5.92%로 더 크게 빠져 반도체 고유 요인으로 보기 어렵고 하락의 시점 일치는 인과 증명이 아니다.",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-04T22:00:00+09:00",
+          "new_or_repeated": "지속(OpenAI 매출 정체 우려)+주말 신규(엔비디아 분기보고서 지연, TrendForce 2027 AI 서버 전망 하향)",
+          "reason": "마감 보도와 증권사 해설(대신·KB)은 OpenAI 매출 성장 정체 우려와 엔비디아 분기보고서 제출 지연을 반도체 약세 배경으로 꼽았다. TrendForce는 12/4 밤(KST) 2027년 AI 서버 출하 증가율 전망을 36%에서 약 30%로 낮췄다.",
+          "counterevidence": "모두 12/7 개장 전에 알려진 재료인데도 SK하이닉스는 상승 출발했다. 장중 반전의 새 계기를 특정하지 못했고 TrendForce 하향을 국내 마감 보도가 두 종목 원인으로 직접 지목하지는 않았다.",
           "source_ids": [
-            "KR04_BIZWATCH",
-            "KR04_MT",
-            "KR04_FNNEWS",
-            "KR04_ONBLANC",
-            "WSJ_TNW"
+            "KR07_SISAE",
+            "KR07_JKN_FLOW",
+            "KR07_GETNEWS",
+            "TRENDFORCE_1204",
+            "US04_NVDA_SA"
           ]
         },
         {
-          "factor_id": "F14_POSITIONING",
+          "factor_id": "F12_POLICY",
           "direction": "negative",
           "relation": "candidate_driver",
           "confidence": "low",
-          "evidence_type": "hypothesis",
-          "event_window": "during_kr",
-          "event_at": null,
-          "new_or_repeated": "신규(6거래일 연속 상승 뒤 장중 반전)",
-          "reason": "SK하이닉스는 6거래일 연속 상승 끝에 장중 고점(장중 143만1000원, +7.03%)에서 크게 밀렸고 오후 사이드카가 발동했다. 단기 급등 뒤 차익실현·위험회피 매물이 증폭됐을 가능성은 가설이다.",
-          "counterevidence": "직접 증거는 없다. 같은 급락 시점의 뉴스(OpenAI 보도)와 구분되지 않으며, 자사주 매입 등 방어 매수도 있었다.",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-05T07:48:00+09:00",
+          "new_or_repeated": "신규(엔비디아의 대만 출하 통제품목 재검토)",
+          "reason": "엔비디아가 12/4 공시에서 대만에서 출하된 일부 수출통제 대상 제품을 재검토 중이라고 밝혔고, 12/7 대만 가권지수는 -5.07%, TSMC는 -5.31%였다. 국내 마감 보도도 수출통제 공조 검토를 반도체 변수로 꼽았다.",
+          "counterevidence": "SK하이닉스는 대만장 개장(10:00 KST) 전인 09:30에 이미 -1.52%였고 삼성전자도 10:00 무렵 -2.65%여서 대만 급락을 첫 반전의 계기로 보기 어렵다. 두 종목의 HBM 출하와의 직접 연결은 확인되지 않았고, 낙폭은 대만보다 훨씬 작았다.",
           "source_ids": [
-            "KR04_FNNEWS",
-            "KR04_BIZWATCH",
-            "KR04_ONBLANC"
+            "TW07_AJU",
+            "TW07_STARTUPFORTUNE",
+            "KR07_GOODKYUNG",
+            "KR07_SEDAILY_AM",
+            "KR07_FNNEWS_AM"
           ]
         },
         {
           "factor_id": "F01_US_SEMI",
-          "direction": "positive",
-          "relation": "countervailing",
-          "confidence": "medium",
+          "direction": "negative",
+          "relation": "background",
+          "confidence": "low",
           "evidence_type": "observed",
           "event_window": "before_kr_open",
-          "event_at": "2026-12-04T06:00:00+09:00",
-          "new_or_repeated": "신규(미국 반도체 급반등 직후 급락 반전)",
-          "reason": "개장 전 확정된 12/3 미국장에서 SOX +3.90%, MU +5.78%, AMD +7.14%, SK하이닉스 ADR +6.88%였고 코스피는 +1.83%로 갭 출발했다. SK하이닉스은 장중 상승했지만 종가는 -6%대로 반전해 선행 미국 호재가 종가 방향을 설명하지 못했다.",
-          "counterevidence": "갭 상승 자체는 미국 반도체 반등과 일치해 시초 구간에는 기여했을 수 있다. 개별 종목 시가를 확보하지 못해 갭을 계산하지 못했다.",
+          "event_at": "2026-12-05T06:00:00+09:00",
+          "new_or_repeated": "신규(12/4 미국 반도체 급락)",
+          "reason": "개장 전 확정된 12/4 미국장은 SOX -6.40%, 엔비디아 -7.81%, 마이크론 -4.47%였다.",
+          "counterevidence": "SK하이닉스는 이 악재에도 상승 출발했다. 12/4 국내장이 이미 -6%대였던 만큼 선반영됐을 수 있어 12/7 하락의 직접 원인으로 올리지 않았다.",
           "source_ids": [
-            "US03_KUCOIN",
-            "US03_HLKR",
-            "KR04_FNNEWS"
+            "US04_CEOECON",
+            "US04_SWING",
+            "US04_JOURNALARTA"
+          ]
+        },
+        {
+          "factor_id": "F14_POSITIONING",
+          "direction": "mixed",
+          "relation": "background",
+          "confidence": "low",
+          "evidence_type": "hypothesis",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "지속(급락 뒤 반등 매수와 차익 매물)",
+          "reason": "12/4 급락 뒤 개장 초 반발 매수가 들어왔다가 매물에 밀렸고, 마감 보도는 11/26 이후 6거래일 연속 상승 뒤의 차익실현을 함께 언급했다.",
+          "counterevidence": "신용·공매도·거래량 자료를 확보하지 못해 포지션 변화를 확인할 수 없다.",
+          "source_ids": [
+            "KR07_GETNEWS",
+            "KR07_SEDAILY_AM"
+          ]
+        },
+        {
+          "factor_id": "F08_HBM_EXECUTION",
+          "direction": "negative",
+          "relation": "background",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "unknown",
+          "event_at": null,
+          "new_or_repeated": "신규(중국 CXMT HBM3E 양산 추정 보도)",
+          "reason": "모건스탠리 보고서를 인용한 보도는 CXMT가 11월 HBM3E 양산을 시작했고 초기 수율이 약 40%라고 추정했다.",
+          "counterevidence": "회사 확인이 없는 추정의 2차 인용이다. 국내 장중 공개 시각이 불명확하고, 같은 보도는 한국 업체 수율 70~80%·기술 격차 약 2년(중국 매체 평가)도 전한다.",
+          "source_ids": [
+            "KR07_CXMT",
+            "KR07_SEDAILY_EN"
+          ]
+        },
+        {
+          "factor_id": "F04_FX",
+          "direction": "mixed",
+          "relation": "background",
+          "confidence": "low",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": null,
+          "new_or_repeated": "지속(원화 강세)",
+          "reason": "원/달러는 8.3원 내린 1314.4원으로 2024년 9월 30일 이후 가장 낮았다. 반도체 수출업체 달러 매도가 배경으로 보도됐다.",
+          "counterevidence": "원화 강세는 원화 환산 이익에는 부담, 외국인 환차익에는 유리해 방향이 갈린다. 당일 주가와의 연결은 확인하지 않았다.",
+          "source_ids": [
+            "KR07_EDAILY_FX"
           ]
         },
         {
@@ -896,114 +987,142 @@
           "evidence_type": "observed",
           "event_window": "during_kr",
           "event_at": null,
-          "new_or_repeated": "신규(11/26~12/2 최대 순매수 종목이 순매도로 전환)",
-          "reason": "SK하이닉스 외국인은 약 -7770억원(pykrx 표기)~-7875억원(KB Think)으로 코스피 외국인 순매도 1위였다. 외국인은 11/26~12/2 이 종목을 약 2조6917억원 순매수했고 12/3부터 순매도로 돌아섰다.",
-          "counterevidence": "수급은 결과이기도 해 원인으로 단정하지 않는다. 두 출처 금액이 다르고 둘 다 KRX 원표가 아니다.",
+          "new_or_repeated": "지속(외국인 순매도 2거래일째)",
+          "reason": "SK하이닉스 외국인 순매도 약 3415억원으로 삼성전자(약 1469억원)의 2.3배였다.",
+          "counterevidence": "수급은 매매 결과이며 원인이 아니다. 직전 주(11/30~12/4)에는 외국인이 두 종목을 순매수했었다. KRX 원표가 아닌 보도 수치다.",
           "source_ids": [
-            "KR04_MONEYRECIPE",
-            "KR04_KBTHINK"
+            "KR07_JKN_FLOW",
+            "KR07_GETNEWS",
+            "KR07_ETODAY_WEEKLY"
           ]
         },
         {
           "factor_id": "F13_CORPORATE",
           "direction": "positive",
           "relation": "countervailing",
-          "confidence": "low",
-          "evidence_type": "observed",
-          "event_window": "during_kr",
-          "event_at": null,
-          "new_or_repeated": "지속(자사주 매입 진행)",
-          "reason": "SK하이닉스는 12/4까지 총 1492만주·20조원 계획 중 1055만주(13조412억원, 70.71%)를 매입했고 11/30부터 일 70만주 속도라고 보도됐다. 12/4 장중 기타법인 순매수 약 5101억원에 자사주 매입이 포함됐다고 전해졌다.",
-          "counterevidence": "급락을 막지 못했다. KB Think는 외국인 수급이 자사주 매입보다 큰 주가 변수라고 전했다. 12/4 단일 집행량은 미확인이다.",
+          "confidence": "medium",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-06T08:59:00+09:00",
+          "new_or_repeated": "지속(자사주 매입, 하루 70만주 주문)",
+          "reason": "SK하이닉스는 12/7 자사주 70만주 매수를 신청했고, 마감 보도는 기타법인의 SK하이닉스 순매수 약 8410억원을 대부분 자사주 매입으로 추정했다. 그래도 주가는 -1.52%였다.",
+          "counterevidence": "자사주 매입이 없었다면 더 내렸을지는 알 수 없다. 장중 저가 120만7000원에서 123만4000원까지 낙폭을 줄인 것도 매입 효과로 확정할 수 없다. 8410억원은 단일 매체 수치다.",
           "source_ids": [
-            "KR04_KBTHINK",
-            "KR04_MT"
-          ]
-        },
-        {
-          "factor_id": "F06_INSTITUTION_FLOW",
-          "direction": "positive",
-          "relation": "countervailing",
-          "confidence": "low",
-          "evidence_type": "observed",
-          "event_window": "during_kr",
-          "event_at": null,
-          "new_or_repeated": "신규",
-          "reason": "SK하이닉스 기관 순매수 약 749억원(코스피 기관 순매수 3위로 보도). 외국인 매도 규모에 비해 작았다.",
-          "counterevidence": "단일 출처이고 가격 방향을 바꾸지 못했다.",
-          "source_ids": [
-            "KR04_MONEYRECIPE"
+            "KR07_BUYBACK_ORDER",
+            "KR07_INEWS24",
+            "KR07_SISAE"
           ]
         }
       ],
       "features": [
         {
           "id": "KR_000660_RETURN",
-          "value": -6.2827,
+          "value": -1.5164,
           "unit": "percent",
-          "session_date": "2026-12-04",
-          "observed_at": "2026-12-04T15:30:00+09:00",
-          "available_at": "2026-12-04T16:03:48+09:00",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
           "status": "final",
           "source_ids": [
-            "KR04_BIZWATCH",
-            "KR04_ONBLANC",
-            "KR04_FNNEWS"
+            "KR07_SEDAILY_EN",
+            "KR07_INEWS24",
+            "KR07_GETNEWS"
           ],
           "predetermined": false
         },
         {
           "id": "KR_000660_EXCESS_VS_KOSPI",
-          "value": -1.27,
+          "value": -1.18,
           "unit": "percentage_point",
-          "session_date": "2026-12-04",
-          "observed_at": "2026-12-04T15:30:00+09:00",
-          "available_at": "2026-12-04T16:03:48+09:00",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
           "status": "computed",
           "source_ids": [
-            "KR04_BIZWATCH",
-            "KR04_ONBLANC"
+            "KR07_SEDAILY_EN",
+            "KR07_INEWS24",
+            "KR07_GETNEWS"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_000660_GAP_RETURN",
+          "value": 2.5539,
+          "unit": "percent",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T09:00:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
+          "status": "computed",
+          "source_ids": [
+            "KR07_JOONGANG_E"
+          ],
+          "predetermined": false
+        },
+        {
+          "id": "KR_000660_INTRADAY_RETURN",
+          "value": -3.9689,
+          "unit": "percent",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
+          "status": "computed",
+          "source_ids": [
+            "KR07_JOONGANG_E",
+            "KR07_SEDAILY_EN"
           ],
           "predetermined": false
         },
         {
           "id": "KR_000660_FOREIGN_NET",
-          "value": -7770,
+          "value": -3415,
           "unit": "krw_100m",
-          "session_date": "2026-12-04",
-          "observed_at": "2026-12-04T15:30:00+09:00",
-          "available_at": "2026-12-04T16:03:48+09:00",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:56:00+09:00",
           "status": "reported",
           "source_ids": [
-            "KR04_MONEYRECIPE",
-            "KR04_KBTHINK"
+            "KR07_JKN_FLOW",
+            "KR07_GETNEWS"
           ],
           "predetermined": false,
-          "note": "pykrx 표기 블로그 집계. KRX 원표 아님."
+          "note": "KRX 원표 아님. 두 보도는 같은 원자료일 수 있음."
         },
         {
           "id": "KR_000660_INSTITUTION_NET",
-          "value": 749,
+          "value": null,
           "unit": "krw_100m",
-          "session_date": "2026-12-04",
-          "observed_at": "2026-12-04T15:30:00+09:00",
-          "available_at": "2026-12-04T16:03:48+09:00",
+          "session_date": "2026-12-07",
+          "observed_at": null,
+          "available_at": null,
+          "status": "unavailable",
+          "source_ids": [],
+          "predetermined": false,
+          "missing_reason": "12/7 종목별 기관 순매매 원출처 미확보."
+        },
+        {
+          "id": "KR_000660_OTHER_CORP_NET",
+          "value": 8410,
+          "unit": "krw_100m",
+          "session_date": "2026-12-07",
+          "observed_at": "2026-12-07T15:30:00+09:00",
+          "available_at": "2026-12-07T16:22:00+09:00",
           "status": "reported",
           "source_ids": [
-            "KR04_MONEYRECIPE"
+            "KR07_INEWS24"
           ],
-          "predetermined": false
+          "predetermined": false,
+          "note": "대부분 자사주 매입 추정(단일 출처)."
         }
       ],
       "next_checks": [
-        "12/7 국내장 갭과 자사주 매입 집행(12/15께 완료 예상 보도)",
+        "12/8 국내장: 12/7 마이크론 급락과 번스타인 하향(중국 클라우드 주문 감소 우려) 반응",
+        "자사주 매입 잔여량과 종료 시점(12월 중순 예상 보도)",
         "외국인 순매도 지속 여부(KRX 원표)",
-        "MU 실적 12/17 전 메모리 가격 신호",
-        "NVIDIA 10-Q 12/9"
+        "12/17 마이크론 실적"
       ]
     }
   ],
-  "cross_stock_comparison": "두 종목 하락률은 -6.07%(삼성)·-6.28%(하이닉스)로 거의 같았다(코스피 대비 -1.06%p·-1.27%p). 차이는 변동폭·수급이다. 하이닉스는 장중 +7.03%에서 -6.28%로 12.4% 반납(삼성 약 10.3%)했고 외국인 순매도도 약 -7770억원으로 삼성(약 -2247억원)의 3배를 넘었다. 삼성은 기관 순매수 약 3707억원이 컸다. 하이닉스는 자사주 매입(일 70만주)이 진행 중이었지만 하락을 막지 못했다. 수급 수치는 KRX 원표가 아니다.",
+  "cross_stock_comparison": "하락률은 삼성전자 -1.75%, SK하이닉스 -1.52%로 비슷했다(코스피 대비 -1.41%p, -1.18%p). 시초 갭은 하이닉스가 +2.55%로 삼성(+2.22%)보다 컸고 장중 반납폭은 약 -4%로 같았다. 외국인 순매도는 하이닉스 약 3415억원, 삼성 약 1469억원이다. 하이닉스에는 자사주 매입 추정 매수가 있었지만 낙폭 차이를 그 효과로 확정할 수 없다. 12/4~12/7 2거래일 누적은 두 종목 모두 약 -7.7%다. 직전 관측과 비교하면 AI 투자 기대 변화(F09)가 2거래일 연속 1순위 후보지만 확신도는 중간에서 낮음으로 내렸다. 12월 1~2일에는 미국 반도체 동조화가 1순위였으나, 12/4(미국 SOX +3.90% 뒤 급락)와 12/7(SOX -6.40% 뒤 상승 출발)은 전일 미국 방향과 국내 시초 또는 종가가 어긋난 반례다.",
   "next_kr_signals": [
     {
       "factor_id": "F01_US_SEMI",
@@ -1012,169 +1131,239 @@
       "confidence": "medium",
       "evidence_type": "observed",
       "event_window": "after_kr_close",
-      "event_at": "2026-12-05T06:00:00+09:00",
-      "new_or_repeated": "신규(미국 반도체 급락)",
-      "reason": "12/4 미국 정규장 SOX -6.40%(9362.48), NVDA -7.81%, AMD -8.01%, AVGO -7.82%, MU -4.47%, 오라클 -9.44%, 코어위브 -12.2%. SOX는 주간으로는 +1.91%이고 6/22 고점 대비 약 -36%다. 12/4 국내장 마감 이후이므로 12/7 국내장 신호로만 쓴다.",
-      "counterevidence": "국내장은 12/4에 이미 -5%대로 선반영했을 수 있다. TSM 종가 미확보. MU 수치는 단일 출처다.",
+      "event_at": "2026-12-08T00:47:00+09:00",
+      "new_or_repeated": "신규(12/7 미국 반도체 장중 급락)",
+      "reason": "12/7 미국 장중 SOX는 개장 직후 -4.72%, 10:47 ET 마이크론 -8.78%·엔비디아 -6.94%·브로드컴 -3.67%였다.",
+      "counterevidence": "장중치이며 종가가 아니다. 12/7 국내장은 12/4 미국 급락에도 상승 출발했다. SOX는 단일 출처다.",
       "source_ids": [
-        "US04_CEOECON",
-        "US04_SWING",
-        "US04_DAILYFIN"
+        "US07_CHICK_NDX",
+        "US07_TOPSTAR",
+        "US07_CHIPDISPATCH"
       ]
     },
     {
-      "factor_id": "F09_AI_CAPEX",
+      "factor_id": "F07_MEMORY_CYCLE",
       "direction": "negative",
       "relation": "background",
       "confidence": "medium",
       "evidence_type": "reported_interpretation",
       "event_window": "after_kr_close",
-      "event_at": "2026-12-05T07:44:00+09:00",
-      "new_or_repeated": "신규(엔비디아 늦은 10-Q·통제 약점)",
-      "reason": "엔비디아가 12/4 장 마감 뒤 10-Q 지연 신고(NT 10-Q)에서 재무보고 내부통제 중대한 약점을 밝혔고 제출 기한은 12/9다. 이사회의 젠슨 황 조사와 관련된 것으로 보도됐다. 시간외 약 -2.7%~-4%. 이전 재무제표 오류는 없다고 회사가 밝혔다.",
-      "counterevidence": "AI 수요나 메모리 매출과의 직접 연결은 확인되지 않았다. 지배구조·회계 이슈이며 시간외 값은 잠정이다.",
+      "event_at": "2026-12-07T22:28:00+09:00",
+      "new_or_repeated": "신규(번스타인의 마이크론 투자의견 하향)",
+      "reason": "번스타인이 마이크론을 Outperform에서 Market Perform으로 낮추고 목표주가를 1300달러에서 760달러로 내렸다. 수출통제 강화 속 중국 클라우드 업체의 주문 감소로 일부 메모리 수요가 약해질 수 있다는 이유다.",
+      "counterevidence": "증권사 한 곳의 전망이며 실제 계약가격 하락이 확인된 것은 아니다. 12/17 마이크론 실적에서 검증이 필요하다.",
       "source_ids": [
-        "US04_NVDA_SA",
-        "US04_DAILYFIN"
+        "US07_YAHOO_MU"
       ]
     },
     {
-      "factor_id": "F03_RATES",
-      "direction": "mixed",
+      "factor_id": "F02_GLOBAL_RISK",
+      "direction": "negative",
       "relation": "background",
       "confidence": "low",
       "evidence_type": "observed",
       "event_window": "after_kr_close",
-      "event_at": "2026-12-04T22:30:00+09:00",
-      "new_or_repeated": "신규(약한 고용)",
-      "reason": "미 11월 고용 -6천명(예상 +9만명), 실업률 4.0%, 시간당임금 +0.2%(전년비 +3.0%). 10년물 5.02%(-5bp). 12/9 FOMC에서 25bp 인상 가능성은 약 88%로 보도돼 고용 부진이 인상 전망을 바꿨는지는 불명확하다.",
-      "counterevidence": "약한 고용이 위험자산에 호재인지 침체 우려인지 방향이 갈린다.",
+      "event_at": "2026-12-08T01:31:00+09:00",
+      "new_or_repeated": "지속(기술주 중심 위험회피)",
+      "reason": "11:31 ET 나스닥 -1.58%, S&P500 -1.07%, 10:47 ET VIX 23.02(+6.23%).",
+      "counterevidence": "장중치다. 다우 낙폭은 -0.55%로 작아 기술주에 집중됐다.",
       "source_ids": [
-        "US04_DAILYFIN",
-        "US04_SWING"
-      ]
-    },
-    {
-      "factor_id": "F13_CORPORATE",
-      "direction": "positive",
-      "relation": "background",
-      "confidence": "low",
-      "evidence_type": "observed",
-      "event_window": "after_kr_close",
-      "event_at": null,
-      "new_or_repeated": "지속(자사주 매입 진행)",
-      "reason": "SK하이닉스 자사주 매입은 일 70만주 속도로 12/15께 완료 예상이라고 보도됐다(KB Think, 정확한 게시 시각 미확인).",
-      "counterevidence": "지지력은 외국인 수급보다 작다는 해석이 있다.",
-      "source_ids": [
-        "KR04_KBTHINK"
+        "US07_FOOL",
+        "US07_TOPSTAR"
       ]
     }
   ],
   "research_coverage": {
-    "F01_US_SEMI": "12/3 미국 종가(SOX +3.90% 등) 확보. 종가와 반대로 움직인 반례(중간). 12/4 미국 급락은 다음 신호. TSM 12/4 종가 미확보.",
-    "F02_GLOBAL_RISK": "나스닥 선물 -2%·VIX 선물 급등·채권선물 상승 보도(MT 장중). VIX 21.67(+17.4%)는 12/4 미국 종가. 두 종목 개별 채택은 하지 않음.",
-    "F03_RATES": "12/3 미 10년물 5.08%, 12/4 5.02%. 고용 -6천명은 국내장 이후 신호(다음).",
-    "F04_FX": "원달러 1322.7원(+1.4원). 변화 작아 미채택.",
-    "F05_FOREIGN_FLOW": "코스피 -9579억원(장중 순매수에서 전환). 삼성 -2247억·하이닉스 -7770억(블로그 집계). 확인 지표(중간).",
-    "F06_INSTITUTION_FLOW": "코스피 기관 +4633억원, 삼성 +3707억·하이닉스 +749억(단일 출처). 반례(낮음).",
-    "F07_MEMORY_CYCLE": "12/4 신규 DRAM·NAND 가격 자료 없음. MU 골드만 매수 상향은 12/3 미국장 호재로 F01 안에 기록.",
-    "F08_HBM_EXECUTION": "당일 신규 HBM 인증·양산 보도 확인 못함.",
-    "F09_AI_CAPEX": "WSJ OpenAI 매출 정체 보도 → 두 종목 1순위(중간, 반례 있음). 엔비디아 늦은 10-Q는 국내장 이후 신호.",
-    "F10_EARNINGS": "당일 신규 실적·추정 변화 원문 미확보. 미채택.",
-    "F11_SUPPLY_CAPEX": "당일 신규 발주·증설 소식 미확인.",
-    "F12_POLICY": "젠슨 황 청문회(12/3 밤)·수출통제는 12/3 국내장 이후 미국 세션 이슈. 12/4 국내 직접 근거 미확보.",
-    "F13_CORPORATE": "SK하이닉스 자사주 매입 진행(누적 70.71%)이 급락을 막지 못함(반례, 낮음).",
-    "F14_POSITIONING": "6거래일 상승 후 장중 반전. 가설(낮음), 두 종목 2순위.",
-    "F15_NON_MEMORY": "삼성 비메모리 신규 사건 확인 못함."
+    "F01_US_SEMI": "12/4 미국 종가 확보(TSM 제외). 12/7 장중치는 다음 신호.",
+    "F02_GLOBAL_RISK": "대만 -5.07%, 닛케이 -0.54%, 12/4 VIX 21.67. 개별 채택 없음.",
+    "F03_RATES": "12/4 미 10년물 5.02%. 11월 고용 부진은 환율 하락 배경으로 보도. 두 종목 요인으로 미채택. FOMC 대기.",
+    "F04_FX": "원/달러 1314.4원(-8.3원). 배경(낮음).",
+    "F05_FOREIGN_FLOW": "코스피 약 -5863억원(상충 -7757억원), 삼성 -1469억·하이닉스 -3415억. 확인 지표.",
+    "F06_INSTITUTION_FLOW": "코스피 기관 약 -3037억원. 종목별 기관 수치 미확보로 미평가.",
+    "F07_MEMORY_CYCLE": "12/7 국내장 전 신규 가격 자료 미확보. 번스타인 하향은 국내장 이후 신호.",
+    "F08_HBM_EXECUTION": "CXMT HBM3E 양산 추정 보도. 배경(낮음). 두 회사의 신규 인증·계약 발표 미확인.",
+    "F09_AI_CAPEX": "OpenAI 우려·엔비디아 보고 지연·TrendForce 전망 하향. 1순위 후보(낮음).",
+    "F10_EARNINGS": "당일 신규 실적·컨센서스 변화 원문 미확보.",
+    "F11_SUPPLY_CAPEX": "두 종목 당일 설명에 쓸 신규 발주·증설 소식 미확인.",
+    "F12_POLICY": "엔비디아 대만 출하 재검토·대만 급락. 2순위 후보(낮음).",
+    "F13_CORPORATE": "SK하이닉스 자사주 매입(반대 방향). 삼성전자 당일 고유 사건 미확인.",
+    "F14_POSITIONING": "급락 뒤 반등 매수·차익 매물. 가설(낮음).",
+    "F15_NON_MEMORY": "당일 신규 근거 미확인."
   },
   "shorts_candidates": [
     {
-      "hook": "오전엔 +7%, 마감은 -6%: 하이닉스 1억이 8756만원이 된 날",
-      "why_surprising": "개장 전 확정된 미국 SOX +3.90%·MU +5.78% 호재로 코스피가 +1.83% 갭 출발했고 두 종목은 장중 +4.7%·+7.0%까지 갔는데 반나절 만에 사이드카와 -6%대 마감으로 뒤집혔다.",
-      "verified_facts": "12/4 삼성전자 20만1000원→18만8800원(-6.07%, 장중 고점 21만500원), SK하이닉스 133만7000원→125만3000원(-6.28%, 장중 고점 143만1000원, 고점 대비 -12.44%), 코스피 5518.27→5241.55(-5.01%, 시초 +1.83%, 장중 +2.98%), 코스피 매도 사이드카 14:43. 국내 보도는 WSJ의 OpenAI 연환산 매출 약 500억달러 정체·4분기 내부 목표 약 20% 하회 보도를 계기로 지목했다.",
-      "caveat": "OpenAI 보도가 하락의 원인이라는 설명은 시점이 겹친 기사 해석이며 확정이 아니다. 보도는 소식통 인용이고 OpenAI는 엔터프라이즈 매출 2배 성장을 언급했다. 코스닥이 -5.92%로 더 크게 빠져 반도체 고유 현상도 아니다. SK 종가는 출처에 따라 -6.28%(125만3000원)·-5.16%(126만8000원)로 다르다.",
-      "next_check": "12/7 개장 갭(12/4 미국 SOX -6.40%·NVDA -7.81% 반영), NVIDIA 10-Q 12/9, FOMC 12/9, CPI 12/10, MU 실적 12/17",
+      "hook": "자사주 8천억(추정) 매수에도 SK하이닉스는 내렸다",
+      "why_surprising": "하루 70만주 자사주 매수 주문이 걸려 있었고 자사주 매입으로 추정되는 순매수가 약 8410억원이었는데 종가는 -1.52%였다.",
+      "verified_facts": "12/7 SK하이닉스 125만3000원→123만4000원(-1.52%), 시가 128만5000원, 저가 120만7000원. 자사주 매수 신청 70만주. 기타법인의 SK하이닉스 순매수 약 8410억원, 외국인 순매도 약 3415억원(보도 수치).",
+      "caveat": "8410억원 전부가 자사주 매입인지는 추정이며 단일 매체 수치다. 매입이 없었다면 더 내렸을 수 있어 '자사주 매입이 소용없다'고 말할 수 없다.",
+      "next_check": "KRX 투자자별 원표, 자사주 취득 결과 공시, 매입 종료 뒤 수급",
       "source_ids": [
-        "KR04_BIZWATCH",
-        "KR04_FNNEWS",
-        "KR04_ONBLANC",
-        "WSJ_TNW",
-        "US03_KUCOIN"
+        "KR07_BUYBACK_ORDER",
+        "KR07_INEWS24",
+        "KR07_JKN_FLOW",
+        "KR07_SEDAILY_EN"
+      ]
+    },
+    {
+      "hook": "미국 반도체 -6% 다음 날, 삼성전자는 왜 올라서 출발했나",
+      "why_surprising": "직전 미국장 SOX -6.40%·엔비디아 -7.81%에도 삼성전자는 +2.22%로 출발했다가 -1.75%로 마감했다.",
+      "verified_facts": "12/4 SOX -6.40%. 12/7 코스피 시가 +1.90%·종가 -0.34%, 삼성전자 시가 19만3000원·종가 18만5500원, SK하이닉스 시가 128만5000원·종가 123만4000원.",
+      "caveat": "12/4 국내장이 이미 -6%대로 먼저 내렸기 때문에 선반영·반발 매수일 수 있다. 상승 출발과 장중 반전의 원인은 확정되지 않았다.",
+      "next_check": "12/8 국내장이 12/7 미국 반도체 하락에 어떻게 반응하는지",
+      "source_ids": [
+        "US04_CEOECON",
+        "US04_SWING",
+        "KR07_GETNEWS",
+        "KR07_SISAE",
+        "KR07_JOONGANG_E"
       ]
     }
   ],
   "limitations": [
-    "KRX 시세·수급 원표 미접근. 종가는 복수 보도 일치, 종목별 수급은 pykrx 표기 블로그(머니레시피)·KB Think 인용이다.",
-    "삼성전자·SK하이닉스 시가·저가·거래량 미확보로 갭·장중 수익률은 null이다.",
-    "SK하이닉스 종가는 125만3000원(-6.28%, 3개 보도)과 126만8000원(-5.16%, KB Think)이 상충해 전자를 사용했다. 코스피 외국인 순매도도 약 -9579억원(비즈워치)과 약 -1조3456억원(머니레시피)이 상충한다(집계 범위 차이 추정).",
-    "WSJ OpenAI 보도의 정확한 게시 시각을 확인하지 못했다. 국내장 반응은 11시 전후부터라 시점은 일치하나 원인 확정이 아니며 event_at은 null이다.",
-    "12/4 미국장 마감 후 정보(NVDA 10-Q 지연, 고용, SOX -6.40%)는 12/4 국내 급락의 원인이 아니라 12/7 신호로만 기록했다. TSM 12/4 종가와 12/3 VIX·DXY는 미확보.",
-    "12/4 03시 예약은 실행되지 않아 12/3 국내장은 report_date 2026-12-04 복구 기록으로 별도 작성했다. 12/5(토) 03시 예약도 기록이 없다."
+    "KRX 시세·수급 원표 미접근. 종가는 복수 보도 일치, 종목별 외국인 수급과 시가는 소수 보도 기반이다. 종목별 기관 순매매·거래량·장중 고가는 미확보다.",
+    "코스피 투자자별 순매수가 매체별로 상충한다(외국인 약 -5863억원 대 -7757억원, 개인은 부호까지 다름). 다수 보도의 수치를 기록했다.",
+    "삼성전자 18만6900원·SK하이닉스 124만원(미디어펜)은 다수 보도(18만5500원·123만4000원)와 달라 사용하지 않았다.",
+    "12/7 보도의 전일 대비 등락으로 12/4 SK하이닉스 종가 125만3000원이 재확인됐다(직전 기록의 상충 해소).",
+    "12/7 미국장 마감 후가 아닌 장중 시점 조사다. SOX는 개장 직후 단일 출처, TSMC ADR은 미확보. 12/4 TSMC ADR·브렌트도 미확보.",
+    "CXMT 수율, 자사주 순매수 규모 등은 추정·보도 수치이며 회사 확정 발표가 아니다. 공개 AI 기사 데이터는 이번 조사에 사용하지 않았다.",
+    "12/4 03시 예약 미실행분은 직전 실행에서 복구 기록됐다. 이번 실행에서 추가 복구 대상은 확인하지 않았다."
   ],
   "sources": [
     {
-      "id": "KR04_BIZWATCH",
-      "title": "'오픈AI 매출 정체' 소식에 코스피 5% 급락…외국인 '팔자' 전환",
-      "publisher": "비즈워치",
-      "url": "https://news.bizwatch.co.kr/article/market/2026/12/04/0027",
-      "published_at": "2026-12-04T15:54:00+09:00",
+      "id": "KR07_SEDAILY_EN",
+      "title": "KOSPI Fails to Retake 5,300 as AI Jitters Drag Chip Giants Down 1%",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/news/2026/12/07/kospi-fails-to-retake-5300-as-ai-jitters-drag-chip-giants",
+      "published_at": "2026-12-07T16:01:37+09:00",
       "source_type": "news_reporting"
     },
     {
-      "id": "KR04_MT",
-      "title": "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도",
-      "publisher": "머니투데이",
-      "url": "https://www.mt.co.kr/stock/2026/12/04/2026120412461332088",
-      "published_at": "2026-12-04T12:50:00+09:00",
+      "id": "KR07_GETNEWS",
+      "title": "삼전닉스, AI투심 불안에 1%대 하락... 2거래일 연속↓",
+      "publisher": "글로벌경제신문(getnews)",
+      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889849",
+      "published_at": "2026-12-07T16:56:00+09:00",
       "source_type": "news_reporting"
     },
     {
-      "id": "KR04_ONBLANC",
-      "title": "코스피 5% 급락 5,241 마감, '오픈AI 쇼크'와 사이드카 정리",
-      "publisher": "onblanc",
-      "url": "https://onblanc.com/kospi-5241-openai-shock-sidecar-check/",
-      "published_at": "2026-12-05T09:30:00+09:00",
-      "source_type": "market_commentary"
+      "id": "KR07_JKN_FLOW",
+      "title": "삼성전자·SK하이닉스 주가 1%대 하락…외인 순매도",
+      "publisher": "재경일보",
+      "url": "https://news.jkn.co.kr/post/1149529",
+      "published_at": "2026-12-07T16:15:00+09:00",
+      "source_type": "news_reporting"
     },
     {
-      "id": "KR04_FNNEWS",
-      "title": "\"오전에 1억 넣었는데 오후에 8750만원\"…삼전·하이닉스 무너뜨린 챗GPT의 쇼크 [머니 시그널]",
+      "id": "KR07_INEWS24",
+      "title": "외인·기관 '9000억' 던졌다⋯코스피 '5220선' 약보합 마감",
+      "publisher": "아이뉴스24",
+      "url": "https://m.inews24.com/v/2034741",
+      "published_at": "2026-12-07T16:22:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR07_SISAE",
+      "title": "[e마켓클로징] 엔비디아 악재에 반도체↓···코스피 이틀째 하락",
+      "publisher": "시사저널e",
+      "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425612",
+      "published_at": "2026-12-07T16:52:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR07_KDF",
+      "title": "[KDF 시황] 코스피, 등락 끝 0.34% 내린 5223.94 마감… 기타법인 순매수가 하방 지지",
+      "publisher": "한국면세뉴스",
+      "url": "https://www.kdfnews.com/news/articleView.html?idxno=191911",
+      "published_at": "2026-12-07T16:53:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR07_GOODKYUNG",
+      "title": "코스피, 장 초반 5300선 되찾았지만…외국인·기관 매도에 5223.94 마감",
+      "publisher": "굿모닝경제",
+      "url": "https://www.goodkyung.com/news/articleView.html?idxno=294276",
+      "published_at": "2026-12-07T17:22:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR07_JOONGANG_E",
+      "title": "SK하이닉스 주가, 12월 7일 장중 1,231,000원 1.76퍼센트 하락",
+      "publisher": "중앙이코노미뉴스",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=569289",
+      "published_at": "2026-12-07T10:31:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR07_FNNEWS_AM",
+      "title": "코스피, 상승 출발 뒤 1%대 하락…삼성전자·SK하이닉스 약세 [fn오전시황]",
       "publisher": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612061358160708",
-      "published_at": "2026-12-06T14:00:00+09:00",
+      "url": "https://www.fnnews.com/news/202612071039343999",
+      "published_at": "2026-12-07T11:25:00+09:00",
       "source_type": "news_reporting"
     },
     {
-      "id": "KR04_MONEYRECIPE",
-      "title": "한국 증시 마감 시황 및 수급 분석 (2026.12.04)",
-      "publisher": "머니레시피",
-      "url": "https://moneyrecipe.blog/korea-stock-daily-summary-20261204/",
-      "published_at": "2026-12-04T16:03:48+09:00",
-      "source_type": "market_commentary"
-    },
-    {
-      "id": "KR04_KBTHINK",
-      "title": "다시 돌아온 AI 우려…SK하이닉스 주가, 자사주 매입이 떠받칠까",
-      "publisher": "KB Think",
-      "url": "https://kbthink.com/news-list/view.html?newsId=20261206085517111",
-      "published_at": null,
+      "id": "KR07_SEDAILY_AM",
+      "title": "오픈AI 악재 선반영·저가매수세에도…SK하이닉스 1% 하락 전환 [마켓시그널]",
+      "publisher": "서울경제",
+      "url": "https://m.sedaily.com/article/20123458",
+      "published_at": "2026-12-07T09:41:00+09:00",
       "source_type": "news_reporting"
     },
     {
-      "id": "US03_KUCOIN",
-      "title": "U.S. tech stocks rally as the Philadelphia Semiconductor Index surpasses 10,000",
-      "publisher": "KuCoin News",
-      "url": "https://www.kucoin.com/news/flash/u-s-tech-stocks-rally-as-philly-semicon-index-surpasses-10-000",
-      "published_at": null,
-      "source_type": "market_commentary"
+      "id": "KR07_EDAILY_FX",
+      "title": "반도체發 달러 매도에 환율 1314원 마감…2년 2개월만 ‘최저’",
+      "publisher": "이데일리",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03578486645676224",
+      "published_at": "2026-12-07T17:12:27+09:00",
+      "source_type": "news_reporting"
     },
     {
-      "id": "US03_HLKR",
-      "title": "12/4 삼전닉스 — 미 반도체 3.9% 반등에 추정가 종가 위 · HLKR",
-      "publisher": "HLKR 리서치",
-      "url": "https://hlkr.co.kr/report/2026-12-04-daily-market-summary",
-      "published_at": "2026-12-04T07:00:00+09:00",
-      "source_type": "market_commentary"
+      "id": "KR07_ETODAY_WEEKLY",
+      "title": "[주간수급리포트] 삼성전자·SK하이닉스 5.5조 판 개미…외국인은 막판 매도 전환",
+      "publisher": "이투데이",
+      "url": "https://www.etoday.co.kr/news/view/2657168",
+      "published_at": "2026-12-07T05:00:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR07_BUYBACK_ORDER",
+      "title": "[공시] 12월 7일, 코스피 상장사 56개 종목 자사주 매수 신청",
+      "publisher": "뉴스티앤티",
+      "url": "https://www.newstnt.com/news/articleView.html?idxno=732498",
+      "published_at": "2026-12-06T08:59:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR07_CXMT",
+      "title": "모간스탠리 \"중국 CXMT 11월 HBM3E 양산 시작\", 초반 수율 40%로 추정",
+      "publisher": "비즈니스포스트",
+      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453863",
+      "published_at": "2026-12-07T15:11:54+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "TW07_AJU",
+      "title": "대만 증시 5% 급락…엔비디아 '대만 출하 제품 검토' 소식에 TSMC 5%대 하락",
+      "publisher": "아주경제",
+      "url": "https://www.ajunews.com/view/20261207161739322",
+      "published_at": "2026-12-07T16:35:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "TW07_STARTUPFORTUNE",
+      "title": "Taiwan stocks fall 5% after Nvidia flags a review of its shipments there",
+      "publisher": "Startup Fortune",
+      "url": "https://startupfortune.com/taiwan-stocks-fall-5-after-nvidia-flags-a-review-of-its-shipments-there/",
+      "published_at": "2026-12-07T16:46:35+05:30",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "TRENDFORCE_1204",
+      "title": "Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce",
+      "publisher": "TrendForce / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html",
+      "published_at": "2026-12-04T08:00:00-05:00",
+      "source_type": "research_firm_release"
     },
     {
       "id": "US04_CEOECON",
@@ -1209,11 +1398,67 @@
       "source_type": "news_reporting"
     },
     {
-      "id": "WSJ_TNW",
-      "title": "OpenAI's revenue stalls 20% below its internal target, WSJ reports",
-      "publisher": "The Next Web",
-      "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
-      "published_at": "2026-12-04T21:02:00+09:00",
+      "id": "US04_JOURNALARTA",
+      "title": "MU Stock Falls 4.47% to $727.08 as Chip Shares Retreat",
+      "publisher": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/05/micron-technologys-rebound-looks-vulnerable-after-4-47-slide/",
+      "published_at": "2026-12-05T00:35:00-05:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US07_CHICK_NDX",
+      "title": "나스닥, 장중 1.56% 하락",
+      "publisher": "치킨스탁",
+      "url": "https://www.chickstockfi.com/news/wire/index-1322",
+      "published_at": "2026-12-07T23:32:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US07_THEFAIR",
+      "title": "뉴욕증시 하락세 나스닥 1.04%↓...테슬라 11.52% 급락",
+      "publisher": "더페어",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96849",
+      "published_at": "2026-12-08T00:12:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US07_TOPSTAR",
+      "title": "미국증시 하락…테슬라·엔비디아 급락, 마이크론도 9% 육박",
+      "publisher": "톱스타뉴스",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295755",
+      "published_at": "2026-12-07T23:50:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US07_BNN_AP",
+      "title": "Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12%",
+      "publisher": "BNN Bloomberg (AP)",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
+      "published_at": "2026-12-07T10:15:00-05:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US07_FOOL",
+      "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout",
+      "publisher": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/",
+      "published_at": "2026-12-07T17:24:19+00:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US07_CHIPDISPATCH",
+      "title": "Chip Stocks Fall on Nvidia Filing Delay, Export Curbs",
+      "publisher": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/micron-falls-9-as-nvidia-filing-delay-and-export-curbs-hit-chip-stocks",
+      "published_at": "2026-12-07T15:54:56+00:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US07_YAHOO_MU",
+      "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade",
+      "publisher": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html",
+      "published_at": "2026-12-07T05:28:00-08:00",
       "source_type": "news_reporting"
     }
   ]
