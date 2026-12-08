@@ -1,114 +1,113 @@
-# 삼성전자·SK하이닉스 주가 요인 — 2026-12-08
+# 삼성전자·SK하이닉스 주가 요인 — 2026-12-09
 
-조사 기준: 2026-12-08T03:04:07+09:00 | 유형: scheduled | 상태: partial
-국내 거래일: 2026-12-07 | 선행 미국 완료 거래일: 2026-12-04
-미국 현재 세션: 2026-12-07 / intraday (당일 국내장 원인과 구분)
+조사 기준: 2026-12-09T03:03:10+09:00 | 유형: scheduled | 상태: partial
+국내 거래일: 2026-12-08 | 선행 미국 완료 거래일: 2026-12-07
+미국 현재 세션: 2026-12-08 / intraday (당일 국내장 원인과 구분)
 
-12월 7일 코스피는 +1.90%로 출발했다가 -0.34%(5223.94)로 마감했다. 삼성전자는 -1.75%(18만5500원), SK하이닉스는 -1.52%(123만4000원)로 2거래일 연속 하락했다. 12/4 미국 SOX -6.40%에도 두 종목은 2%대 상승 출발했으나 시초가 대비 약 4% 밀렸다. AI 수익성 우려와 엔비디아의 보고 지연·대만 출하 재검토가 설명 후보로 거론되지만 모두 개장 전에 알려진 재료라 확신도는 낮다. SK하이닉스는 자사주 매입으로 추정되는 약 8410억원 순매수에도 내렸다.
+12월 8일 코스피는 -2.11%로 출발해 +2.00%(5328.41)로 마감했다. SK하이닉스는 +2.92%(127만원), 삼성전자는 +0.81%(18만7000원)로 3거래일 만에 올랐다. 개장 전 악재(12/7 SOX -3.96%, 번스타인의 목표가 대폭 하향, 야간선물 -1.10%)에 초반 급락했으나 회복했다. SK하이닉스는 자사주 매입, 두 종목 공통으로는 급락 뒤 반등이 설명 후보지만 확신도는 낮다. 외국인은 두 종목을 순매도했다.
 
 ## 삼성전자 (005930)
 
-KRX 종가: 185500원 | 전일 종가: 188800원 | 등락률: -1.747881%
-KRX 정규장 18만8800원→18만5500원(-1.75%), 코스피(-0.34%)보다 1.41%p 더 내렸다. 19만3000원(+2.22%)에 출발했지만 시초가 대비 -3.89%로 마감했다(저가 18만3100원). 설명 후보는 AI 투자 수익성 우려와 엔비디아발 수출통제 불확실성이며 둘 다 확신도 낮음이다. 알려진 악재에도 상승 출발했기 때문에 장중 반전의 원인은 특정하지 못했다.
+KRX 종가: 187000원 | 전일 종가: 185500원 | 등락률: 0.808625%
+KRX 정규장 18만5500원→18만7000원(+0.81%). 코스피(+2.00%)보다 1.19%p 낮았다. 장 초반 18만300원(-2.8%)까지 밀렸다가 회복했다. 설명 후보는 메모리 고점 전망(초반 약세·상대 부진, 확신 낮음)과 급락 뒤 반등(가설, 확신 낮음)이다.
 
-- 1. **AI 고객 투자·수요** (negative, candidate_driver, 확신 low): 마감 보도와 증권사 해설(대신·KB)은 OpenAI 매출 성장 정체 우려와 엔비디아 분기보고서 제출 지연을 반도체 약세 배경으로 꼽았다. TrendForce는 12/4 밤(KST) 2027년 AI 서버 출하 증가율 전망을 36%에서 약 30%로 낮췄다.
-  - 근거: KR07_SISAE, KR07_JKN_FLOW, KR07_GETNEWS, TRENDFORCE_1204, US04_NVDA_SA. 반대/한계: 모두 12/7 개장 전에 알려진 재료인데도 삼성전자는 상승 출발했다. 장중 반전의 새 계기를 특정하지 못했고 TrendForce 하향을 국내 마감 보도가 두 종목 원인으로 직접 지목하지는 않았다.
-- 2. **정책·수출규제** (negative, candidate_driver, 확신 low): 엔비디아가 12/4 공시에서 대만에서 출하된 일부 수출통제 대상 제품을 재검토 중이라고 밝혔고, 12/7 대만 가권지수는 -5.07%, TSMC는 -5.31%였다. 국내 마감 보도도 수출통제 공조 검토를 반도체 변수로 꼽았다.
-  - 근거: TW07_AJU, TW07_STARTUPFORTUNE, KR07_GOODKYUNG, KR07_SEDAILY_AM, KR07_FNNEWS_AM. 반대/한계: SK하이닉스는 대만장 개장(10:00 KST) 전인 09:30에 이미 -1.52%였고 삼성전자도 10:00 무렵 -2.65%여서 대만 급락을 첫 반전의 계기로 보기 어렵다. 두 종목의 HBM 출하와의 직접 연결은 확인되지 않았고, 낙폭은 대만보다 훨씬 작았다.
-- 보조/반대. **미국 반도체 동조화** (negative, background, 확신 low): 개장 전 확정된 12/4 미국장은 SOX -6.40%, 엔비디아 -7.81%, 마이크론 -4.47%였다.
-  - 근거: US04_CEOECON, US04_SWING, US04_JOURNALARTA. 반대/한계: 삼성전자는 이 악재에도 상승 출발했다. 12/4 국내장이 이미 -6%대였던 만큼 선반영됐을 수 있어 12/7 하락의 직접 원인으로 올리지 않았다.
-- 보조/반대. **가격 부담·포지셔닝** (mixed, background, 확신 low): 12/4 급락 뒤 개장 초 반발 매수가 들어왔다가 매물에 밀렸고, 마감 보도는 11/26 이후 6거래일 연속 상승 뒤의 차익실현을 함께 언급했다.
-  - 근거: KR07_GETNEWS, KR07_SEDAILY_AM. 반대/한계: 신용·공매도·거래량 자료를 확보하지 못해 포지션 변화를 확인할 수 없다.
-- 보조/반대. **HBM 경쟁력·고객 인증** (negative, background, 확신 low): 모건스탠리 보고서를 인용한 보도는 CXMT가 11월 HBM3E 양산을 시작했고 초기 수율이 약 40%라고 추정했다.
-  - 근거: KR07_CXMT, KR07_SEDAILY_EN. 반대/한계: 회사 확인이 없는 추정의 2차 인용이다. 국내 장중 공개 시각이 불명확하고, 같은 보도는 한국 업체 수율 70~80%·기술 격차 약 2년(중국 매체 평가)도 전한다.
-- 보조/반대. **원달러·달러** (mixed, background, 확신 low): 원/달러는 8.3원 내린 1314.4원으로 2024년 9월 30일 이후 가장 낮았다. 반도체 수출업체 달러 매도가 배경으로 보도됐다.
-  - 근거: KR07_EDAILY_FX. 반대/한계: 원화 강세는 원화 환산 이익에는 부담, 외국인 환차익에는 유리해 방향이 갈린다. 당일 주가와의 연결은 확인하지 않았다.
-- 보조/반대. **외국인 수급** (negative, confirmation, 확신 medium): 삼성전자 외국인 순매도 약 1469억원으로 보도됐다.
-  - 근거: KR07_JKN_FLOW, KR07_GETNEWS, KR07_ETODAY_WEEKLY. 반대/한계: 수급은 매매 결과이며 원인이 아니다. 직전 주(11/30~12/4)에는 외국인이 두 종목을 순매수했었다. KRX 원표가 아닌 보도 수치다.
+- 1. **메모리 가격·재고** (negative, candidate_driver, 확신 low): 번스타인이 NAND는 약 6개월, DRAM은 약 12개월 안에 가격이 정점에 이를 것으로 보고 삼성전자 목표가를 44만원→23만원으로 낮췄다. 프리마켓·장 초반 약세와 코스피 대비 부진(-1.19%p)의 설명 후보다. DRAM·NAND 현물가 하락(12/2 TrendForce)이 배경이다.
+  - 근거: BERNSTEIN_HK, BERNSTEIN_INV, PREMKT_NEWSPIM, TF_SPOT_1202, TF_SAMSUNG_DRAM. 반대/한계: 종가는 +0.81% 상승했다. 투자의견은 Outperform 유지이고 새 목표가도 종가보다 약 23% 높다. 삼성전자가 4분기 DRAM 가격을 약 20% 올렸다는 업계 보도도 있다. 시장 대비 부진의 원인이 이 보고서라고 분리해 검증하지 못했다.
+- 2. **가격 부담·포지셔닝** (positive, candidate_driver, 확신 low): 12/4와 12/7 두 거래일 약 -7.7% 하락한 뒤 장 초반 18만300원(-2.8%)까지 밀렸다가 반등했다. 낙폭 이후 매수 유입이 가설이다.
+  - 근거: KR08_GOKOREA, KR08_DDAILY, KR08_MT. 반대/한계: 거래량·공매도·신용 자료를 확보하지 못했다. 주가가 올랐다는 사실만으로 저가 매수를 확정할 수 없다.
+- 보조/반대. **미국 반도체 동조화** (negative, countervailing, 확신 medium): 개장 전 확정된 12/7 미국장은 SOX -3.96%, 마이크론 -6.73%, 엔비디아 -5.72%였다.
+  - 근거: US07_SWING, US07_CHIPDISPATCH, KR08_GOKOREA. 반대/한계: 삼성전자는 장 초반 밀린 뒤 상승 마감해 미국 방향과 종가가 어긋났다. 초반 하락에는 영향을 줬을 수 있다.
+- 보조/반대. **AI 고객 투자·수요** (negative, countervailing, 확신 low): 국내 보도에 따르면 블룸버그 인텔리전스가 AI 인프라(네오클라우드) 투자 전망을 낮췄다(2027~2030년 약 40% 하향 보도).
+  - 근거: KR08_SEDAILY_EN, KR08_PINPOINT. 반대/한계: 삼성전자는 상승 마감했다. 네오클라우드 전망이며 하이퍼스케일러 전체 투자나 메모리 주문 감소가 확인된 것은 아니다.
+- 보조/반대. **외국인 수급** (negative, countervailing, 확신 medium): 삼성전자 외국인 순매도 약 1906억원으로 보도됐다. 그런데도 주가는 올랐다.
+  - 근거: KR08_KADO, KR08_JKN. 반대/한계: 수급은 매매 결과이며 원인이 아니다. KRX 원표가 아닌 보도 수치이고 같은 집계를 여러 매체가 전재했다.
+- 보조/반대. **글로벌 위험선호** (positive, background, 확신 low): 일본 닛케이 +0.7%, 대만 가권 약 +0.2%로 아시아 증시가 낙폭을 만회했고 AP는 아시아장 시간대 미국 지수선물 상승을 전했다.
+  - 근거: ASIA08_AP, KR08_MT, KR08_SEDAILY_EN. 반대/한계: 선물 상승의 분 단위 시각과 두 종목 반등 시각을 대조하지 못했다. 국내 상승은 2차전지·철강·지주 등 비반도체가 주도했다.
+- 보조/반대. **원달러·달러** (mixed, background, 확신 low): 원/달러는 5.8원 오른 1320.2원으로 마감했다. 저가 달러 매수와 외국인 주식 순매도가 배경으로 보도됐다.
+  - 근거: KR08_FX_NEWS1, KR08_FX_ASIAE. 반대/한계: 환율 상승은 외국인 매도의 결과이기도 하며 당일 주가와의 인과는 확인하지 않았다.
 
-다음 확인: 12/8 국내장: 12/7 미국 반도체 종가와 대만장 반응 / 외국인 순매도 3거래일째 여부(KRX 원표) / 12/9(미국) 브로드컴 실적·엔비디아 10-Q 기한 / FOMC 결과(12/10 새벽 KST 예상)·12/10 선물옵션 동시 만기
+다음 확인: 12/8 미국 반도체 종가(장중 마이크론 -2.35%)에 대한 12/9 국내장 반응 / FOMC 결과(12/10 새벽 KST)와 브로드컴 실적(현지 12/9 장 마감 뒤) / 12/10 선물옵션 동시 만기 / DRAM 현물가 추가 하락 여부와 계약가격
 
 ## SK하이닉스 (000660)
 
-KRX 종가: 1234000원 | 전일 종가: 1253000원 | 등락률: -1.516361%
-KRX 정규장 125만3000원→123만4000원(-1.52%), 코스피보다 1.18%p 더 내렸다. 128만5000원(+2.55%)에 출발해 시초가 대비 -3.97%로 마감했고 저가는 120만7000원(-3.67%)이었다. 설명 후보는 삼성전자와 같고 확신도 낮음이다. 자사주 매입으로 추정되는 기타법인 순매수 약 8410억원이 있었는데도 내렸다.
+KRX 종가: 1270000원 | 전일 종가: 1234000원 | 등락률: 2.917342%
+KRX 정규장 123만4000원→127만원(+2.92%). 코스피보다 0.92%p 높았다. 장 초반 118만5000원(-3.97%)에서 저가 대비 7.2% 회복했다. 설명 후보는 자사주 매입(확신 낮음)과 급락 뒤 반등(가설)이며, 목표가 하향·SOX 급락·외국인 순매도 4966억원은 반대 방향 재료였다.
 
-- 1. **AI 고객 투자·수요** (negative, candidate_driver, 확신 low): 마감 보도와 증권사 해설(대신·KB)은 OpenAI 매출 성장 정체 우려와 엔비디아 분기보고서 제출 지연을 반도체 약세 배경으로 꼽았다. TrendForce는 12/4 밤(KST) 2027년 AI 서버 출하 증가율 전망을 36%에서 약 30%로 낮췄다.
-  - 근거: KR07_SISAE, KR07_JKN_FLOW, KR07_GETNEWS, TRENDFORCE_1204, US04_NVDA_SA. 반대/한계: 모두 12/7 개장 전에 알려진 재료인데도 SK하이닉스는 상승 출발했다. 장중 반전의 새 계기를 특정하지 못했고 TrendForce 하향을 국내 마감 보도가 두 종목 원인으로 직접 지목하지는 않았다.
-- 2. **정책·수출규제** (negative, candidate_driver, 확신 low): 엔비디아가 12/4 공시에서 대만에서 출하된 일부 수출통제 대상 제품을 재검토 중이라고 밝혔고, 12/7 대만 가권지수는 -5.07%, TSMC는 -5.31%였다. 국내 마감 보도도 수출통제 공조 검토를 반도체 변수로 꼽았다.
-  - 근거: TW07_AJU, TW07_STARTUPFORTUNE, KR07_GOODKYUNG, KR07_SEDAILY_AM, KR07_FNNEWS_AM. 반대/한계: SK하이닉스는 대만장 개장(10:00 KST) 전인 09:30에 이미 -1.52%였고 삼성전자도 10:00 무렵 -2.65%여서 대만 급락을 첫 반전의 계기로 보기 어렵다. 두 종목의 HBM 출하와의 직접 연결은 확인되지 않았고, 낙폭은 대만보다 훨씬 작았다.
-- 보조/반대. **미국 반도체 동조화** (negative, background, 확신 low): 개장 전 확정된 12/4 미국장은 SOX -6.40%, 엔비디아 -7.81%, 마이크론 -4.47%였다.
-  - 근거: US04_CEOECON, US04_SWING, US04_JOURNALARTA. 반대/한계: SK하이닉스는 이 악재에도 상승 출발했다. 12/4 국내장이 이미 -6%대였던 만큼 선반영됐을 수 있어 12/7 하락의 직접 원인으로 올리지 않았다.
-- 보조/반대. **가격 부담·포지셔닝** (mixed, background, 확신 low): 12/4 급락 뒤 개장 초 반발 매수가 들어왔다가 매물에 밀렸고, 마감 보도는 11/26 이후 6거래일 연속 상승 뒤의 차익실현을 함께 언급했다.
-  - 근거: KR07_GETNEWS, KR07_SEDAILY_AM. 반대/한계: 신용·공매도·거래량 자료를 확보하지 못해 포지션 변화를 확인할 수 없다.
-- 보조/반대. **HBM 경쟁력·고객 인증** (negative, background, 확신 low): 모건스탠리 보고서를 인용한 보도는 CXMT가 11월 HBM3E 양산을 시작했고 초기 수율이 약 40%라고 추정했다.
-  - 근거: KR07_CXMT, KR07_SEDAILY_EN. 반대/한계: 회사 확인이 없는 추정의 2차 인용이다. 국내 장중 공개 시각이 불명확하고, 같은 보도는 한국 업체 수율 70~80%·기술 격차 약 2년(중국 매체 평가)도 전한다.
-- 보조/반대. **원달러·달러** (mixed, background, 확신 low): 원/달러는 8.3원 내린 1314.4원으로 2024년 9월 30일 이후 가장 낮았다. 반도체 수출업체 달러 매도가 배경으로 보도됐다.
-  - 근거: KR07_EDAILY_FX. 반대/한계: 원화 강세는 원화 환산 이익에는 부담, 외국인 환차익에는 유리해 방향이 갈린다. 당일 주가와의 연결은 확인하지 않았다.
-- 보조/반대. **외국인 수급** (negative, confirmation, 확신 medium): SK하이닉스 외국인 순매도 약 3415억원으로 삼성전자(약 1469억원)의 2.3배였다.
-  - 근거: KR07_JKN_FLOW, KR07_GETNEWS, KR07_ETODAY_WEEKLY. 반대/한계: 수급은 매매 결과이며 원인이 아니다. 직전 주(11/30~12/4)에는 외국인이 두 종목을 순매수했었다. KRX 원표가 아닌 보도 수치다.
-- 보조/반대. **기업 고유 사건·주주환원** (positive, countervailing, 확신 medium): SK하이닉스는 12/7 자사주 70만주 매수를 신청했고, 마감 보도는 기타법인의 SK하이닉스 순매수 약 8410억원을 대부분 자사주 매입으로 추정했다. 그래도 주가는 -1.52%였다.
-  - 근거: KR07_BUYBACK_ORDER, KR07_INEWS24, KR07_SISAE. 반대/한계: 자사주 매입이 없었다면 더 내렸을지는 알 수 없다. 장중 저가 120만7000원에서 123만4000원까지 낙폭을 줄인 것도 매입 효과로 확정할 수 없다. 8410억원은 단일 매체 수치다.
+- 1. **기업 고유 사건·주주환원** (positive, candidate_driver, 확신 low): 마감 보도는 SK하이닉스 자사주 매입과 기관 매수를 반등 배경으로 꼽았다. 매입은 11/27부터 하루 주문이 약 70만주로 늘었고 12/8 코스피 기타법인 순매수는 약 9142억원이었다.
+  - 근거: KR08_SEDAILY_EN, KR08_KOREATIMES, KR08_HERALD_BUYBACK, KR08_GETNEWS_MKT. 반대/한계: 자사주 매입이 있었던 12/7에는 -1.52%로 마감했다. 12/8 SK하이닉스만의 기타법인 순매수 금액은 확보하지 못했고, 매입 효과의 크기는 알 수 없다.
+- 2. **가격 부담·포지셔닝** (positive, candidate_driver, 확신 low): 12/4와 12/7 두 거래일 약 -7.7% 하락한 뒤 장 초반 118만5000원(-3.97%)까지 밀렸다가 127만원(저가 대비 +7.2%)에 마감했다.
+  - 근거: KR08_GOKOREA, KR08_DDAILY, KR08_MT. 반대/한계: 거래량·공매도·신용 자료를 확보하지 못했다. 저가 매수나 쇼트커버를 확정할 수 없다.
+- 보조/반대. **메모리 가격·재고** (negative, countervailing, 확신 medium): 번스타인이 SK하이닉스 목표가를 270만원→160만원으로 낮추고 메모리 가격 정점을 경고했다. 장 초반 약세와 함께 나타났으나 종가는 +2.92%였다.
+  - 근거: BERNSTEIN_HK, BERNSTEIN_INV, PREMKT_NEWSPIM, TF_SPOT_1202. 반대/한계: 투자의견은 Outperform 유지이며 새 목표가는 종가보다 약 26% 높다. 초반 하락분에는 반영됐을 수 있고, 이후 더 큰 영향이 나타날 수 있다.
+- 보조/반대. **미국 반도체 동조화** (negative, countervailing, 확신 medium): 개장 전 확정된 12/7 미국장은 SOX -3.96%, 마이크론 -6.73%, 엔비디아 -5.72%였다.
+  - 근거: US07_SWING, US07_CHIPDISPATCH, KR08_GOKOREA. 반대/한계: SK하이닉스는 장 초반 밀린 뒤 상승 마감해 미국 방향과 종가가 어긋났다. 초반 하락에는 영향을 줬을 수 있다.
+- 보조/반대. **AI 고객 투자·수요** (negative, countervailing, 확신 low): 국내 보도에 따르면 블룸버그 인텔리전스가 AI 인프라(네오클라우드) 투자 전망을 낮췄다(2027~2030년 약 40% 하향 보도).
+  - 근거: KR08_SEDAILY_EN, KR08_PINPOINT. 반대/한계: SK하이닉스는 상승 마감했다. 네오클라우드 전망이며 하이퍼스케일러 전체 투자나 메모리 주문 감소가 확인된 것은 아니다.
+- 보조/반대. **외국인 수급** (negative, countervailing, 확신 medium): SK하이닉스 외국인 순매도 약 4966억원으로 보도됐다. 그런데도 주가는 올랐다.
+  - 근거: KR08_KADO, KR08_JKN. 반대/한계: 수급은 매매 결과이며 원인이 아니다. KRX 원표가 아닌 보도 수치이고 같은 집계를 여러 매체가 전재했다.
+- 보조/반대. **글로벌 위험선호** (positive, background, 확신 low): 일본 닛케이 +0.7%, 대만 가권 약 +0.2%로 아시아 증시가 낙폭을 만회했고 AP는 아시아장 시간대 미국 지수선물 상승을 전했다.
+  - 근거: ASIA08_AP, KR08_MT, KR08_SEDAILY_EN. 반대/한계: 선물 상승의 분 단위 시각과 두 종목 반등 시각을 대조하지 못했다. 국내 상승은 2차전지·철강·지주 등 비반도체가 주도했다.
+- 보조/반대. **원달러·달러** (mixed, background, 확신 low): 원/달러는 5.8원 오른 1320.2원으로 마감했다. 저가 달러 매수와 외국인 주식 순매도가 배경으로 보도됐다.
+  - 근거: KR08_FX_NEWS1, KR08_FX_ASIAE. 반대/한계: 환율 상승은 외국인 매도의 결과이기도 하며 당일 주가와의 인과는 확인하지 않았다.
 
-다음 확인: 12/8 국내장: 12/7 마이크론 급락과 번스타인 하향(중국 클라우드 주문 감소 우려) 반응 / 자사주 매입 잔여량과 종료 시점(12월 중순 예상 보도) / 외국인 순매도 지속 여부(KRX 원표) / 12/17 마이크론 실적
+다음 확인: 자사주 매입 잔여량·종료 시점과 종료 뒤 수급 / 12/8 미국 마이크론·SOXX 종가에 대한 12/9 국내장 반응 / 12/17 마이크론 실적에서 메모리 가격 전망 / 외국인 순매도 지속 여부(KRX 원표)
 
 ## 두 종목 비교
 
-하락률은 삼성전자 -1.75%, SK하이닉스 -1.52%로 비슷했다(코스피 대비 -1.41%p, -1.18%p). 시초 갭은 하이닉스가 +2.55%로 삼성(+2.22%)보다 컸고 장중 반납폭은 약 -4%로 같았다. 외국인 순매도는 하이닉스 약 3415억원, 삼성 약 1469억원이다. 하이닉스에는 자사주 매입 추정 매수가 있었지만 낙폭 차이를 그 효과로 확정할 수 없다. 12/4~12/7 2거래일 누적은 두 종목 모두 약 -7.7%다. 직전 관측과 비교하면 AI 투자 기대 변화(F09)가 2거래일 연속 1순위 후보지만 확신도는 중간에서 낮음으로 내렸다. 12월 1~2일에는 미국 반도체 동조화가 1순위였으나, 12/4(미국 SOX +3.90% 뒤 급락)와 12/7(SOX -6.40% 뒤 상승 출발)은 전일 미국 방향과 국내 시초 또는 종가가 어긋난 반례다.
+SK하이닉스(+2.92%)가 삼성전자(+0.81%)보다 2.11%p 더 올랐다(코스피 대비 +0.92%p, -1.19%p). 외국인 순매도는 하이닉스(약 4966억원)가 삼성전자(약 1906억원)의 2.6배였는데도 더 올라, 외국인 수급 방향·크기와 어긋난 반례다. 자사주 매입이 차이의 후보지만 검증하지 못했다. 12/3 종가 대비 3거래일 누적은 하이닉스 -5.01%, 삼성전자 -6.97%다. 직전 관측(12/7)의 1·2순위였던 AI 투자(F09)·정책(F12)은 당일 방향과 맞지 않아 순위에서 빠졌다. 직전 기록의 다음 신호(마이크론 급락·번스타인 하향)는 장 초반에는 맞았고 종가 방향과는 어긋났다.
 
 ## 쇼츠 소재
 
-- **자사주 8천억(추정) 매수에도 SK하이닉스는 내렸다**
-  - 연결: 하루 70만주 자사주 매수 주문이 걸려 있었고 자사주 매입으로 추정되는 순매수가 약 8410억원이었는데 종가는 -1.52%였다.
-  - 확인 사실: 12/7 SK하이닉스 125만3000원→123만4000원(-1.52%), 시가 128만5000원, 저가 120만7000원. 자사주 매수 신청 70만주. 기타법인의 SK하이닉스 순매수 약 8410억원, 외국인 순매도 약 3415억원(보도 수치).
-  - 주의: 8410억원 전부가 자사주 매입인지는 추정이며 단일 매체 수치다. 매입이 없었다면 더 내렸을 수 있어 '자사주 매입이 소용없다'고 말할 수 없다.
-  - 근거: KR07_BUYBACK_ORDER, KR07_INEWS24, KR07_JKN_FLOW, KR07_SEDAILY_EN
-- **미국 반도체 -6% 다음 날, 삼성전자는 왜 올라서 출발했나**
-  - 연결: 직전 미국장 SOX -6.40%·엔비디아 -7.81%에도 삼성전자는 +2.22%로 출발했다가 -1.75%로 마감했다.
-  - 확인 사실: 12/4 SOX -6.40%. 12/7 코스피 시가 +1.90%·종가 -0.34%, 삼성전자 시가 19만3000원·종가 18만5500원, SK하이닉스 시가 128만5000원·종가 123만4000원.
-  - 주의: 12/4 국내장이 이미 -6%대로 먼저 내렸기 때문에 선반영·반발 매수일 수 있다. 상승 출발과 장중 반전의 원인은 확정되지 않았다.
-  - 근거: US04_CEOECON, US04_SWING, KR07_GETNEWS, KR07_SISAE, KR07_JOONGANG_E
+- **목표주가가 거의 반토막 났는데, 주가는 왜 올랐을까**
+  - 연결: 번스타인이 삼성전자 목표가를 47.7%, SK하이닉스를 40.7% 낮췄다고 알려진 날 두 종목은 장 초반 급락 뒤 상승 마감했다.
+  - 확인 사실: 목표가 삼성 44만→23만원, 하이닉스 270만→160만원(투자의견 Outperform 유지). 12/8 종가 삼성 18만7000원(+0.81%), 하이닉스 127만원(+2.92%). 새 목표가는 종가보다 각각 약 23%, 26% 높다.
+  - 주의: 증권사 한 곳의 전망이다. 장 초반에는 크게 밀렸고 자사주 매입 등 다른 요인이 섞여 '보고서를 무시했다'거나 '틀렸다'고 말할 수 없다. 투자 권유 아님.
+  - 근거: BERNSTEIN_HK, BERNSTEIN_INV, KR08_MT
+- **외국인이 5천억 가까이 판 SK하이닉스가 삼성전자보다 더 올랐다**
+  - 연결: 외국인 순매도가 삼성전자의 2.6배였는데 상승률은 +2.92% 대 +0.81%였다.
+  - 확인 사실: 외국인 순매도 하이닉스 약 4966억원, 삼성 약 1906억원(보도 집계). SK하이닉스는 자사주 매입 진행 중.
+  - 주의: KRX 원표가 아닌 보도 수치다. 자사주 매입이 차이의 원인이라고 확정할 수 없고, 직전 거래일에는 매입에도 하락했다.
+  - 근거: KR08_KADO, KR08_JKN, KR08_KOREATIMES, KR08_HERALD_BUYBACK
 
 ## 한계
 
-- KRX 시세·수급 원표 미접근. 종가는 복수 보도 일치, 종목별 외국인 수급과 시가는 소수 보도 기반이다. 종목별 기관 순매매·거래량·장중 고가는 미확보다.
-- 코스피 투자자별 순매수가 매체별로 상충한다(외국인 약 -5863억원 대 -7757억원, 개인은 부호까지 다름). 다수 보도의 수치를 기록했다.
-- 삼성전자 18만6900원·SK하이닉스 124만원(미디어펜)은 다수 보도(18만5500원·123만4000원)와 달라 사용하지 않았다.
-- 12/7 보도의 전일 대비 등락으로 12/4 SK하이닉스 종가 125만3000원이 재확인됐다(직전 기록의 상충 해소).
-- 12/7 미국장 마감 후가 아닌 장중 시점 조사다. SOX는 개장 직후 단일 출처, TSMC ADR은 미확보. 12/4 TSMC ADR·브렌트도 미확보.
-- CXMT 수율, 자사주 순매수 규모 등은 추정·보도 수치이며 회사 확정 발표가 아니다. 공개 AI 기사 데이터는 이번 조사에 사용하지 않았다.
-- 12/4 03시 예약 미실행분은 직전 실행에서 복구 기록됐다. 이번 실행에서 추가 복구 대상은 확인하지 않았다.
+- KRX 시세·수급 원표 미접근. 종가는 복수 보도 일치, 종목별 외국인 수급은 같은 집계의 전재로 보여 독립 검증 1건으로 본다. 종목별 기관 순매매·거래량·장중 고가·시가는 미확보 또는 미확정이다.
+- 삼성전자 장중 저가 18만300원은 개장 직후 보도(09:58, 09:17) 기준이며 그 뒤 더 낮은 가격이 없었는지는 원표로 확인하지 않았다. SK하이닉스 저가 118만5000원도 같다.
+- 머니투데이의 원/달러 1314.4원(-8.3원) 표기는 전일 값과 같아 사용하지 않고 1320.2원(+5.8원)을 채택했다.
+- 코스피 투자자별 순매수는 집계 범위·시점에 따라 매체별로 다르다.
+- 일부 마감 보도가 15:40 KST 시점의 미국 시간외 반등을 상승 이유로 들었으나 국내 정규장 마감 뒤 관측이라 원인에 넣지 않았다.
+- 12/8 미국장은 장중 조사이며 SOX·AMD·TSM 장중치가 없다.
+- 메모리 현물가는 12/2 게시 주간 자료다. 삼성 DRAM 계약가 인상과 블룸버그 인텔리전스 전망은 2차 인용이며 원문 미확인.
+- 공개 AI 기사 데이터는 이번 조사에 사용하지 않았다.
 
 ## 출처
 
-- [KR07_SEDAILY_EN] [KOSPI Fails to Retake 5,300 as AI Jitters Drag Chip Giants Down 1%](https://en.sedaily.com/news/2026/12/07/kospi-fails-to-retake-5300-as-ai-jitters-drag-chip-giants) — Seoul Economic Daily, 2026-12-07T16:01:37+09:00
-- [KR07_GETNEWS] [삼전닉스, AI투심 불안에 1%대 하락... 2거래일 연속↓](https://www.getnews.co.kr/news/articleView.html?idxno=889849) — 글로벌경제신문(getnews), 2026-12-07T16:56:00+09:00
-- [KR07_JKN_FLOW] [삼성전자·SK하이닉스 주가 1%대 하락…외인 순매도](https://news.jkn.co.kr/post/1149529) — 재경일보, 2026-12-07T16:15:00+09:00
-- [KR07_INEWS24] [외인·기관 '9000억' 던졌다⋯코스피 '5220선' 약보합 마감](https://m.inews24.com/v/2034741) — 아이뉴스24, 2026-12-07T16:22:00+09:00
-- [KR07_SISAE] [[e마켓클로징] 엔비디아 악재에 반도체↓···코스피 이틀째 하락](https://www.sisajournal-e.com/news/articleView.html?idxno=425612) — 시사저널e, 2026-12-07T16:52:00+09:00
-- [KR07_KDF] [[KDF 시황] 코스피, 등락 끝 0.34% 내린 5223.94 마감… 기타법인 순매수가 하방 지지](https://www.kdfnews.com/news/articleView.html?idxno=191911) — 한국면세뉴스, 2026-12-07T16:53:00+09:00
-- [KR07_GOODKYUNG] [코스피, 장 초반 5300선 되찾았지만…외국인·기관 매도에 5223.94 마감](https://www.goodkyung.com/news/articleView.html?idxno=294276) — 굿모닝경제, 2026-12-07T17:22:00+09:00
-- [KR07_JOONGANG_E] [SK하이닉스 주가, 12월 7일 장중 1,231,000원 1.76퍼센트 하락](https://www.joongangenews.com/news/articleView.html?idxno=569289) — 중앙이코노미뉴스, 2026-12-07T10:31:00+09:00
-- [KR07_FNNEWS_AM] [코스피, 상승 출발 뒤 1%대 하락…삼성전자·SK하이닉스 약세 [fn오전시황]](https://www.fnnews.com/news/202612071039343999) — 파이낸셜뉴스, 2026-12-07T11:25:00+09:00
-- [KR07_SEDAILY_AM] [오픈AI 악재 선반영·저가매수세에도…SK하이닉스 1% 하락 전환 [마켓시그널]](https://m.sedaily.com/article/20123458) — 서울경제, 2026-12-07T09:41:00+09:00
-- [KR07_EDAILY_FX] [반도체發 달러 매도에 환율 1314원 마감…2년 2개월만 ‘최저’](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03578486645676224) — 이데일리, 2026-12-07T17:12:27+09:00
-- [KR07_ETODAY_WEEKLY] [[주간수급리포트] 삼성전자·SK하이닉스 5.5조 판 개미…외국인은 막판 매도 전환](https://www.etoday.co.kr/news/view/2657168) — 이투데이, 2026-12-07T05:00:00+09:00
-- [KR07_BUYBACK_ORDER] [[공시] 12월 7일, 코스피 상장사 56개 종목 자사주 매수 신청](https://www.newstnt.com/news/articleView.html?idxno=732498) — 뉴스티앤티, 2026-12-06T08:59:00+09:00
-- [KR07_CXMT] [모간스탠리 "중국 CXMT 11월 HBM3E 양산 시작", 초반 수율 40%로 추정](https://www.businesspost.co.kr/BP?command=article_view&num=453863) — 비즈니스포스트, 2026-12-07T15:11:54+09:00
-- [TW07_AJU] [대만 증시 5% 급락…엔비디아 '대만 출하 제품 검토' 소식에 TSMC 5%대 하락](https://www.ajunews.com/view/20261207161739322) — 아주경제, 2026-12-07T16:35:00+09:00
-- [TW07_STARTUPFORTUNE] [Taiwan stocks fall 5% after Nvidia flags a review of its shipments there](https://startupfortune.com/taiwan-stocks-fall-5-after-nvidia-flags-a-review-of-its-shipments-there/) — Startup Fortune, 2026-12-07T16:46:35+05:30
-- [TRENDFORCE_1204] [Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce](https://www.globenewswire.com/news-release/2026/12/04/3415504/0/en/tighter-us-chip-export-controls-and-midterm-election-outcomes-introduce-uncertainties-in-data-center-construction-weighing-on-ai-supply-chain-growth-says-trendforce.html) — TrendForce / GlobeNewswire, 2026-12-04T08:00:00-05:00
-- [US04_CEOECON] [S&P 500 drops 1.47% as Nasdaq falls 2.37% and chip stocks tumble](https://ceoeconomy.com/article/nyse-market-close-2026-12-04) — CEO Economy, 2026-12-05T07:30:00+09:00
-- [US04_SWING] [US Close Dec 4, 2026: S&P 500 -1.47%, Nvidia -7.81%](https://swingfolio.com/daily/us/2026-12-04/afternoon) — Swingfolio, 2026-12-05T06:34:00+09:00
-- [US04_DAILYFIN] [Nasdaq 100 Drops 2.6% As Chip Stocks Plunge Up To 8%: How An OpenAI Report, Nvidia's Late Filing And Weak Jobs Data Collided](https://dailyfinancial.in/nasdaq-100-drops-2-6-as-chip-stocks-plunge-up-to-8-how-an-openai-report-nvidias-late-filing-and-weak-jobs-data-collided/) — Daily Financial, 2026-12-05T23:16:22+05:30
-- [US04_NVDA_SA] [Nvidia delays its 10-Q and reports material weaknesses in its financial controls, citing the Huang investigation](https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses) — StockAnalysis, 2026-12-05T07:48:00+09:00
-- [US04_JOURNALARTA] [MU Stock Falls 4.47% to $727.08 as Chip Shares Retreat](https://journalarta.com/en/2026/12/05/micron-technologys-rebound-looks-vulnerable-after-4-47-slide/) — JournalArta, 2026-12-05T00:35:00-05:00
-- [US07_CHICK_NDX] [나스닥, 장중 1.56% 하락](https://www.chickstockfi.com/news/wire/index-1322) — 치킨스탁, 2026-12-07T23:32:00+09:00
-- [US07_THEFAIR] [뉴욕증시 하락세 나스닥 1.04%↓...테슬라 11.52% 급락](https://www.thefairnews.co.kr/news/articleView.html?idxno=96849) — 더페어, 2026-12-08T00:12:00+09:00
-- [US07_TOPSTAR] [미국증시 하락…테슬라·엔비디아 급락, 마이크론도 9% 육박](https://www.topstarnews.net/news/articleView.html?idxno=16295755) — 톱스타뉴스, 2026-12-07T23:50:00+09:00
-- [US07_BNN_AP] [Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12%](https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/) — BNN Bloomberg (AP), 2026-12-07T10:15:00-05:00
-- [US07_FOOL] [Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout](https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/) — The Motley Fool, 2026-12-07T17:24:19+00:00
-- [US07_CHIPDISPATCH] [Chip Stocks Fall on Nvidia Filing Delay, Export Curbs](https://chipdispatch.com/articles/micron-falls-9-as-nvidia-filing-delay-and-export-curbs-hit-chip-stocks) — Chip Dispatch, 2026-12-07T15:54:56+00:00
-- [US07_YAHOO_MU] [Nvidia stock leads chip sector lower as Micron gets a downgrade](https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html) — Yahoo Finance, 2026-12-07T05:28:00-08:00
+- [KR08_MT] [코스피 5328.41 마감…비반도체 밀고 삼전닉스 '뒷심'](https://mt.co.kr/stock/2026/12/08/2026120815252393399) — 머니투데이, 2026-12-08T16:02:00+09:00
+- [KR08_SEDAILY_EN] [KOSPI Reclaims 5,300 as Chip Rebound Lifts Battery Stocks](https://en.sedaily.com/market/2026/12/08/kospi-reclaims-5300-as-chip-rebound-lifts-battery-stocks) — Seoul Economic Daily, 2026-12-08T16:07:56+09:00
+- [KR08_KOREATIMES] [KOSPI rebounds to close 2% higher on institutional, corporate buying](https://www.koreatimes.co.kr/economy/20261208/kospi-rebounds-to-close-2-higher-on-institutional-corporate-buying) — The Korea Times, 2026-12-08T16:35:00+09:00
+- [KR08_GETNEWS_MKT] [코스피, 기관·기타법인 순매수에 5,328 마감](https://www.getnews.co.kr/news/articleView.html?idxno=889991) — 글로벌경제신문(getnews), 2026-12-08T16:31:00+09:00
+- [KR08_KADO] [‘반도체 투톱’ 삼전·닉스, 미국 기술주 급락 딛고 3거래일 만에 반등](https://www.kado.net/news/articleView.html?idxno=2090027) — 강원도민일보, 2026-12-08T17:08:54+09:00
+- [KR08_JKN] [삼성전자·SK하이닉스, 급락 딛고 3거래일 만에 반등](https://news.jkn.co.kr/post/1151869) — 재경일보, 2026-12-08T16:12:00+09:00
+- [KR08_PINPOINT] [AI 투자 전망 흔들려도 HBM은 버팀목…삼성전자·SK하이닉스 반등 이어갈까](https://www.pinpointnews.co.kr/news/articleView.html?idxno=512167) — 핀포인트뉴스, 2026-12-08T16:14:00+09:00
+- [KR08_GOKOREA] [삼성전자·SK하이닉스 3%대 약세 출발, 반도체주 낙폭 줄여](https://www.gokorea.kr/news/articleView.html?idxno=888503) — 공감신문, 2026-12-08T09:58:00+09:00
+- [KR08_DDAILY] [“미국 반도체주 또 급락”…코스피 2%대 하락 출발 후 5200선 회복](https://www.ddaily.co.kr/page/view/2026120809203528342) — 디지털데일리, 발표 시각 미확인
+- [KR08_SEDAILY_AM] [美 AI주 급락에 코스피 2%대 하락 출발…삼전닉스 동반 약세](https://m.sedaily.com/article/20123930) — 서울경제, 2026-12-08T09:20:00+09:00
+- [KR08_FX_NEWS1] [외인 코스피 1조 순매도에…달러·원 환율 1320.2원 마감(종합)](https://www.news1.kr/finance/market-exr/6379993) — 뉴스1, 2026-12-08T16:20:00+09:00
+- [KR08_FX_ASIAE] [원·달러 환율, 5.8원 오른 1320.2원](https://view.asiae.co.kr/article/2026120815411557797) — 아시아경제, 2026-12-08T15:41:00+09:00
+- [KR08_HERALD_BUYBACK] [삼성전자·SK하이닉스 자사주 매입 규모 점검](https://biz.heraldcorp.com/article/10962718) — 헤럴드경제, 2026-12-08T18:40:02+09:00
+- [KR08_NIGHTFUT] [코스피 야간선물 1.10% 하락…삼성전자·SK하이닉스 추가 하락 부담](https://www.topstarnews.net/news/articleView.html?idxno=16296100) — 톱스타뉴스, 2026-12-08T07:06:00+09:00
+- [BERNSTEIN_HK] [월가 삼전닉스 목표가 '반토막' 분석(번스타인 보고서)](https://hankyung.com/article/2026120869486) — 한국경제, 2026-12-08T20:00:00+09:00
+- [BERNSTEIN_INV] [번스타인 "메모리값, 6~12개월 안에 정점"…삼전·닉스 목표가 반토막인데 '매수' 유지한 이유](https://kr.investing.com/news/stock-market-news/article-2202239) — Investing.com, 2026-12-08T11:13:00+09:00
+- [PREMKT_NEWSPIM] [[특징주] '삼전닉스' 목표가 하향에 프리마켓 1~3%대↓](https://www.newspim.com/news/view/20261208000045) — 뉴스핌, 2026-12-08T08:53:00+09:00
+- [TF_SPOT_1202] [Memory Spot Price Update: 512Gb TLC Wafer Spot Prices Fall 8.18%](https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/) — TrendForce, 발표 시각 미확인
+- [TF_SAMSUNG_DRAM] [Samsung Reportedly Raises 4Q DRAM Prices by Around 20% QoQ](https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains) — TrendForce(ETNews 인용), 발표 시각 미확인
+- [ASIA08_AP] [Markets today: Wall Street gains ground following a two-day sell-off](https://www.cp24.com/news/money/2026/12/08/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-street-lower/) — CP24 (AP), 발표 시각 미확인
+- [US07_SWING] [US Close Dec 7, 2026](https://swingfolio.com/daily/us/2026-12-07/afternoon) — Swingfolio, 2026-12-08T06:34:00+09:00
+- [US07_CHIPDISPATCH] [Chip Index Falls 3.96% as Nvidia, Micron Spark Selloff](https://chipdispatch.com/articles/chip-index-falls-3-96-as-nvidia-s-late-10-q-and-micron-downgrade-hit) — Chip Dispatch, 발표 시각 미확인
+- [US07_TSM] [TSM Stock Falls 4.9% to $340.80](https://journalarta.com/en/2026/12/08/tsmc-at-risk-of-deeper-losses-below-318-71-after-4-9-slide/) — JournalArta, 발표 시각 미확인
+- [US08_CHRONICLE] [Before the bell: Nasdaq futures up 0.5% as chips bounce](https://thecompanychronicle.com/story/before-the-bell-december-8-2026) — The Company Chronicle, 발표 시각 미확인
+- [US08_TOPSTAR] [미국증시, 빅테크 반등에도 테슬라 3.81% 하락](https://www.topstarnews.net/news/articleView.html?idxno=16296874) — 톱스타뉴스, 2026-12-08T23:39:00+09:00
+- [US08_YAHOO_NVDA] [Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound](https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html) — Yahoo Finance, 2026-12-09T00:42:00+09:00
+- [US08_SCHWAB] [Stock market update (Dec 8 open)](https://www.schwab.com/learn/story/stock-market-update-open) — Charles Schwab, 발표 시각 미확인
 
 요인 순위는 근거에 따른 편집 판단이며 주가 기여율·인과효과 추정치가 아닙니다. 기사 원문·유료 원자료는 재배포하지 않습니다.
