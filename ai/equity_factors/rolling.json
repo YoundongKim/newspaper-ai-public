@@ -4,7 +4,7 @@
     "full_article_text_exported": false,
     "summaries_independently_written": true
   },
-  "as_of": "2026-12-11T03:06:54+09:00",
+  "as_of": "2026-12-12T03:03:48+09:00",
   "method": "최근 5/20/60 국내 거래일의 관측·편집 판단 빈도. 언급 빈도는 중요도/인과효과 아님. 상관계수는 선행 측정치 20쌍 이상, 5개 이상 서로 다른 값이 있을 때만 표시. 통계적 유의성·외부 검증·통제변수 보정 없음.",
   "windows": [
     {
@@ -24,23 +24,30 @@
         {
           "factor_id": "F01_US_SEMI",
           "assessed_days": 5,
-          "top_driver_days": 2,
-          "countervailing_days": 2,
-          "positive_factor_down_days": 1
-        },
-        {
-          "factor_id": "F14_POSITIONING",
-          "assessed_days": 4,
-          "top_driver_days": 2,
+          "top_driver_days": 3,
           "countervailing_days": 1,
           "positive_factor_down_days": 0
         },
         {
           "factor_id": "F03_RATES",
-          "assessed_days": 2,
+          "assessed_days": 3,
           "top_driver_days": 2,
           "countervailing_days": 0,
           "positive_factor_down_days": 0
+        },
+        {
+          "factor_id": "F14_POSITIONING",
+          "assessed_days": 4,
+          "top_driver_days": 1,
+          "countervailing_days": 2,
+          "positive_factor_down_days": 1
+        },
+        {
+          "factor_id": "F02_GLOBAL_RISK",
+          "assessed_days": 3,
+          "top_driver_days": 1,
+          "countervailing_days": 1,
+          "positive_factor_down_days": 1
         },
         {
           "factor_id": "F12_POLICY",
@@ -64,13 +71,6 @@
           "positive_factor_down_days": 0
         },
         {
-          "factor_id": "F02_GLOBAL_RISK",
-          "assessed_days": 2,
-          "top_driver_days": 0,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 1
-        },
-        {
           "factor_id": "F04_FX",
           "assessed_days": 2,
           "top_driver_days": 0,
@@ -81,8 +81,8 @@
           "factor_id": "F06_INSTITUTION_FLOW",
           "assessed_days": 2,
           "top_driver_days": 0,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 1
+          "countervailing_days": 0,
+          "positive_factor_down_days": 0
         },
         {
           "factor_id": "F08_HBM_EXECUTION",
@@ -114,7 +114,7 @@
         },
         {
           "metric_id": "FED_POLICY_RATE_UPPER",
-          "n": 1,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -126,7 +126,7 @@
         },
         {
           "metric_id": "USDKRW_PRIOR_DAY_CLOSE",
-          "n": 3,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -161,6 +161,12 @@
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
+          "metric_id": "US_CPI_NOV_YOY",
+          "n": 1,
+          "pearson_r": null,
+          "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
+        },
+        {
           "metric_id": "US_DOW_RETURN",
           "n": 5,
           "pearson_r": null,
@@ -185,12 +191,6 @@
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
-          "metric_id": "US_SKHYNIX_ADR_RETURN",
-          "n": 1,
-          "pearson_r": null,
-          "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
-        },
-        {
           "metric_id": "US_SOX_RETURN",
           "n": 5,
           "pearson_r": null,
@@ -204,13 +204,13 @@
         },
         {
           "metric_id": "US_TSM_RETURN",
-          "n": 3,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_VIX_CLOSE",
-          "n": 4,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -232,9 +232,16 @@
         {
           "factor_id": "F01_US_SEMI",
           "assessed_days": 19,
-          "top_driver_days": 12,
+          "top_driver_days": 13,
           "countervailing_days": 3,
           "positive_factor_down_days": 1
+        },
+        {
+          "factor_id": "F09_AI_CAPEX",
+          "assessed_days": 11,
+          "top_driver_days": 10,
+          "countervailing_days": 1,
+          "positive_factor_down_days": 0
         },
         {
           "factor_id": "F12_POLICY",
@@ -244,22 +251,22 @@
           "positive_factor_down_days": 0
         },
         {
-          "factor_id": "F09_AI_CAPEX",
-          "assessed_days": 10,
-          "top_driver_days": 9,
+          "factor_id": "F14_POSITIONING",
+          "assessed_days": 16,
+          "top_driver_days": 7,
+          "countervailing_days": 3,
+          "positive_factor_down_days": 2
+        },
+        {
+          "factor_id": "F03_RATES",
+          "assessed_days": 6,
+          "top_driver_days": 3,
           "countervailing_days": 1,
           "positive_factor_down_days": 0
         },
         {
-          "factor_id": "F14_POSITIONING",
-          "assessed_days": 15,
-          "top_driver_days": 7,
-          "countervailing_days": 2,
-          "positive_factor_down_days": 1
-        },
-        {
           "factor_id": "F07_MEMORY_CYCLE",
-          "assessed_days": 7,
+          "assessed_days": 6,
           "top_driver_days": 3,
           "countervailing_days": 0,
           "positive_factor_down_days": 0
@@ -272,16 +279,9 @@
           "positive_factor_down_days": 1
         },
         {
-          "factor_id": "F03_RATES",
-          "assessed_days": 5,
-          "top_driver_days": 3,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 0
-        },
-        {
           "factor_id": "F13_CORPORATE",
-          "assessed_days": 4,
-          "top_driver_days": 3,
+          "assessed_days": 3,
+          "top_driver_days": 2,
           "countervailing_days": 0,
           "positive_factor_down_days": 0
         },
@@ -296,8 +296,8 @@
           "factor_id": "F05_FOREIGN_FLOW",
           "assessed_days": 20,
           "top_driver_days": 0,
-          "countervailing_days": 6,
-          "positive_factor_down_days": 1
+          "countervailing_days": 5,
+          "positive_factor_down_days": 0
         },
         {
           "factor_id": "F06_INSTITUTION_FLOW",
@@ -326,13 +326,6 @@
           "top_driver_days": 0,
           "countervailing_days": 0,
           "positive_factor_down_days": 0
-        },
-        {
-          "factor_id": "F11_SUPPLY_CAPEX",
-          "assessed_days": 1,
-          "top_driver_days": 0,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 1
         }
       ],
       "exploratory_correlations": [
@@ -350,7 +343,7 @@
         },
         {
           "metric_id": "BRENT_FRONT_FUTURE_CLOSE",
-          "n": 4,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -368,7 +361,7 @@
         },
         {
           "metric_id": "FED_POLICY_RATE_UPPER",
-          "n": 1,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -398,13 +391,13 @@
         },
         {
           "metric_id": "US_10Y_TREASURY",
-          "n": 17,
+          "n": 18,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_10Y_TREASURY_PAR",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -422,7 +415,7 @@
         },
         {
           "metric_id": "US_AMD_CLOSE",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -440,13 +433,19 @@
         },
         {
           "metric_id": "US_AVGO_CLOSE",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_AVGO_RETURN",
           "n": 16,
+          "pearson_r": null,
+          "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
+        },
+        {
+          "metric_id": "US_CPI_NOV_YOY",
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -458,7 +457,7 @@
         },
         {
           "metric_id": "US_DOW_RETURN",
-          "n": 6,
+          "n": 7,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -476,7 +475,7 @@
         },
         {
           "metric_id": "US_MU_CLOSE",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -488,14 +487,14 @@
         },
         {
           "metric_id": "US_NASDAQ_CLOSE",
-          "n": 6,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_NASDAQ_RETURN",
           "n": 20,
-          "pearson_r": 0.5809,
+          "pearson_r": 0.6095,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -506,14 +505,14 @@
         },
         {
           "metric_id": "US_NVDA_CLOSE",
-          "n": 6,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_NVDA_RETURN",
           "n": 20,
-          "pearson_r": 0.4878,
+          "pearson_r": 0.4971,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -530,37 +529,37 @@
         },
         {
           "metric_id": "US_SOX_CLOSE",
-          "n": 3,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_SOX_RETURN",
           "n": 20,
-          "pearson_r": 0.6079,
+          "pearson_r": 0.6226,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_SP500_CLOSE",
-          "n": 6,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_SP500_RETURN",
           "n": 20,
-          "pearson_r": 0.5623,
+          "pearson_r": 0.6005,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_TSM_ADR_CLOSE",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_TSM_ADR_RETURN",
-          "n": 4,
+          "n": 3,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -572,7 +571,7 @@
         },
         {
           "metric_id": "US_VIX_CLOSE",
-          "n": 14,
+          "n": 15,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -600,20 +599,20 @@
       "ticker": "005930",
       "company": "삼성전자",
       "window_trading_days": 60,
-      "actual_trading_days": 23,
+      "actual_trading_days": 24,
       "sample_status": "insufficient",
       "factor_counts": [
         {
           "factor_id": "F01_US_SEMI",
-          "assessed_days": 22,
-          "top_driver_days": 14,
+          "assessed_days": 23,
+          "top_driver_days": 15,
           "countervailing_days": 4,
           "positive_factor_down_days": 1
         },
         {
           "factor_id": "F09_AI_CAPEX",
-          "assessed_days": 13,
-          "top_driver_days": 10,
+          "assessed_days": 14,
+          "top_driver_days": 11,
           "countervailing_days": 1,
           "positive_factor_down_days": 0
         },
@@ -626,15 +625,15 @@
         },
         {
           "factor_id": "F14_POSITIONING",
-          "assessed_days": 16,
+          "assessed_days": 17,
           "top_driver_days": 7,
-          "countervailing_days": 2,
-          "positive_factor_down_days": 1
+          "countervailing_days": 3,
+          "positive_factor_down_days": 2
         },
         {
           "factor_id": "F02_GLOBAL_RISK",
-          "assessed_days": 6,
-          "top_driver_days": 4,
+          "assessed_days": 7,
+          "top_driver_days": 5,
           "countervailing_days": 1,
           "positive_factor_down_days": 1
         },
@@ -647,7 +646,7 @@
         },
         {
           "factor_id": "F03_RATES",
-          "assessed_days": 6,
+          "assessed_days": 7,
           "top_driver_days": 3,
           "countervailing_days": 2,
           "positive_factor_down_days": 0
@@ -668,14 +667,14 @@
         },
         {
           "factor_id": "F05_FOREIGN_FLOW",
-          "assessed_days": 23,
+          "assessed_days": 24,
           "top_driver_days": 0,
           "countervailing_days": 7,
           "positive_factor_down_days": 1
         },
         {
           "factor_id": "F06_INSTITUTION_FLOW",
-          "assessed_days": 12,
+          "assessed_days": 13,
           "top_driver_days": 0,
           "countervailing_days": 5,
           "positive_factor_down_days": 2
@@ -724,7 +723,7 @@
         },
         {
           "metric_id": "BRENT_FRONT_FUTURE_CLOSE",
-          "n": 4,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -784,7 +783,7 @@
         },
         {
           "metric_id": "FED_POLICY_RATE_UPPER",
-          "n": 1,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -814,7 +813,7 @@
         },
         {
           "metric_id": "US_10Y_TREASURY",
-          "n": 17,
+          "n": 18,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -844,8 +843,8 @@
         },
         {
           "metric_id": "US_AMD_RETURN",
-          "n": 21,
-          "pearson_r": 0.5895,
+          "n": 22,
+          "pearson_r": 0.6115,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -862,8 +861,8 @@
         },
         {
           "metric_id": "US_AVGO_RETURN",
-          "n": 19,
-          "pearson_r": null,
+          "n": 20,
+          "pearson_r": 0.5281,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -874,6 +873,12 @@
         },
         {
           "metric_id": "US_CPI_MOM",
+          "n": 1,
+          "pearson_r": null,
+          "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
+        },
+        {
+          "metric_id": "US_CPI_NOV_YOY",
           "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
@@ -898,7 +903,7 @@
         },
         {
           "metric_id": "US_DOW_RETURN",
-          "n": 6,
+          "n": 7,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -922,8 +927,8 @@
         },
         {
           "metric_id": "US_MU_RETURN",
-          "n": 22,
-          "pearson_r": 0.561,
+          "n": 23,
+          "pearson_r": 0.5682,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -934,8 +939,8 @@
         },
         {
           "metric_id": "US_NASDAQ_RETURN",
-          "n": 23,
-          "pearson_r": 0.5887,
+          "n": 24,
+          "pearson_r": 0.618,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -952,8 +957,8 @@
         },
         {
           "metric_id": "US_NVDA_RETURN",
-          "n": 23,
-          "pearson_r": 0.4228,
+          "n": 24,
+          "pearson_r": 0.4332,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -976,8 +981,8 @@
         },
         {
           "metric_id": "US_SOX_RETURN",
-          "n": 23,
-          "pearson_r": 0.619,
+          "n": 24,
+          "pearson_r": 0.6348,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -988,8 +993,8 @@
         },
         {
           "metric_id": "US_SP500_RETURN",
-          "n": 23,
-          "pearson_r": 0.5794,
+          "n": 24,
+          "pearson_r": 0.6172,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -1012,7 +1017,7 @@
         },
         {
           "metric_id": "US_VIX_CLOSE",
-          "n": 14,
+          "n": 15,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1030,7 +1035,7 @@
         },
         {
           "metric_id": "WTI_FRONT_FUTURE_CLOSE",
-          "n": 11,
+          "n": 12,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1050,6 +1055,13 @@
       "sample_status": "available",
       "factor_counts": [
         {
+          "factor_id": "F01_US_SEMI",
+          "assessed_days": 5,
+          "top_driver_days": 3,
+          "countervailing_days": 1,
+          "positive_factor_down_days": 0
+        },
+        {
           "factor_id": "F09_AI_CAPEX",
           "assessed_days": 5,
           "top_driver_days": 3,
@@ -1059,20 +1071,13 @@
         {
           "factor_id": "F14_POSITIONING",
           "assessed_days": 5,
-          "top_driver_days": 3,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 0
-        },
-        {
-          "factor_id": "F01_US_SEMI",
-          "assessed_days": 5,
           "top_driver_days": 2,
           "countervailing_days": 2,
           "positive_factor_down_days": 1
         },
         {
           "factor_id": "F03_RATES",
-          "assessed_days": 2,
+          "assessed_days": 3,
           "top_driver_days": 2,
           "countervailing_days": 0,
           "positive_factor_down_days": 0
@@ -1083,6 +1088,13 @@
           "top_driver_days": 1,
           "countervailing_days": 2,
           "positive_factor_down_days": 2
+        },
+        {
+          "factor_id": "F02_GLOBAL_RISK",
+          "assessed_days": 3,
+          "top_driver_days": 1,
+          "countervailing_days": 1,
+          "positive_factor_down_days": 1
         },
         {
           "factor_id": "F12_POLICY",
@@ -1099,13 +1111,6 @@
           "positive_factor_down_days": 0
         },
         {
-          "factor_id": "F02_GLOBAL_RISK",
-          "assessed_days": 2,
-          "top_driver_days": 0,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 1
-        },
-        {
           "factor_id": "F04_FX",
           "assessed_days": 2,
           "top_driver_days": 0,
@@ -1114,10 +1119,10 @@
         },
         {
           "factor_id": "F06_INSTITUTION_FLOW",
-          "assessed_days": 2,
+          "assessed_days": 1,
           "top_driver_days": 0,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 1
+          "countervailing_days": 0,
+          "positive_factor_down_days": 0
         },
         {
           "factor_id": "F07_MEMORY_CYCLE",
@@ -1149,7 +1154,7 @@
         },
         {
           "metric_id": "FED_POLICY_RATE_UPPER",
-          "n": 1,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1161,7 +1166,7 @@
         },
         {
           "metric_id": "USDKRW_PRIOR_DAY_CLOSE",
-          "n": 3,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1196,6 +1201,12 @@
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
+          "metric_id": "US_CPI_NOV_YOY",
+          "n": 1,
+          "pearson_r": null,
+          "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
+        },
+        {
           "metric_id": "US_DOW_RETURN",
           "n": 5,
           "pearson_r": null,
@@ -1220,12 +1231,6 @@
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
-          "metric_id": "US_SKHYNIX_ADR_RETURN",
-          "n": 1,
-          "pearson_r": null,
-          "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
-        },
-        {
           "metric_id": "US_SOX_RETURN",
           "n": 5,
           "pearson_r": null,
@@ -1239,13 +1244,13 @@
         },
         {
           "metric_id": "US_TSM_RETURN",
-          "n": 3,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_VIX_CLOSE",
-          "n": 4,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1267,23 +1272,23 @@
         {
           "factor_id": "F01_US_SEMI",
           "assessed_days": 20,
-          "top_driver_days": 12,
+          "top_driver_days": 13,
           "countervailing_days": 3,
           "positive_factor_down_days": 1
         },
         {
           "factor_id": "F09_AI_CAPEX",
           "assessed_days": 14,
-          "top_driver_days": 10,
+          "top_driver_days": 11,
           "countervailing_days": 2,
           "positive_factor_down_days": 0
         },
         {
           "factor_id": "F14_POSITIONING",
-          "assessed_days": 13,
+          "assessed_days": 14,
           "top_driver_days": 7,
-          "countervailing_days": 2,
-          "positive_factor_down_days": 1
+          "countervailing_days": 3,
+          "positive_factor_down_days": 2
         },
         {
           "factor_id": "F12_POLICY",
@@ -1294,7 +1299,7 @@
         },
         {
           "factor_id": "F07_MEMORY_CYCLE",
-          "assessed_days": 9,
+          "assessed_days": 8,
           "top_driver_days": 5,
           "countervailing_days": 1,
           "positive_factor_down_days": 0
@@ -1302,9 +1307,16 @@
         {
           "factor_id": "F13_CORPORATE",
           "assessed_days": 9,
-          "top_driver_days": 4,
-          "countervailing_days": 2,
-          "positive_factor_down_days": 2
+          "top_driver_days": 3,
+          "countervailing_days": 3,
+          "positive_factor_down_days": 3
+        },
+        {
+          "factor_id": "F03_RATES",
+          "assessed_days": 6,
+          "top_driver_days": 3,
+          "countervailing_days": 1,
+          "positive_factor_down_days": 0
         },
         {
           "factor_id": "F02_GLOBAL_RISK",
@@ -1312,13 +1324,6 @@
           "top_driver_days": 3,
           "countervailing_days": 1,
           "positive_factor_down_days": 1
-        },
-        {
-          "factor_id": "F03_RATES",
-          "assessed_days": 5,
-          "top_driver_days": 3,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 0
         },
         {
           "factor_id": "F05_FOREIGN_FLOW",
@@ -1329,10 +1334,10 @@
         },
         {
           "factor_id": "F06_INSTITUTION_FLOW",
-          "assessed_days": 7,
+          "assessed_days": 6,
           "top_driver_days": 0,
-          "countervailing_days": 4,
-          "positive_factor_down_days": 3
+          "countervailing_days": 3,
+          "positive_factor_down_days": 2
         },
         {
           "factor_id": "F08_HBM_EXECUTION",
@@ -1378,7 +1383,7 @@
         },
         {
           "metric_id": "BRENT_FRONT_FUTURE_CLOSE",
-          "n": 4,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1396,7 +1401,7 @@
         },
         {
           "metric_id": "FED_POLICY_RATE_UPPER",
-          "n": 1,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1426,13 +1431,13 @@
         },
         {
           "metric_id": "US_10Y_TREASURY",
-          "n": 17,
+          "n": 18,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_10Y_TREASURY_PAR",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1450,7 +1455,7 @@
         },
         {
           "metric_id": "US_AMD_CLOSE",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1468,13 +1473,19 @@
         },
         {
           "metric_id": "US_AVGO_CLOSE",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_AVGO_RETURN",
           "n": 16,
+          "pearson_r": null,
+          "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
+        },
+        {
+          "metric_id": "US_CPI_NOV_YOY",
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1486,7 +1497,7 @@
         },
         {
           "metric_id": "US_DOW_RETURN",
-          "n": 6,
+          "n": 7,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1504,7 +1515,7 @@
         },
         {
           "metric_id": "US_MU_CLOSE",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1516,14 +1527,14 @@
         },
         {
           "metric_id": "US_NASDAQ_CLOSE",
-          "n": 6,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_NASDAQ_RETURN",
           "n": 20,
-          "pearson_r": 0.4976,
+          "pearson_r": 0.5416,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -1534,14 +1545,14 @@
         },
         {
           "metric_id": "US_NVDA_CLOSE",
-          "n": 6,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_NVDA_RETURN",
           "n": 20,
-          "pearson_r": 0.3907,
+          "pearson_r": 0.3978,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -1558,37 +1569,37 @@
         },
         {
           "metric_id": "US_SOX_CLOSE",
-          "n": 3,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_SOX_RETURN",
           "n": 20,
-          "pearson_r": 0.5473,
+          "pearson_r": 0.5698,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_SP500_CLOSE",
-          "n": 6,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_SP500_RETURN",
           "n": 20,
-          "pearson_r": 0.4628,
+          "pearson_r": 0.5254,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_TSM_ADR_CLOSE",
-          "n": 2,
+          "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
           "metric_id": "US_TSM_ADR_RETURN",
-          "n": 4,
+          "n": 3,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1600,7 +1611,7 @@
         },
         {
           "metric_id": "US_VIX_CLOSE",
-          "n": 14,
+          "n": 15,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1628,36 +1639,36 @@
       "ticker": "000660",
       "company": "SK하이닉스",
       "window_trading_days": 60,
-      "actual_trading_days": 23,
+      "actual_trading_days": 24,
       "sample_status": "insufficient",
       "factor_counts": [
         {
           "factor_id": "F01_US_SEMI",
-          "assessed_days": 23,
-          "top_driver_days": 13,
+          "assessed_days": 24,
+          "top_driver_days": 14,
           "countervailing_days": 5,
           "positive_factor_down_days": 2
         },
         {
           "factor_id": "F09_AI_CAPEX",
-          "assessed_days": 17,
-          "top_driver_days": 11,
+          "assessed_days": 18,
+          "top_driver_days": 12,
           "countervailing_days": 2,
           "positive_factor_down_days": 1
         },
         {
           "factor_id": "F14_POSITIONING",
-          "assessed_days": 14,
+          "assessed_days": 15,
           "top_driver_days": 7,
-          "countervailing_days": 2,
-          "positive_factor_down_days": 1
+          "countervailing_days": 3,
+          "positive_factor_down_days": 2
         },
         {
           "factor_id": "F13_CORPORATE",
-          "assessed_days": 11,
+          "assessed_days": 12,
           "top_driver_days": 5,
-          "countervailing_days": 2,
-          "positive_factor_down_days": 2
+          "countervailing_days": 3,
+          "positive_factor_down_days": 3
         },
         {
           "factor_id": "F07_MEMORY_CYCLE",
@@ -1675,21 +1686,21 @@
         },
         {
           "factor_id": "F02_GLOBAL_RISK",
-          "assessed_days": 6,
-          "top_driver_days": 4,
+          "assessed_days": 7,
+          "top_driver_days": 5,
           "countervailing_days": 1,
           "positive_factor_down_days": 1
         },
         {
           "factor_id": "F03_RATES",
-          "assessed_days": 6,
+          "assessed_days": 7,
           "top_driver_days": 3,
           "countervailing_days": 2,
           "positive_factor_down_days": 0
         },
         {
           "factor_id": "F05_FOREIGN_FLOW",
-          "assessed_days": 22,
+          "assessed_days": 23,
           "top_driver_days": 0,
           "countervailing_days": 6,
           "positive_factor_down_days": 0
@@ -1745,7 +1756,7 @@
         },
         {
           "metric_id": "BRENT_FRONT_FUTURE_CLOSE",
-          "n": 4,
+          "n": 5,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1805,7 +1816,7 @@
         },
         {
           "metric_id": "FED_POLICY_RATE_UPPER",
-          "n": 1,
+          "n": 2,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1835,7 +1846,7 @@
         },
         {
           "metric_id": "US_10Y_TREASURY",
-          "n": 17,
+          "n": 18,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1865,8 +1876,8 @@
         },
         {
           "metric_id": "US_AMD_RETURN",
-          "n": 21,
-          "pearson_r": 0.5216,
+          "n": 22,
+          "pearson_r": 0.55,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -1883,8 +1894,8 @@
         },
         {
           "metric_id": "US_AVGO_RETURN",
-          "n": 19,
-          "pearson_r": null,
+          "n": 20,
+          "pearson_r": 0.4622,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -1895,6 +1906,12 @@
         },
         {
           "metric_id": "US_CPI_MOM",
+          "n": 1,
+          "pearson_r": null,
+          "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
+        },
+        {
+          "metric_id": "US_CPI_NOV_YOY",
           "n": 1,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
@@ -1919,7 +1936,7 @@
         },
         {
           "metric_id": "US_DOW_RETURN",
-          "n": 6,
+          "n": 7,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -1943,8 +1960,8 @@
         },
         {
           "metric_id": "US_MU_RETURN",
-          "n": 22,
-          "pearson_r": 0.4483,
+          "n": 23,
+          "pearson_r": 0.4597,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -1955,8 +1972,8 @@
         },
         {
           "metric_id": "US_NASDAQ_RETURN",
-          "n": 23,
-          "pearson_r": 0.4878,
+          "n": 24,
+          "pearson_r": 0.5293,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -1973,8 +1990,8 @@
         },
         {
           "metric_id": "US_NVDA_RETURN",
-          "n": 23,
-          "pearson_r": 0.3128,
+          "n": 24,
+          "pearson_r": 0.3284,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -1997,8 +2014,8 @@
         },
         {
           "metric_id": "US_SOX_RETURN",
-          "n": 23,
-          "pearson_r": 0.5298,
+          "n": 24,
+          "pearson_r": 0.5512,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -2009,8 +2026,8 @@
         },
         {
           "metric_id": "US_SP500_RETURN",
-          "n": 23,
-          "pearson_r": 0.463,
+          "n": 24,
+          "pearson_r": 0.5211,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
         {
@@ -2033,7 +2050,7 @@
         },
         {
           "metric_id": "US_VIX_CLOSE",
-          "n": 14,
+          "n": 15,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
@@ -2051,7 +2068,7 @@
         },
         {
           "metric_id": "WTI_FRONT_FUTURE_CLOSE",
-          "n": 11,
+          "n": 12,
           "pearson_r": null,
           "interpretation": "탐색적 동행 관계이며 인과·예측력·기여율 아님"
         },
