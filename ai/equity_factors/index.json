@@ -6,9 +6,9 @@
   },
   "timezone": "Asia/Seoul",
   "scheduled_time": "03:00",
-  "latest_report_date": "2026-12-12",
+  "latest_report_date": "2026-12-13",
   "latest_kr_trade_date": "2026-12-11",
-  "report_count": 31,
+  "report_count": 32,
   "report_dates": [
     "2026-11-10",
     "2026-11-11",
@@ -40,7 +40,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "reports": [
     {
@@ -290,6 +291,14 @@
       "status": "partial",
       "json": "daily/2026-12-12.json",
       "markdown": "daily/2026-12-12.md"
+    },
+    {
+      "report_date": "2026-12-13",
+      "as_of": "2026-12-13T03:06:53+09:00",
+      "kr_trade_date": "2026-12-11",
+      "status": "no_new_session",
+      "json": "daily/2026-12-13.json",
+      "markdown": "daily/2026-12-13.md"
     }
   ],
   "resources": {
