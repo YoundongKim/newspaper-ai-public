@@ -1,0 +1,841 @@
+{
+  "schema_version": "1.0",
+  "copyright_policy": {
+    "full_article_text_exported": false,
+    "summaries_independently_written": true
+  },
+  "report_date": "2026-12-14",
+  "as_of": "2026-12-14T03:04:30+09:00",
+  "run_kind": "scheduled",
+  "status": "no_new_session",
+  "kr_trade_date": "2026-12-11",
+  "us_previous_completed_trade_date": "2026-12-10",
+  "is_new_kr_session": false,
+  "scheduled_cutoff": "2026-12-14T03:00:00+09:00",
+  "timing": {
+    "research_start": "2026-12-14T02:58:35+09:00",
+    "research_as_of": "2026-12-14T03:04:30+09:00",
+    "note": "월요일 03시 KST 기준 직전 완료된 KRX 정규장은 12/11(금)이며 12/14 KRX 개장(09:00) 전이라 새 국내 거래일 표본이 없다. 12/11 미국 종가는 12/12 06:00 KST 확정분 유지, 미국은 일요일 오후(13시대 ET)로 휴장. 12/13~14 새벽 사이 확인된 새 소식과 12/12 오전 7시 원/달러 마감치를 반영했다."
+  },
+  "market_calendar": {
+    "kr_status": "pre_open_monday",
+    "kr_last_regular_open": "2026-12-11T09:00:00+09:00",
+    "kr_last_regular_close": "2026-12-11T15:30:00+09:00",
+    "kr_next_regular_open": "2026-12-14T09:00:00+09:00",
+    "us_latest_regular_open": "2026-12-11T23:30:00+09:00",
+    "us_latest_regular_close": "2026-12-12T06:00:00+09:00",
+    "us_status_at_as_of": "weekend",
+    "us_next_regular_open": "2026-12-14T23:30:00+09:00",
+    "us_dst": false,
+    "us_eastern_offset": "-05:00",
+    "note": "12/14(월) KRX·미국 증시 모두 평일 정상 개장 일정이며 2026년 KRX 연말 폐장일은 12/30(12/31 휴장)이다."
+  },
+  "summary": "12월 14일 03시 기준 KRX 개장 전이므로 새 국내 정규장 표본은 없다(최신 국내 거래일 12월 11일, 누적 24거래일 유지). 새 미국 정규장도 열리지 않아 12/11 미국 종가(SOX +4.24%, 브로드컴 +8.72%, 마이크론 +6.62%, 야간선물 +1.99%)가 12/14 국내장의 직전 미국 신호로 유지된다. 12/13~14일 새로 확인된 핵심 변화는 세 가지다. ① 카운터포인트리서치 3분기 글로벌 HBM 매출 점유율에서 SK하이닉스 44%(전년 56%), 삼성전자 35%(23%), 마이크론 21%로 양사 격차가 33%p에서 한 자릿수(9%p)로 축소됐고 3사 모두 HBM4 매출이 시작됐다고 보도됐다. ② 12/3~9 닷새간 외국인이 양사를 순매도할 때 개인·기관은 삼성전자를 4,194억원 순매수한 반면 SK하이닉스는 외국인·개인·기관이 합산 4.4조원을 순매도했고 기타법인(자사주 매입 1492만주 중 1405만주 완료, 12/15 전후 종료 가능)이 물량을 받은 수급 분화가 확인됐다. ③ HSBC의 내년 D램 +32% 전망과 번스타인의 1년 내 정점론·목표가 대폭 하향이 맞서는 가운데, 12/14~18 주간 오라클(12/14 장후)·마이크론(12/17) 실적과 미중 G20 정상만찬이 대기 중이다.",
+  "us_current": {
+    "session_date": "2026-12-14",
+    "status": "weekend",
+    "as_of": "2026-12-14T03:04:30+09:00",
+    "regular_session_close_kst": "2026-12-15T06:00:00+09:00",
+    "attribution_boundary": "조사 시점 미국은 일요일 오후(ET 13시대)로 진행 중인 정규장이 없다. 12/14 미국 정규장은 12/14 23:30 KST 개장 예정이며 12/15 이후 국내장 신호다.",
+    "metrics": []
+  },
+  "us_latest_completed_after_kr": {
+    "session_date": "2026-12-11",
+    "status": "closed",
+    "regular_session_close_kst": "2026-12-12T06:00:00+09:00",
+    "role": "next_kr_signal_only",
+    "metrics": [
+      {
+        "id": "US_SOX_RETURN",
+        "value": 4.24,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_CHRONICLE",
+          "US11_FIRSTFEED",
+          "US11_SEOUL"
+        ],
+        "predetermined": false,
+        "level": 9167.84,
+        "note": "12/10 -4.69% 뒤 반등. 12/14 KRX 개장 신호."
+      },
+      {
+        "id": "US_NASDAQ_RETURN",
+        "value": 1.09,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_CHRONICLE",
+          "US11_FIRSTFEED",
+          "US11_SEOUL"
+        ],
+        "predetermined": false,
+        "level": 23587.96
+      },
+      {
+        "id": "US_SP500_RETURN",
+        "value": 0.28,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_CHRONICLE",
+          "US11_FIRSTFEED",
+          "US11_SEOUL"
+        ],
+        "predetermined": false,
+        "level": 7066.17
+      },
+      {
+        "id": "US_DOW_RETURN",
+        "value": -0.31,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_CHRONICLE",
+          "US11_FIRSTFEED",
+          "US11_SEOUL"
+        ],
+        "predetermined": false,
+        "level": 48993.88
+      },
+      {
+        "id": "US_MU_RETURN",
+        "value": 6.62,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_CHRONICLE",
+          "US11_STRATEGITZ",
+          "US11_HOLLOW"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "US_AVGO_RETURN",
+        "value": 8.72,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_FOOL",
+          "US11_STRATEGITZ"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "US_AMD_RETURN",
+        "value": 3.15,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_STRATEGITZ",
+          "US11_HANKYUNG"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "US_NVDA_RETURN",
+        "value": 1.56,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_STRATEGITZ",
+          "US11_DAILY25"
+        ],
+        "predetermined": false,
+        "note": "한국경제·뉴스핌 계열 보도는 +1.45%로 다름."
+      },
+      {
+        "id": "US_TSM_ADR_RETURN",
+        "value": 2.07,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_HOLLOW"
+        ],
+        "predetermined": false,
+        "note": "단일 2차 출처. 종가 330.97달러."
+      },
+      {
+        "id": "US_SKHYNIX_ADR_RETURN",
+        "value": 3.39,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_DAILY25"
+        ],
+        "predetermined": false,
+        "note": "단일 출처. ADR 수익률이며 KRX 수익률과 합산·대체하지 않음."
+      },
+      {
+        "id": "US_EWY_RETURN",
+        "value": -0.37,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_STRATEGITZ"
+        ],
+        "predetermined": false,
+        "note": "단일 출처. 반도체지수 급반등과 엇갈림."
+      },
+      {
+        "id": "US_VIX_CLOSE",
+        "value": 23.25,
+        "unit": "index",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_CHRONICLE",
+          "US11_SEOUL"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "US_10Y_TREASURY",
+        "value": 4.88,
+        "unit": "percent_yield",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_CHRONICLE",
+          "US11_STRATEGITZ"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "US_2Y_TREASURY",
+        "value": 4.74,
+        "unit": "percent_yield",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_CHRONICLE",
+          "US11_STRATEGITZ"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "WTI_RETURN",
+        "value": -5.75,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_HANKYUNG",
+          "US11_FIRSTFEED"
+        ],
+        "predetermined": false,
+        "level": 77.2
+      },
+      {
+        "id": "DXY_RETURN",
+        "value": -0.16,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": "2026-12-12T06:00:00+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US11_STRATEGITZ"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "KOSPI200_NIGHT_FUTURES_RETURN",
+        "value": 1.99,
+        "unit": "percent",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T06:00:00+09:00",
+        "available_at": null,
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "KR_HLKR",
+          "KR11_STOCKPLUS",
+          "KR13_VIVA100_WEEK"
+        ],
+        "predetermined": false,
+        "level": 789.0,
+        "note": "브릿지경제도 +1.99% 보도(HLKR·기존 12/13 기록과 일치)."
+      },
+      {
+        "id": "USDKRW_NY_0700_CLOSE",
+        "value": 1325.0,
+        "unit": "KRW",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T07:00:00+09:00",
+        "available_at": "2026-12-12T09:38:05+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "KR12_EINFOMAX_FX"
+        ],
+        "predetermined": false,
+        "note": "연합인포맥스 12/12 07:00 KST 기준 뉴욕·주간 마감 환율(전일 서울 주간 종가 1,327.70원 대비 -2.70원). 02:00 KST 서울 야간 공식 종가와 구분."
+      },
+      {
+        "id": "USDKRW_NIGHT_CLOSE",
+        "value": null,
+        "unit": "KRW",
+        "session_date": "2026-12-11",
+        "observed_at": "2026-12-12T02:00:00+09:00",
+        "available_at": null,
+        "status": "unavailable",
+        "source_ids": [],
+        "predetermined": false,
+        "missing_reason": "서울외환시장 12/12 02:00 KST 공식 야간 종가는 별도 확인되지 않음(07:00 KST 뉴욕 마감 1,325.00원은 별도 항목으로 기록)."
+      }
+    ]
+  },
+  "market_context": [
+    {
+      "id": "US_SOX_RETURN",
+      "value": 4.24,
+      "unit": "percent",
+      "session_date": "2026-12-11",
+      "observed_at": "2026-12-12T06:00:00+09:00",
+      "available_at": "2026-12-12T06:00:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US11_CHRONICLE",
+        "US11_FIRSTFEED",
+        "US11_SEOUL"
+      ],
+      "predetermined": false,
+      "level": 9167.84
+    },
+    {
+      "id": "USDKRW_NY_0700_CLOSE",
+      "value": 1325.0,
+      "unit": "KRW",
+      "session_date": "2026-12-11",
+      "observed_at": "2026-12-12T07:00:00+09:00",
+      "available_at": "2026-12-12T09:38:05+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "KR12_EINFOMAX_FX"
+      ],
+      "predetermined": false,
+      "note": "12/12 07:00 KST 뉴욕 마감 1,325.00원(12/11 서울 주간 종가 1,327.70원 대비 -2.70원). 당시 DXY 105.497."
+    },
+    {
+      "id": "USDKRW_NIGHT_CLOSE",
+      "value": null,
+      "unit": "KRW",
+      "session_date": "2026-12-11",
+      "observed_at": "2026-12-12T02:00:00+09:00",
+      "available_at": null,
+      "status": "unavailable",
+      "source_ids": [],
+      "predetermined": false,
+      "missing_reason": "02:00 KST 서울 외환시장 야간 공식 종가 미확인"
+    },
+    {
+      "id": "HBM_SHARE_SKHYNIX_Q3_2026",
+      "value": 44.0,
+      "unit": "percent",
+      "session_date": "2026-12-13",
+      "observed_at": "2026-12-13T11:53:47+09:00",
+      "available_at": "2026-12-13T11:53:47+09:00",
+      "status": "reported_research_q3_2026",
+      "source_ids": [
+        "KR13_NEWS1_HBM",
+        "KR13_KT_HBM",
+        "KR13_ETODAY_HBM",
+        "KR13_NEWDAILY_HBM"
+      ],
+      "predetermined": false,
+      "note": "카운터포인트리서치 2026년 3분기 글로벌 HBM 매출 점유율(전년 동기 56% 대비 -12%p). 모두 동일 조사기관 인용 보도."
+    },
+    {
+      "id": "HBM_SHARE_SAMSUNG_Q3_2026",
+      "value": 35.0,
+      "unit": "percent",
+      "session_date": "2026-12-13",
+      "observed_at": "2026-12-13T11:53:47+09:00",
+      "available_at": "2026-12-13T11:53:47+09:00",
+      "status": "reported_research_q3_2026",
+      "source_ids": [
+        "KR13_NEWS1_HBM",
+        "KR13_KT_HBM",
+        "KR13_ETODAY_HBM",
+        "KR13_NEWDAILY_HBM"
+      ],
+      "predetermined": false,
+      "note": "카운터포인트리서치 2026년 3분기 글로벌 HBM 매출 점유율(전년 동기 23% 대비 +12%p). SK하이닉스와 격차 33%p→9%p 축소."
+    },
+    {
+      "id": "HBM_SHARE_MICRON_Q3_2026",
+      "value": 21.0,
+      "unit": "percent",
+      "session_date": "2026-12-13",
+      "observed_at": "2026-12-13T11:53:47+09:00",
+      "available_at": "2026-12-13T11:53:47+09:00",
+      "status": "reported_research_q3_2026",
+      "source_ids": [
+        "KR13_NEWS1_HBM",
+        "KR13_KT_HBM",
+        "KR13_ETODAY_HBM"
+      ],
+      "predetermined": false,
+      "note": "전년 동기 21%와 동일."
+    },
+    {
+      "id": "TOPTWO_KOSPI_MCAP_SHARE_PCT",
+      "value": 44.6,
+      "unit": "percent",
+      "session_date": "2026-12-11",
+      "observed_at": "2026-12-11T15:30:00+09:00",
+      "available_at": "2026-12-13T08:30:13+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR13_TFMEDIA_MCAP"
+      ],
+      "predetermined": false,
+      "note": "12/11 기준 삼성전자·SK하이닉스 합산 시총 1,851조7,813억원 / 코스피 전체 4,152조3,463억원. 5/6(44.5%) 이후 약 7개월 최저(6/25 고점 57.1%). 단일 보도."
+    },
+    {
+      "id": "KOSPI_WEEK_FOREIGN_NET_1207_1211",
+      "value": -57761,
+      "unit": "KRW_100m",
+      "session_date": "2026-12-11",
+      "observed_at": "2026-12-11T15:30:00+09:00",
+      "available_at": "2026-12-13T16:47:07+09:00",
+      "status": "weekly_reported",
+      "source_ids": [
+        "KR13_VIVA100_WEEK",
+        "KR13_MT_WEEK",
+        "KR13_HERALD_WEEK"
+      ],
+      "predetermined": false,
+      "note": "브릿지경제 5조7,761억원, 머니투데이 5조7,760억원, 헤럴드경제 5조8,080억원으로 집계 범위·반올림 차이 있음."
+    },
+    {
+      "id": "SKHYNIX_DEC3_9_COMBINED_OUTFLOW",
+      "value": -44113,
+      "unit": "KRW_100m",
+      "session_date": "2026-12-09",
+      "observed_at": "2026-12-09T15:30:00+09:00",
+      "available_at": "2026-12-14T00:05:00+09:00",
+      "status": "reported_window_sum",
+      "source_ids": [
+        "KR14_DAILY25_FLOW"
+      ],
+      "predetermined": false,
+      "note": "12/3~9 5거래일(NH투자증권 KRX 수급 분석 인용): SK하이닉스 외국인 -23,807억·개인 -11,753억·기관 -8,553억원(세 주체 합산 -44,113억원). 같은 기간 삼성전자는 외국인 -4,308억원 vs 기관 +2,799억·개인 +1,395억원(+4,194억원)."
+    },
+    {
+      "id": "SKHYNIX_BUYBACK_COMPLETED_SHARES",
+      "value": 14050000,
+      "unit": "shares",
+      "session_date": "2026-12-11",
+      "observed_at": "2026-12-11T15:30:00+09:00",
+      "available_at": "2026-12-14T00:05:00+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR14_DAILY25_FLOW",
+        "KR12_SENTV_BUYBACK"
+      ],
+      "predetermined": false,
+      "note": "전체 예정 물량 1,492만주 중 12/11까지 약 1,405만주(약 94.2%) 매입 보도. 이르면 12/15 완료 예상."
+    }
+  ],
+  "equities": [],
+  "cross_stock_comparison": "새 KRX 세션이 없어 12/11 양사 기록은 그대로 유지한다. 다만 주말 사이 두 종목의 구조적·수급적 차별화를 시사하는 두 가지 근거가 추가됐다. 첫째, 카운터포인트리서치 Q3 HBM 매출 점유율에서 SK하이닉스(44%)와 삼성전자(35%)의 격차가 1년 전 33%p에서 9%p로 좁혀졌다(삼성 HBM4 출하 확대). 둘째, 12/3~9 닷새간 삼성전자는 외국인 매도(-4,308억)를 기관(+2,799억)·개인(+1,395억)이 97.4% 흡수한 반면, SK하이닉스는 외국인·개인·기관이 모두 순매도(합산 -4조4,113억)하고 기타법인(자사주 매입, 12/15 전후 종료 임박)이 물량을 받아냈다. 반대로 삼성전자는 메모리 가격 급등으로 DX부문 3분기 영업손실 8,000억원('칩플레이션')을 기록한 점과 12/31 배당기준일 유지가 하이닉스와 다른 사업·수급 변수다.",
+  "next_kr_signals": [
+    {
+      "factor_id": "F08_HBM_EXECUTION",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "new_or_repeated": "신규(12/13 카운터포인트리서치 Q3 HBM 점유율 보도)",
+      "reason": "2026년 3분기 글로벌 HBM 매출 점유율에서 SK하이닉스 44%(전년 56%), 삼성전자 35%(전년 23%), 마이크론 21%(전년 동일)로 삼성전자와의 격차가 33%p에서 9%p로 줄었고, 3사 모두 HBM4 매출이 발생하기 시작했다고 보도됐다. 삼성전자에 상대적으로 우호적, SK하이닉스에는 점유율 방어 과제 신호다.",
+      "counterevidence": "3분기 사후 매출 비중이며 Q4·2027년 신규 수주나 회사 확정 공시가 아니다. 전체 HBM 시장 규모가 커진 상태여서 점유율 하락이 곧바로 이익 감소를 뜻하지 않는다.",
+      "source_ids": [
+        "KR13_NEWS1_HBM",
+        "KR13_KT_HBM",
+        "KR13_ETODAY_HBM",
+        "KR13_NEWDAILY_HBM"
+      ],
+      "event_at": "2026-12-13T11:53:47+09:00"
+    },
+    {
+      "factor_id": "F05_FOREIGN_FLOW",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "new_or_repeated": "신규 보완(12/3~9 양사 수급 분화·하이닉스 자사주 종료 임박)",
+      "reason": "12/3~9 KRX 수급 분석에서 삼성전자는 외국인 -4,308억원 순매도에도 기관(+2,799억, 순매수 1위)·개인(+1,395억)이 받친 반면, SK하이닉스는 외국인·개인·기관이 합산 4조4,113억원을 순매도하고 기타법인(자사주 매입 1,492만주 중 1,405만주 완료, 12/15 전후 종료 가능)이 받아냈다. 12/15 이후 SK하이닉스 수급 공백 여부가 핵심 확인 변수다.",
+      "counterevidence": "수급은 매매의 결과이며 인과가 아니다. 기타법인 순매수가 전부 자사주 매입은 아니며, 삼성전자 연말 배당·쇼트커버 기대 역시 증권가 해석 단계다.",
+      "source_ids": [
+        "KR14_DAILY25_FLOW",
+        "KR12_SENTV_BUYBACK",
+        "KR09_HANKYUNG_DIV"
+      ],
+      "event_at": "2026-12-14T00:05:00+09:00"
+    },
+    {
+      "factor_id": "F07_MEMORY_CYCLE",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "reported_interpretation",
+      "event_window": "after_kr_close",
+      "new_or_repeated": "지속·확대(12/13 글로벌 IB 메모리 전망 충돌 정리)",
+      "reason": "뉴데일리·헤럴드경제 보도에 따르면 번스타인(12/7)은 중국 주문 감소·현물가 하락을 근거로 NAND 2027년 6월·DRAM 12월 정점과 목표가 대폭 하향(삼성 44만→23만, 하이닉스 270만→160만원)을 제시했고, BNP파리바도 수급 균형 시점을 2027년 중반으로 앞당겼다. 반면 HSBC(12/8)는 미국 클라우드 수요로 내년 D램 가격 +32%를 전망했고(NAND는 6개월 -10~20% 예상), 노무라·딜로이트는 2028년까지 공급 부족 지속을 전망했다.",
+      "counterevidence": "증권사 보고서의 추정과 목표가 조정일 뿐 실제 계약가격이나 12/17 마이크론 실적 가이던스로 검증되지 않았다. 원 보고서 원문은 유료·비공개라 2차 보도 인용이다.",
+      "source_ids": [
+        "KR13_NEWDAILY_PEAK",
+        "KR13_HERALD_WEEK"
+      ],
+      "event_at": "2026-12-13T07:00:00+09:00"
+    },
+    {
+      "factor_id": "F01_US_SEMI",
+      "direction": "positive",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "new_or_repeated": "유지(12/11 미국 종가 및 야간선물)",
+      "reason": "12/11 미국 종가 SOX +4.24%(9,167.84), 브로드컴 +8.72%, 마이크론 +6.62%, AMD +3.15%, 엔비디아 +1.56%, 야간선물 +1.99%, 12/12 07:00 원/달러 1,325.00원(-2.70원)은 12/14 국내장 개장 전 반등 방향 신호다.",
+      "counterevidence": "SOX는 12/10(-4.69%) 포함 이틀 누적 약 -0.65%이며 EWY는 -0.37%로 하락했다. 12/11 외국인의 KRX 반도체 대규모 매도가 진정되는지 여부는 개장 후 별도 확인이 필요하다.",
+      "source_ids": [
+        "US11_CHRONICLE",
+        "US11_FIRSTFEED",
+        "US11_STRATEGITZ",
+        "KR12_EINFOMAX_FX",
+        "KR13_VIVA100_WEEK"
+      ],
+      "event_at": "2026-12-12T06:00:00+09:00"
+    },
+    {
+      "factor_id": "F09_AI_CAPEX",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "reported_interpretation",
+      "event_window": "after_kr_close",
+      "new_or_repeated": "주간 이벤트 대기(12/14 오라클·12/17 마이크론·미중 G20)",
+      "reason": "이번 주 12/14(현지시간) G20 정상회의(시진핑 주석 12/13 마이애미 도착, 화요일 미중 만찬 예정)와 장 마감 후 오라클 실적(데이터센터 CAPEX·재무부담), 12/15 미국 11월 PPI, 12/17 마이크론 실적이 줄줄이 예정돼 있다.",
+      "counterevidence": "이벤트 발표 전이므로 방향이 미정이다. 일부 증권가는 마이크론 실적이 예상을 웃돌아도 AI 자금조달·외국인 수급 불확실성이 남으면 반등 폭이 제한될 수 있다고 본다.",
+      "source_ids": [
+        "KR13_HERALD_WEEK",
+        "KR13_MT_WEEK",
+        "KR13_VIVA100_WEEK",
+        "KR13_TFMEDIA_MCAP"
+      ],
+      "event_at": "2026-12-13T22:39:00+09:00"
+    }
+  ],
+  "research_coverage": {
+    "F01_US_SEMI": "새 미국 세션 없음. 12/11 미국 종가(SOX +4.24%, AVGO +8.72%, MU +6.62%) 및 야간선물 +1.99% 유지.",
+    "F02_GLOBAL_RISK": "주말 글로벌 증시 휴장. 12/14~18 G20 정상회의·미중 회담·미 물가지표(12/15 PPI) 대기.",
+    "F03_RATES": "12/12 연합인포맥스 보도로 월러·쿡 연준 이사의 추가 긴축 시사 발언 확인. 12/15 미 11월 PPI 대기.",
+    "F04_FX": "12/12 07:00 KST 뉴욕 마감 원/달러 1,325.00원(-2.70원, DXY 105.497) 보완 확보. 02:00 KST 서울 야간 공식 종가는 미확인(null).",
+    "F05_FOREIGN_FLOW": "새 KRX 세션 없음. 12/3~9 양사 수급 비교(삼성 외국인 매도 97.4% 개인·기관 흡수 vs 하이닉스 외국인·개인·기관 4.4조 동반 순매도) 확보.",
+    "F06_INSTITUTION_FLOW": "12/3~9 기관 순매수 1위 삼성전자(+2,799억) vs 순매도 1위 SK하이닉스(-8,553억) 보도 확인.",
+    "F07_MEMORY_CYCLE": "12/13 HSBC(내년 D램 +32%, 6개월 낸드 -10~20%) vs 번스타인(1년 내 정점·목표가 하향) 전망 충돌 보도 확인.",
+    "F08_HBM_EXECUTION": "12/13 카운터포인트리서치 2026년 3분기 HBM 매출 점유율(SK하이닉스 44%·삼성전자 35%·마이크론 21%, 격차 9%p 축소) 보도 확인.",
+    "F09_AI_CAPEX": "12/14 장후 오라클 실적(데이터센터 자금조달·수주잔고) 및 엔스케일 중단 여파 주간 전망 확인.",
+    "F10_EARNINGS": "12/17(현지시간) 마이크론 실적 대기. 양사 신규 실적 공시 없음.",
+    "F11_SUPPLY_CAPEX": "딜로이트 2028년 하반기 공급 완화 전망 vs BNP파리바 2027년 중반 수급 균형 전망 대조(2차 보도).",
+    "F12_POLICY": "12/13 시진핑 주석 마이애미 G20 도착 및 화요일 미중 정상 만찬(관세 휴전 연장·AI 반도체 규제) 일정 확인.",
+    "F13_CORPORATE": "12/13 SK하이닉스 GSA 어워즈 2년 연속 수상 발표, 자사주 1,492만주 중 1,405만주 매입(12/15 종료 가능). 삼성전자 12/16~23 글로벌 전략협의회 및 CES 2027 냉장고 공개.",
+    "F14_POSITIONING": "삼성전자·SK하이닉스 코스피 합산 시총 비중 44.6%(7개월 최저). 삼성전자 12/31 배당기준일 기반 연말 쇼트커버 기대 보도(해석).",
+    "F15_NON_MEMORY": "중앙일보 보도: 삼성전자 DX부문 메모리 원가 상승('칩플레이션')으로 3분기 영업손실 8,000억원(2분기 연속 적자), 12/16~18 전략회의서 에이전틱 AI 점검(DS는 12/23)."
+  },
+  "next_checks": [
+    "12/14 KRX 개장(09:00) 시초가 갭과 종가 유지 여부: 12/11 미국 SOX +4.24% 반등 반영 폭 및 코스피 5,000선 방어",
+    "12/14~15 SK하이닉스 기타법인(자사주) 매수 종료 여부·공시와 외국인·기관 수급 변화, 삼성전자 상대 수익률",
+    "12/14(현지시간) 장 마감 후(한국시간 12/15 새벽) 오라클 실적·CAPEX·부채 언급 및 12/15 미 11월 PPI",
+    "12/15(현지시간) G20 미중 정상 만찬의 통상·반도체 수출규제 결과 및 12/17 마이크론 실적"
+  ],
+  "shorts_candidates": [
+    {
+      "hook": "HBM 1위 SK하이닉스와 삼성전자의 점유율 격차가 1년 만에 33%p에서 한 자릿수(9%p)로 좁혀졌습니다.",
+      "why_surprising": "HBM4 세대교체가 시작되자 절대 강자로 꼽히던 SK하이닉스와 삼성전자의 매출 점유율 차이가 한 해 만에 크게 줄어들며 양강 구도가 재편되는 조짐이 수치로 확인됐다.",
+      "verified_facts": "카운터포인트리서치 집계(12/13 보도) 2026년 3분기 글로벌 HBM 매출 점유율: SK하이닉스 44%(전년 56% 대비 -12%p), 삼성전자 35%(전년 23% 대비 +12%p), 마이크론 21%(전년 동일). 3사 모두 3분기부터 HBM4 매출이 발생했다.",
+      "caveat": "3분기 사후 매출 비중이며 전체 HBM 시장이 커져 점유율 하락이 곧바로 이익 감소를 뜻하지 않는다. 4분기·2027년 계약이나 수율 우위를 단정할 수 없으며 투자 권유가 아니다.",
+      "next_check": "12/17 마이크론 실적에서의 HBM4 언급과 삼성·하이닉스 4분기 이후 점유율·수주 공시",
+      "source_ids": [
+        "KR13_NEWS1_HBM",
+        "KR13_KT_HBM",
+        "KR13_ETODAY_HBM",
+        "KR13_NEWDAILY_HBM"
+      ]
+    },
+    {
+      "hook": "같은 한국 반도체 투톱인데, 최근 닷새 동안 개인·기관은 삼성전자를 사고 SK하이닉스는 팔았습니다.",
+      "why_surprising": "외국인이 두 종목을 모두 파는 동안 기관·개인 수급 방향이 정반대로 갈렸고, SK하이닉스는 12/15 전후 종료가 임박한 자사주 매입이 외국인·개인·기관의 동반 매도를 받아내는 구조였다.",
+      "verified_facts": "NH투자증권 KRX 수급 분석(12/3~9): 삼성전자는 외국인 -4,308억원 순매도에도 기관 +2,799억(순매수 1위)·개인 +1,395억원으로 매도 물량의 97.4%를 흡수했다. 같은 기간 SK하이닉스는 외국인 -2조3,807억·개인 -1조1,753억·기관 -8,553억원으로 합산 4조4,113억원 순매도를 기록했고, 자사주 1,492만주 중 12/11까지 1,405만주(약 94.2%)를 매입한 기타법인이 매물을 소화했다.",
+      "caveat": "12/3~9 닷새 구간의 수급 결과일 뿐 주가 인과나 미래 수익률 예측치가 아니다. 기타법인 순매수를 전액 자사주로 단정할 수 없고, 12/11에는 두 종목 모두 급락했다. 투자 권유가 아니다.",
+      "next_check": "12/14~15 SK하이닉스 자사주 매입 완료 이후 기관·외국인 수급과 두 종목 수익률 격차",
+      "source_ids": [
+        "KR14_DAILY25_FLOW",
+        "KR12_SENTV_BUYBACK",
+        "KR09_HANKYUNG_DIV"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "US11_CHRONICLE",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+      "title": "Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%",
+      "publisher": "The Company Chronicle",
+      "published_at": "2026-12-11T16:50:00-05:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US11_FIRSTFEED",
+      "url": "https://firstfeednews.com/2026/12/11/market-closing-bell-dec-11-2026/",
+      "title": "Closing Bell, Dec. 11: Chips, Airlines Surge as Oil Sinks; Dow Slips",
+      "publisher": "FirstFeed News",
+      "published_at": "2026-12-11T21:11:00+00:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US11_STRATEGITZ",
+      "url": "https://strategitz.substack.com/p/global-markets-close-121126-chips",
+      "title": "Global Markets Close 12/11/26: Chips Bounce, Oil Craters",
+      "publisher": "Strategitz",
+      "published_at": null,
+      "source_type": "market_summary"
+    },
+    {
+      "id": "US11_SEOUL",
+      "url": "https://seoul.co.kr/news/economy/securities/2026/12/12/20261212500008",
+      "title": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세",
+      "publisher": "서울신문",
+      "published_at": "2026-12-12T10:05:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US11_HANKYUNG",
+      "url": "https://www.hankyung.com/article/2026121255377",
+      "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
+      "publisher": "한국경제",
+      "published_at": "2026-12-12T07:53:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US11_FOOL",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
+      "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+      "publisher": "The Motley Fool",
+      "published_at": "2026-12-11T17:05:00-05:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "US11_HOLLOW",
+      "url": "https://hollowpointtrading.substack.com/p/mu-intc-and-tsm-one-chip-stock-held",
+      "title": "MU, INTC & TSM: One Chip Stock Held a Weekly Gain",
+      "publisher": "Hollow Point Trading",
+      "published_at": null,
+      "source_type": "market_summary"
+    },
+    {
+      "id": "US11_DAILY25",
+      "url": "https://www.daily25news.com/news/articleView.html?idxno=10106",
+      "title": "마이크론 6%·브로드컴 8% 급등…삼성전자·SK하이닉스, 월요일 반등할까",
+      "publisher": "데일리25",
+      "published_at": "2026-12-12T07:00:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR_HLKR",
+      "url": "https://hlkr.co.kr/futures",
+      "title": "코스피 야간선물 실시간 시세와 내일 시초가 예상",
+      "publisher": "HLKR",
+      "published_at": null,
+      "source_type": "market_data_aggregator"
+    },
+    {
+      "id": "KR11_STOCKPLUS",
+      "url": "https://newsroom.stockplus.com/breaking-news/47487",
+      "title": "코스피200 야간 선물 1%대 상승",
+      "publisher": "증권플러스 뉴스룸",
+      "published_at": "2026-12-11T19:13:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR12_EINFOMAX_FX",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449292",
+      "title": "[외환] 유가 급락·기술주 반등에 1,320원 중반대 마감",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-12T09:38:05+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_NEWS1_HBM",
+      "url": "https://www.news1.kr/en/industry/1000021505",
+      "title": "SK hynix HBM Share at 44%, Samsung Electronics at 35% as Catch-Up Accelerates",
+      "publisher": "News1 English",
+      "published_at": "2026-12-13T11:53:47+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_KT_HBM",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/gap-between-sk-samsung-in-hbm-market-share-narrows-to-single-digits",
+      "title": "Gap between SK, Samsung in HBM market share narrows to single digits",
+      "publisher": "The Korea Times",
+      "published_at": "2026-12-13T05:51:02+00:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_ETODAY_HBM",
+      "url": "https://www.etoday.co.kr/news/view/2660181",
+      "title": "HBM 시장 지각변동…삼성전자 맹추격에 SK하이닉스와 격차 ‘한 자릿수’로",
+      "publisher": "이투데이",
+      "published_at": "2026-12-13T15:55:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_NEWDAILY_HBM",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/13/2026121350077.html",
+      "title": "HBM 독주 흔들리나 … 삼성 35% vs SK 44%, 내년 HBM4가 승부처",
+      "publisher": "뉴데일리",
+      "published_at": "2026-12-13T16:15:51+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_NEWDAILY_PEAK",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150056.html",
+      "title": "\"내년 D램값 32% 더 올라\" & \"1년 내 정점\" … '피크론' 확산 속 AI공급망 균열 더 커져",
+      "publisher": "뉴데일리",
+      "published_at": "2026-12-13T07:00:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_TFMEDIA_MCAP",
+      "url": "https://www.tfmedia.co.kr/news/article.html?no=209710",
+      "title": "[이슈체크] 삼전닉스 시총 비중 45% 붕괴…반도체주 반등 언제?",
+      "publisher": "조세금융신문",
+      "published_at": "2026-12-13T08:30:13+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR14_DAILY25_FLOW",
+      "url": "https://www.daily25news.com/news/articleView.html?idxno=10163",
+      "title": "삼성전자는 사들였는데 SK하이닉스는 4.4조 팔았다…개인·기관까지 돌아선 이유는",
+      "publisher": "데일리25",
+      "published_at": "2026-12-14T00:05:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_HERALD_WEEK",
+      "url": "https://biz.heraldcorp.com/article/10967115",
+      "title": "외국인 다시 떠난 코스피…반도체주 운명 달린 ‘오라클·마이크론’ [증시 예보]",
+      "publisher": "헤럴드경제",
+      "published_at": "2026-12-13T22:39:00+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_MT_WEEK",
+      "url": "https://www.mt.co.kr/stock/2026/12/13/2026121315180442458",
+      "title": "외인 5.7조 팔아치울 때 개미만 2조 줍줍…5000선 코스피, 반등할까",
+      "publisher": "머니투데이",
+      "published_at": "2026-12-13T16:47:07+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_VIVA100_WEEK",
+      "url": "https://www.viva100.com/article/20261212500223",
+      "title": "[주간증시전망] 5000선 초반까지 밀린 코스피…미중 정상회담·마이크론 실적 주목",
+      "publisher": "브릿지경제",
+      "published_at": null,
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR13_SKH_GSA",
+      "url": "https://news.skhynix.co.kr/gsa-awards-2026-winner/",
+      "title": "SK하이닉스, ‘GSA 어워즈’ 아시아 태평양 부문 2년 연속 수상",
+      "publisher": "SK hynix Newsroom",
+      "published_at": "2026-12-13T08:30:34+09:00",
+      "source_type": "company_press_release"
+    },
+    {
+      "id": "KR13_SAM_CES",
+      "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-ces-2027%EC%84%9C-%EC%B5%9C%EB%8C%80%EC%9A%A9%EB%9F%89-%EB%B9%84%EC%8A%A4%ED%8F%AC%ED%81%AC-ai-%ED%82%A4%EC%B9%9C%ED%95%8F-%EB%83%89%EC%9E%A5%EA%B3%A0",
+      "title": "삼성전자, CES 2027서 최대용량 ‘비스포크 AI 키친핏 냉장고’ 공개",
+      "publisher": "삼성전자 뉴스룸",
+      "published_at": "2026-12-13T10:00:00+09:00",
+      "source_type": "company_press_release"
+    },
+    {
+      "id": "KR13_JOONGANG_SAM",
+      "url": "https://www.joongang.co.kr/article/25487076",
+      "title": "삼성 글로벌 전략회의 개막…말 안 해도 알아서 척척 AI 승부수",
+      "publisher": "중앙일보",
+      "published_at": "2026-12-13T15:25:33+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR12_SENTV_BUYBACK",
+      "url": "https://www.sentv.co.kr/article/view/sentv202612110092",
+      "title": "SK하이닉스, 자사주 15일 ‘마침표’…삼성전자는 1월 ‘75조 승부수’",
+      "publisher": "서울경제TV",
+      "published_at": "2026-12-12T08:00:05+09:00",
+      "source_type": "news_reporting"
+    },
+    {
+      "id": "KR09_HANKYUNG_DIV",
+      "url": "https://www.hankyung.com/article/2026120993076",
+      "title": "삼성전자, SK하닉과 달랐다…12월 주가 상승 예측한 이유",
+      "publisher": "한국경제",
+      "published_at": "2026-12-09T20:00:02+09:00",
+      "source_type": "news_reporting"
+    }
+  ],
+  "limitations": [
+    "12월 14일 03시 KST는 월요일 개장 전이라 새 KRX 정규장 표본이 없다. equities=[]로 기록해 12월 11일을 중복 집계하지 않았다.",
+    "12/11 미국 종가·야간선물 및 12/12 07:00 KST 원/달러 마감치는 모두 12/11 KRX 마감 뒤 확정돼 12/14 국내장 신호로만 기록했다.",
+    "서울외환시장 12/12 02:00 KST 공식 야간 종가는 별도 확인되지 않아 USDKRW_NIGHT_CLOSE를 null로 두고 07:00 뉴욕 마감치(1,325.00원)를 분리 기록했다.",
+    "카운터포인트리서치 HBM 점유율·번스타인·HSBC·NH투자증권 수급 분석 등은 각 연구기관 원문이 아닌 복수 언론 인용 보도 기준이다.",
+    "공개 AI 기사 데이터(static/ai/latest.json 등)는 12/12 컷오프 이후 주말 신규분이 없어 이번 조사에 사용하지 않았다.",
+    "요인 언급·선정 빈도는 설명력·인과·예측력이 아니며 누적 국내 거래일 표본(24거래일)이 아직 작다."
+  ]
+}

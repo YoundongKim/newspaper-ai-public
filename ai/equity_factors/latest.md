@@ -1,67 +1,94 @@
-# 삼성전자·SK하이닉스 주가 요인 — 2026-12-13
+# 삼성전자·SK하이닉스 주가 요인 — 2026-12-16
 
-조사 기준: 2026-12-13T03:06:53+09:00 | 유형: scheduled | 상태: no_new_session
-국내 거래일: 2026-12-11 | 선행 미국 완료 거래일: 2026-12-10
-미국 현재 세션: 2026-12-12 / weekend (당일 국내장 원인과 구분)
+조사 기준: 2026-12-16T21:14:00+09:00 | 유형: recovery | 상태: partial
+국내 거래일: 2026-12-16 | 선행 미국 완료 거래일: 2026-12-15
+미국 현재 세션: 2026-12-16 / not_open (당일 국내장 원인과 구분)
 
-12월 13일은 일요일이라 새 KRX 정규장 표본이 없다(최신 국내 거래일 12월 11일 유지). 국내 마감 뒤 끝난 12/11 미국장은 SOX +4.24%, 브로드컴 +8.72%, 마이크론 +6.62%로 마감해 12/10의 -4.69%를 대부분 되돌렸지만 전부는 아니다(이틀 누적 약 -0.65%). 야간선물 +1.99%(단일 출처)는 12/14 반등 신호이나, NAND 웨이퍼 현물가 한 주 -20.46%(12/9 발표, 이번에 처음 반영)와 AI 데이터센터 자금조달 불안의 주말 후속 분석은 반대 방향이다. 주간(12/7~11) 외국인은 SK하이닉스를 2조9,610억원, 삼성전자를 1조3,381억원 순매도했는데 주간 하락률은 -7.02%와 -6.83%로 비슷했다. 주말 중 양사의 회사 확정 HBM·실적·주문 발표는 확인하지 못했다.
+12월 16일 코스피는 선행 미국장 약세(S&P500 -1.30%, 엔비디아 -3.59%, SOX -0.52%)와 미국 11월 근원 PPI 상회에 따른 긴축 우려로 -2.53%(4,883.31) 급락 출발해 장중 4,862.12까지 밀렸으나, 오후장 V자 반등에 성공하며 +0.59%(5,039.69)로 5,000선을 지켜냈다. 삼성전자는 170,000원(-0.99%)으로 출발해 장중 166,700원까지 내려간 뒤 +1.34%(174,000원, 시가 대비 +2.35%)로 마감했고, SK하이닉스는 1,137,000원(-1.56%) 출발 후 1,101,000원 저점을 찍고 +1.82%(1,176,000원, 시가 대비 +3.43%)로 상승 마감했다. 외국인이 코스피에서 9,418억원을 순매도하며 9거래일 연속 매도를 이어가고 원/달러 환율도 1,350.0원(+5.6원)으로 상승한 역풍 속에서, 오후 1시 11분 신화통신 인용 미·중 정상 반도체 수출 확대·협력 보도와 낙폭 과대 저가 매수, 그리고 SK하이닉스 20조원 자사주 매입 마지막 물량으로 추정되는 기타법인 대규모 순매수(+9,237억~9,423억원)가 반등을 뒷받침했다. 다만 자사주 매입이 이날 최종 종료되었고 장 마감 후 미 의회의 한국 포함 AI칩 우회 반입 조사 보도가 나와 12/17 수급 방어력이 핵심 시험대다.
+
+## 삼성전자 (005930)
+
+KRX 종가: 174000원 | 전일 종가: 171700원 | 등락률: 1.34%
+미국 PPI 쇼크와 엔비디아 급락(-3.59%) 영향으로 170,000원(-0.99%)에 출발해 장중 166,700원(시총 1,000조원 일시 하회)까지 밀렸으나, 오후 1시 11분 신화통신 발 미·중 반도체 수출 확대·협력 보도와 낙폭 과대 저가 매수세가 맞물리며 시가 대비 +2.35% 급반등해 174,000원(+1.34%)으로 마감했다. 코스피 외국인 9거래일 연속 순매도와 원/달러 1,350원 돌파라는 역풍 속 상승이다.
+
+- 1. **정책·수출규제** (positive, candidate_driver, 확신 medium): 장중 13:11 KST 신화통신 인용 속보로 트럼프 대통령이 대중 반도체 수출 확대 용의를 밝히고 미·중 정상이 반도체 협력에 합의했다는 소식이 전해지며 오후장 반도체 대형주 반등 촉매로 작용했다는 보도가 일치한다.
+  - 근거: KR16_YNA_G20, KR16_NEWSPIM_G20, KR16_YNA, KR16_HANKYUNG_NVDA. 반대/한계: 중국 관영 신화통신 발 보도이며 백악관 공식 확인·대상 품목·시행 조건이 없다. 동시에 미 의회(FY2027 NDAA)는 AI 칩 우회 반입 규제를 강화 중이며 엔비디아는 중국향 허용 칩 출하까지 중단해 정책 방향이 정면으로 엇갈린다.
+- 2. **가격 부담·포지셔닝** (positive, candidate_driver, 확신 medium): 전일 -2.17%(171,700원) 하락에 이어 당일 장중 166,700원(시총 1,000조원 일시 이탈)까지 급락한 뒤 단기 낙폭 과대 인식에 따른 저가 매수세가 유입되며 시가 대비 +2.35% 반등했다.
+  - 근거: KR16_YNA, KR16_ANEWSA_SEC, KR16_MT. 반대/한계: 주가 반등 사실만으로 저가 매수 원인을 확정할 수 없으며, 12/16 삼성전자 개별 투자자별(외국인·기관·개인) 순매수 확정 금액이 확인되지 않아 어느 주체가 반등을 주도했는지 직접 검증하지 못했다.
+- 보조/반대. **미국 반도체 동조화** (mixed, countervailing, 확신 medium): 선행 12/15 미국장에서 SOX(-0.52%), 엔비디아(-3.59%), TSMC(-1.13%)가 하락해 개장 -0.99% 갭하락 압력으로 작용했으나, 메모리 피어인 마이크론(+0.49%)과 AVGO(+0.53%)·AMD(+1.78%)는 상승해 섹터 내 혼조였다.
+  - 근거: US15_EINFOMAX, US15_NASDAQ, US15_FOOL, US15_INV_TSM. 반대/한계: 종가(+1.34%)는 선행 SOX·엔비디아 하락 방향과 반대로 마감해 단순 미국 지수 동조화로 설명되지 않았다.
+- 보조/반대. **금리·거시지표** (negative, countervailing, 확신 medium): 미국 11월 근원 PPI가 예상을 웃돌며 연준 추가 긴축 우려를 자극해 장 초반 국내 증시 급락(-2.53% 출발)의 배경이 됐다.
+  - 근거: US15_EINFOMAX, KR16_MT. 반대/한계: 실제 미 국채 10년(4.84%, -2bp)·2년(4.69%, -4.5bp) 금리는 안전자산 선호로 소폭 하락했고, 삼성전자는 긴축 우려에도 장중 반등 마감했다.
+- 보조/반대. **외국인 수급** (negative, countervailing, 확신 medium): 유가증권시장 외국인이 -9,418억원 순매도로 9거래일 연속 매도 우위를 이어갔음에도 삼성전자는 +1.34% 상승 마감한 반례가 관측됐다.
+  - 근거: KR16_MT. 반대/한계: 시장 전체 외국인 순매도 수치이며 삼성전자 개별 종목의 12/16 외국인 순매수/매도 확정 금액은 미확인이다.
+- 보조/반대. **원달러·달러** (negative, countervailing, 확신 low): 원/달러 주간 종가가 1,350.0원(+5.6원)으로 상승(원화 약세)하며 외국인 수급 부담 요인으로 작용했으나 주가는 상승 전환했다.
+  - 근거: KR16_MT. 반대/한계: 원화 약세는 수출 대형주 실적 환산에는 긍정적일 수 있어 외국인 이탈 경로와 방향이 상충한다.
+
+다음 확인: 12/16 장 마감 후(15:43 KST) 보도된 미 의회(NDAA) AI반도체 중국 우회 반입 조사 대상 한국 포함의 12/17 장 반영 여부 / 12/16 미국 정규장(23:30 KST 개장)에서 신화통신 미·중 반도체 협력 보도에 대한 미국 측 공식 확인·반박 여부 / 마이크론 실적 발표(12/17~18 예정) 및 HBM·D램 가이던스 / 외국인 9거래일 연속 코스피 순매도 지속 여부 및 원/달러 1,350원 안착 여부
+
+## SK하이닉스 (000660)
+
+KRX 종가: 1176000원 | 전일 종가: 1155000원 | 등락률: 1.82%
+1,137,000원(-1.56%)으로 갭하락해 장중 1,101,000원까지 급락했으나, 20조원 규모 자사주 매입 최종 집행(코스피 기타법인 +9,237억~9,423억원 순매수 추정)과 오후 1시 11분 미·중 반도체 협력 보도, 저가 매수가 겹치며 시가 대비 +3.43% 반등한 1,176,000원(+1.82%)으로 마감했다. 삼성전자(+1.34%)를 +0.48%p 상회했으나 자사주 매입이 이날 최종 종료되어 12/17부터 수급 완충 공백이 시험대에 오른다.
+
+- 1. **기업 고유 사건·주주환원** (positive, candidate_driver, 확신 medium): SK하이닉스의 20조원 규모 자사주 매입 최종 집행이 코스피 기타법인 대규모 순매수(+9,237억~9,423억원)로 유입되며 외국인 순매도(-9,418억원)를 정면 흡수, 장중 반등(+3.43%)과 삼성전자 대비 초과 상승을 지지했다는 시장 해석이 다수 매체에서 일치한다.
+  - 근거: KR16_SMARTTODAY, KR16_SISA, KR16_EINFOMAX_BUYBACK. 반대/한계: SK하이닉스 개별 종목의 12/16 기타법인 순매수 확정치가 공시되지 않아 코스피 기타법인 순매수 전액을 자사주 매입으로 단정할 수 없다. 또한 이날 자사주 취득이 최종 완료되어 12/17부터는 동일한 매수 방패가 사라진다.
+- 2. **정책·수출규제** (positive, candidate_driver, 확신 medium): 13:11 KST 신화통신 인용 미·중 정상 반도체 수출 확대·협력 보도가 장중 낙폭 회복과 오후장 상승 전환의 촉매로 작용했다.
+  - 근거: KR16_YNA_G20, KR16_NEWSPIM_G20, KR16_YNA, KR16_HANKYUNG_NVDA. 반대/한계: 중국 측 일방 보도이며 백악관 공식 확인이 없고, 미 의회 대중 AI칩 규제 강화(NDAA) 및 엔비디아 중국향 칩 출하 중단과 상충한다. HBM 대중 수출 규제 완화로 이어질 직접 근거는 없다.
+- 3. **가격 부담·포지셔닝** (positive, candidate_driver, 확신 low): 전일 -3.02%(1,155,000원) 급락 후 당일 장중 1,101,000원(-4.68%)까지 밀리며 단기 과매도 인식에 따른 저가 매수세가 유입됐다.
+  - 근거: KR16_YNA, KR16_ANEWSA_SKH. 반대/한계: 주가 반등만으로 저가 매수 원인을 확정할 수 없으며, 자사주 매입 종료 이후 수급 공백 우려가 공존한다.
+- 보조/반대. **미국 반도체 동조화** (mixed, background, 확신 medium): 선행 미국장에서 엔비디아(-3.59%)·SOX(-0.52%)는 하락했으나 메모리 동종주 마이크론(+0.49%)과 AI ASIC 관련 AVGO(+0.53%)·AMD(+1.78%)는 상승 마감해 메모리 업종 하단을 일부 지지했다.
+  - 근거: US15_EINFOMAX, US15_NASDAQ, US15_FOOL. 반대/한계: 개장 시초가는 -1.56% 갭하락으로 시작해 마이크론 강세가 개장 직후에는 반영되지 않았다.
+- 보조/반대. **금리·거시지표** (negative, countervailing, 확신 medium): 미국 11월 근원 PPI 상회와 연준 추가 긴축 우려가 장 초반 급락(-1.56% 갭하락, 저점 -4.68%)을 유발했다.
+  - 근거: US15_EINFOMAX, KR16_MT. 반대/한계: 미 국채 금리는 안전자산 선호로 소폭 하락했고 SK하이닉스는 오후장 +1.82%로 반등 마감했다.
+- 보조/반대. **외국인 수급** (negative, countervailing, 확신 medium): 코스피 외국인 9거래일 연속 순매도(-9,418억원) 속에서도 SK하이닉스는 +1.82% 상승 마감했다.
+  - 근거: KR16_MT. 반대/한계: SK하이닉스 개별 종목의 12/16 외국인 순매도 확정 금액은 미확인이다.
+
+다음 확인: 20조원 자사주 매입 최종 종료(12/16) 직후인 12/17 장에서 기타법인 수급 공백과 외국인 매도 지속 시 주가 방어력 / 12/16 장 마감 후(15:43 KST) 보도된 미 의회 AI반도체 중국 우회 반입 조사 대상 한국 포함의 영향 / 마이크론 실적 발표(12/17~18 예정) 및 HBM4 경쟁 구도(카운터포인트 3분기 점유율 격차 9%p 축소 보도) 후속 반응 / 12/16 미국 정규장 엔비디아·마이크론·SOX 흐름
 
 ## 두 종목 비교
 
-새 KRX 세션이 없어 12월 11일 두 종목 기록은 수정하지 않았다. 주간으로는 SK하이닉스 -7.02%, 삼성전자 -6.83%로 차이가 0.19%p였지만 외국인 순매도는 하이닉스가 2.2배였다. 기타법인(자사주 매입 해석) 매수가 하이닉스 매물을 받았을 가능성이 있으나 검증한 인과가 아니다. 12/14 이후에는 반도체 반등의 반영 폭 차이와 12/15 전후 자사주 매입 종료 영향을 함께 봐야 한다. NAND 현물 급락은 두 회사 모두에 해당하지만 노출 비중 차이는 이번에 측정하지 않았다.
+두 종목 모두 장 초반 갭하락(삼성전자 -0.99%, SK하이닉스 -1.56%) 후 오후장 V자 반등에 성공했으나, SK하이닉스(+1.82%, 시가 대비 +3.43%)가 삼성전자(+1.34%, 시가 대비 +2.35%)를 +0.48%p 상회했다. 선행 미국장 마이크론(+0.49%) 선방과 SK하이닉스 20조원 자사주 매입 최종 집행(코스피 기타법인 +9,237억~9,423억원 순매수 추정)이 하이닉스의 상대 강도를 키운 요인으로 해석된다. 반면 최근 5거래일(12/8~12/16, 12/14~15 미누적 포함) 관점에서는 미국 AI CAPEX·금리·정책 변수에 따라 양사가 동반 변동하는 가운데, 12/16으로 SK하이닉스 자사주 매입이 종료되면서 12/17 이후 양사 수급 격차가 어떻게 재편될지가 핵심 비교 포인트다.
 
 ## 쇼츠 소재
 
-- **외국인이 SK하이닉스를 삼성전자의 2배 넘게 팔았는데, 한 주 하락률은 거의 같았습니다.**
-  - 연결: 12/7~11 외국인 순매도는 하이닉스 2조9,610억원, 삼성전자 1조3,381억원(2.2배)인데 주간 수익률은 -7.02%와 -6.83%였다.
-  - 확인 사실: 12/4→12/11 KRX 종가: SK하이닉스 1,253,000→1,165,000원(-7.02%), 삼성전자 188,800→175,900원(-6.83%). 주간 외국인 순매도 2조9,610억원·1조3,381억원(거래소 집계를 옮긴 보도). 12/3~10 하이닉스 기타법인 약 5.28조원 순매수(서울신문).
-  - 주의: 주간 수급은 거래소 원표로 확인하지 못했고 두 보도의 원집계가 같다. 기타법인을 전부 자사주로 볼 수 없다. 시장 전체 급락이 섞였고 한 주 관측이다. 수급은 원인이 아니다. 투자 권유가 아니다.
-  - 근거: KR12_AJU, KR13_DAILY25, KR12_GREENED, KR11_SEOUL_FLOW
-- **반도체 수출은 1년 전보다 244% 늘었는데, NAND 웨이퍼 현물가는 일주일 만에 20% 빠졌습니다.**
-  - 연결: 같은 12월 초에 사상 최대 수출 통계와 현물가 급락이 함께 나왔다. 수출액 호조와 현재 현물시장 분위기가 엇갈린다.
-  - 확인 사실: 관세청 잠정치 12/1~10 반도체 수출 181.23억달러(+243.8%). TrendForce 12/7 기준 512Gb TLC NAND 웨이퍼 현물 평균 10.069달러(주간 -20.46%).
-  - 주의: 수출액은 전년 대비, 현물가는 전주 대비로 기준이 다르다. 현물은 계약가·HBM과 다른 작은 시장이며 NAND 급락이 양사 실적 감소를 뜻하지 않는다. 투자 권유가 아니다.
-  - 근거: KR11_SEDAILY_EXPORT, KR11_JOONGANG, MEM12_TRENDFORCE
+- **외국인 9일 연속 매도·환율 1,350원 뚫렸는데 삼전·하이닉스가 V자 반등한 이유, 그리고 내일 사라지는 9천억 방패**
+  - 연결: 선행 미국장 하락(S&P500 -1.30%, 엔비디아 -3.59%), 원/달러 1,350원 돌파, 코스피 외국인 9거래일 연속 순매도(-9,418억원)라는 3중 악재 속에 장 초반 2% 넘게 급락했지만 오후 1시 11분 미·중 반도체 협력 보도와 기타법인 +9,237억~9,423억원 순매수가 외국인 물량을 정면 흡수하며 V자 반등에 성공했다.
+  - 확인 사실: 12/16 코스피는 4,862.12 저점에서 5,039.69(+0.59%)로 반등, 삼성전자 +1.34%(174,000원), SK하이닉스 +1.82%(1,176,000원). 같은 날 코스피 외국인은 -9,418억원 순매도(9거래일 연속), 기타법인은 +9,237억~9,423억원 순매수했으며 SK하이닉스 20조원 자사주 매입이 이날 최종 종료됐다.
+  - 주의: 미·중 반도체 수출 확대 보도는 중국 신화통신 발이며 백악관 공식 확인이 없고, 장 마감 후 미 의회의 한국 포함 AI칩 우회 반입 조사 보도가 나왔다. 또한 개별 종목별 기타법인 순매수 확정치는 공시 전이다.
+  - 근거: KR16_YNA, KR16_MT, KR16_SMARTTODAY, KR16_YNA_G20, KR16_DONGA_NDAA
 
 ## 한계
 
-- 12월 13일은 일요일이라 새 KRX 정규장 가격·거래량·종목별 수급이 없다. equities=[]로 기록해 12월 11일을 중복 표본으로 세지 않았다.
-- 12/11 미국 종가와 야간선물은 12/11 KRX 마감 뒤 확정됐다. 12/11 국내장의 원인이나 선행 수치로 쓰지 않았다.
-- KRX·NYSE 원표에는 접근하지 못했고 미국 종가는 2차 집계·보도 기준이다. TSM·SK하이닉스 ADR, EWY, DXY, 야간선물은 단일 출처다. 엔비디아·VIX·금리는 출처별 소수점 차이가 있다.
-- 원/달러 야간 종가는 확보하지 못했다. 해외 파생상품 기반의 삼성전자·SK하이닉스 24시간 추정가는 KRX 가격이 아니어서 기록하지 않았다.
-- NAND 현물·수출 통계는 주말에 새로 나온 것이 아니라 12/9·12/11 발표분으로, 이번에 누적 기록에 처음 반영했다. 기존 12/12 기록은 고치지 않았다.
-- Investing.com 브로드컴 콜 요약, Strategitz·Hollow Point 등 발행 시각이 명확하지 않은 자료는 published_at을 null로 두었다.
-- 공개 AI 기사 데이터는 이번 조사에 사용하지 않았다.
-- 요인 선정 빈도는 설명력·인과·예측력이 아니다. 누적 국내 거래일 표본이 작다.
+- 03:00 KST 정기 실행이 지연되어 2026-12-16 21:14 KST에 복구 실행했으며, 직전 완료 KRX 정규장(2026-12-16)을 기록했다.
+- 12/14(월)·12/15(화) 국내 거래일 표본은 기존 미실행으로 history.json에 누락되어 있으며, 이번 실행에서 소급 생성하지 않았다.
+- 삼성전자·SK하이닉스 개별 종목의 12/16 외국인·기관·기타법인 순매수 확정 금액과 DRAM/NAND 일간 현물가 원표는 미확인으로 null 처리했다.
+- 코스피 기타법인 순매수는 출처별 집계 시점에 따라 9,237억~9,423억원 차이가 존재하며, SK하이닉스 자사주 매입 비중은 시장 추정치다.
+- 요인 순위는 근거 기반 편집 판단이며 주가 기여율이나 인과효과 추정치가 아니다.
 
 ## 출처
 
-- [US11_CHRONICLE] [Stocks close mixed: chips jump 4.2% and the Nasdaq gains 1.1%, but the Dow slips as oil sinks 6%](https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026) — The Company Chronicle, 2026-12-11T16:50:00-05:00
-- [US11_FIRSTFEED] [Closing Bell, Dec. 11: Chips, Airlines Surge as Oil Sinks; Dow Slips](https://firstfeednews.com/2026/12/11/market-closing-bell-dec-11-2026/) — FirstFeed News, 2026-12-11T21:11:00+00:00
-- [US11_STRATEGITZ] [Global Markets Close 12/11/26: Chips Bounce, Oil Craters](https://strategitz.substack.com/p/global-markets-close-121126-chips) — Strategitz, 발표 시각 미확인
-- [US11_SEOUL] [[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세](https://seoul.co.kr/news/economy/securities/2026/12/12/20261212500008) — 서울신문, 2026-12-12T10:05:00+09:00
-- [US11_HANKYUNG] [기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]](https://www.hankyung.com/article/2026121255377) — 한국경제, 2026-12-12T07:53:00+09:00
-- [US11_FOOL] [Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips](https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/) — The Motley Fool, 2026-12-11T17:05:00-05:00
-- [US11_HOLLOW] [MU, INTC & TSM: One Chip Stock Held a Weekly Gain](https://hollowpointtrading.substack.com/p/mu-intc-and-tsm-one-chip-stock-held) — Hollow Point Trading, 발표 시각 미확인
-- [US11_DAILY25] [마이크론 6%·브로드컴 8% 급등…삼성전자·SK하이닉스, 월요일 반등할까](https://www.daily25news.com/news/articleView.html?idxno=10106) — 데일리25, 2026-12-12T07:00:00+09:00
-- [KR_HLKR] [코스피 야간선물 실시간 시세와 내일 시초가 예상](https://hlkr.co.kr/futures) — HLKR, 발표 시각 미확인
-- [KR11_STOCKPLUS] [코스피200 야간 선물 1%대 상승](https://newsroom.stockplus.com/breaking-news/47487) — 증권플러스 뉴스룸, 2026-12-11T19:13:00+09:00
-- [KR11_SEDAILY_EXPORT] [Korea's Early-December Exports Hit Record $37.7 Billion on Chip Surge](https://en.sedaily.com/economy/2026/12/11/koreas-early-december-exports-hit-record-377-billion-on) — Seoul Economic Daily, 2026-12-11T09:53:38+09:00
-- [KR11_JOONGANG] [South Korea exports surge 83.4% in early December on chip boom](https://www.koreajoongangdaily.com/business/chip-surge-powers-record-early-december-exports/13018318) — Korea JoongAng Daily, 2026-12-11T10:15:00+09:00
-- [MEM12_TRENDFORCE] [[Insights] Memory Spot Price Update: 512Gb TLC NAND Wafer Spot Prices Tumble 20.46% Amid Inventory Sell-Offs](https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/) — TrendForce, 발표 시각 미확인
-- [MEM10_CB_MS] [Morgan Stanley says non-Chinese NAND makers are cutting investment as prices fall](https://cryptobriefing.com/morgan-stanley-nand-makers-cut-capex/) — Crypto Briefing, 2026-12-10T12:44:00-05:00
-- [MEM11_NOTEBOOKCHECK] [Samsung and SK Hynix nixing memory fabs as falling prices don't deter Chinese chip makers](https://www.notebookcheck.net/Samsung-and-SK-Hynix-nixing-memory-fabs-as-falling-prices-don-t-deter-Chinese-chip-makers.1475064.0.html) — Notebookcheck, 발표 시각 미확인
-- [AI12_FORTUNE_DEBT] [The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion](https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/) — Fortune, 2026-12-12T11:49:00-05:00
-- [AI12_FORTUNE_NSCALE] [Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire](https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/) — Fortune, 2026-12-12T05:00:00-05:00
-- [AI12_SEDAILY_BI] [Hedge Funds Retreat From AI Data Centers as Spending Outlook Falls 40%](https://en.sedaily.com/world/2026/12/12/hedge-funds-retreat-from-ai-data-centers-as-spending) — Seoul Economic Daily, 2026-12-12T13:31:37+09:00
-- [AI09_AVGO_CALL] [Earnings call transcript: Broadcom tops Q4 2026 forecasts, lifts AI outlook](https://ca.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5005558) — Investing.com, 발표 시각 미확인
-- [POL11_AJUPRESS_KB] [US chip curbs on China could prolong memory shortage: KB Securities](https://www.ajupress.com/view/20261211093615082) — AJP, 2026-12-11T09:52:00+09:00
-- [POL12_NGLOBE_BIS] [US widens quantum and advanced-chip export controls; worldwide licences for four technologies from December 15](https://nglobenews.com/en/article/us-quantum-semiconductor-export-controls-worldwide-2026-12-12) — N Globe, 2026-12-12T08:56:00+00:00
-- [KR11_SEOUL_FLOW] [“140층 다 왔는데” 다시 ‘110만닉스’…외국인은 ‘3조 투척’하고 떠났다](https://seoul.co.kr/news/economy/securities/2026/12/11/20261211500124) — 서울신문, 2026-12-11T12:42:00+09:00
-- [KR11_SEDAILY_ANALYST] ['Now Is Not the Time to Sell' Samsung and SK hynix, Analyst Says](https://en.sedaily.com/market/2026/12/11/now-is-not-the-time-to-sell-samsung-and-sk-hynix-analyst) — Seoul Economic Daily, 2026-12-11T23:13:00+09:00
-- [KR12_AJU] ["월요일 국장 비상"?…삼성전자·SK하이닉스, 주말 직후 주가 향방은](https://www.ajunews.com/view/20261212184851982) — 아주경제, 2026-12-12T18:55:00+09:00
-- [KR13_DAILY25] [외국인 삼성전자·SK하이닉스 일주일 새 4.3조 팔았다…美 반도체 급반등, 월요일 증시는](https://www.daily25news.com/news/articleView.html?idxno=10128) — 데일리25, 2026-12-13T01:36:00+09:00
-- [KR12_GREENED] [美 반도체주 반등에 코스피 5000선 지킬까…마이크론·오라클 실적에 쏠린 눈](https://www.greened.kr/news/articleView.html?idxno=357275) — 녹색경제신문, 2026-12-12T10:51:00+09:00
-- [KR12_AJU_WEEK] [[주간증시전망] 5000선 위협받는 코스피…오라클·마이크론 실적에 촉각](https://www.ajunews.com/view/20261211170518489) — 아주경제, 2026-12-12T08:00:00+09:00
+- [KR16_YNA] [삼전닉스, 저가매수·미중 반도체 협력에 1%대 상승 마감(종합) | 연합뉴스](https://www.yna.co.kr/view/AKR20261216044651008) — 연합뉴스, 2026-12-16T16:04:01+09:00
+- [KR16_MT] ["쌀 때 사자" 지켜낸 5000피, 안심은 이르다...3가지 변수 - 머니투데이](https://www.mt.co.kr/stock/2026/12/16/2026121616031941804) — 머니투데이, 2026-12-16T16:17:59+09:00
+- [KR16_SISA] [[e마켓클로징] 삼전닉스 반등에 5000선 지킨 코스피 - 시사저널e](https://www.sisajournal-e.com/news/articleView.html?idxno=425826) — 시사저널e, 2026-12-16T16:40:54+09:00
+- [KR16_ANEWSA_SEC] [삼성전자 주가 2,300원 상승 후 장마감](https://www.anewsa.com/detail.php?number=3229141) — 아시아뉴스통신, 2026-12-16T15:56:25+09:00
+- [KR16_ANEWSA_SKH] [SK하이닉스 주가 21,000원 상승 후 장마감](https://www.anewsa.com/detail.php?number=3229124) — 아시아뉴스통신, 2026-12-16T15:53:20+09:00
+- [KR16_SMARTTODAY] [코스피, 5000 방어전..SK하이닉스 자사주 매입 종료](https://www.smarttoday.co.kr/ko-kr/articles/114681) — 스마트투데이, 2026-12-16T16:07:00+09:00
+- [KR16_YNA_G20] [[속보] 트럼프 "美, 중국에 더 많은 반도체 수출 용의"<신화통신> | 연합뉴스](https://www.yna.co.kr/view/AKR20261216101500083) — 연합뉴스, 2026-12-16T13:11:37+09:00
+- [KR16_NEWSPIM_G20] [트럼프 "반도체 수출 확대" 미중 정상, 칩 협력 합의...한반도 문제 논의](https://www.newspim.com/news/view/20261216000677) — 뉴스핌, 2026-12-16T13:12:00+09:00
+- [KR16_EINFOMAX_BUYBACK] [[증시-마감] 하이닉스 자사주 매입 막바지…코스피 1.3% 상승 - 연합인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449487) — 연합인포맥스, 2026-12-14T16:04:05+09:00
+- [KR16_HANKYUNG_NVDA] [엔비디아,결국 中시장 포기하나…수출허용 AI칩도 출하 중단 | 한국경제](https://www.hankyung.com/article/202612152106i) — 한국경제, 2026-12-15T19:38:42+09:00
+- [KR16_DONGA_NDAA] [美의회 ‘AI반도체 中 우회 반입’ 조사 대상에 한국 포함｜동아일보](https://www.donga.com/news/Inter/article/all/20261216/135210224/1) — 동아일보, 2026-12-16T15:43:00+09:00
+- [KR16_KET] [4880선 밀렸던 코스피, 기관 '사자'에 5039선 회복](https://ket.kr/news/article.html?no=42757) — 한국경제TV, 발표 시각 미확인
+- [KR16_FNTODAY] [코스피 5,039로 반등 마감…장중 4,800대까지 밀려 - 파이낸스투데이](https://www.fntoday.co.kr/news/articleView.html?idxno=408060) — 파이낸스투데이, 2026-12-16T17:00:38+09:00
+- [KR15_CHOSUN] [KOSPI Closes at 5010.04, Down 2.36% Amid Foreign Selling](https://www.chosun.com/english/market-money-en/2026/12/15/AIV3SBI3EVGMVLZQQTWS4C3SKU/) — The Chosun Daily, 2026-12-15T13:28:52+09:00
+- [US15_EINFOMAX] [[뉴욕 마켓 브리핑](16일) - 연합인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4449806) — 연합인포맥스, 2026-12-16T09:18:07+09:00
+- [US15_NASDAQ] [Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today (AMD and Broadcom Bucked)](https://www.nasdaq.com/articles/stock-market-today-dec-15-why-nvidia-stock-plunged-today-amd-and-broadcom-bucked) — Nasdaq, 발표 시각 미확인
+- [US15_FOOL] [Why Micron Is Gaining Again](https://www.fool.com/investing/2026/12/15/why-micron-is-gaining-again/) — The Motley Fool, 발표 시각 미확인
+- [US15_INV_MU] [Micron Technology Historical Data](https://www.investing.com/equities/micron-tech-historical-data) — Investing.com, 발표 시각 미확인
+- [US15_INV_TSM] [Taiwan Semiconductor Manufacturing Historical Data](https://www.investing.com/equities/taiwan-semicond.manufacturing-co-historical-data) — Investing.com, 발표 시각 미확인
+- [US15_CBOE_VIX] [Cboe Volatility Index (VIX)](https://www.cboe.com/tradable-products/vix/) — Cboe, 발표 시각 미확인
+- [US15_INV_DXY] [US Dollar Index Historical Data](https://www.investing.com/indices/usdollar-historical-data) — Investing.com, 발표 시각 미확인
+- [US15_STL_UST] [US Dollar Index Today – December 15, 2026 (6 PM ET)](https://www.stl.news/us-dollar-index-today-december-15-2026-6-pm-et/) — STL.News, 발표 시각 미확인
 
 요인 순위는 근거에 따른 편집 판단이며 주가 기여율·인과효과 추정치가 아닙니다. 기사 원문·유료 원자료는 재배포하지 않습니다.
