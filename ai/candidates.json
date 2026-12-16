@@ -1,6 +1,6 @@
 {
   "schema_version": "ai_public_export_v1",
-  "generated_at": "2026-12-15T16:03:28+00:00",
+  "generated_at": "2026-12-16T09:51:11+00:00",
   "data_start": "2026-04-01",
   "data_cutoff": "2026-12-16",
   "coverage": {
@@ -80331,6 +80331,36 @@
     {
       "candidate_id": "C5505",
       "proposed_theme": "EU 역내생산 전기차 보조금·현지생산 요건",
+      "article_count": 1,
+      "distinct_dates": 1,
+      "publisher_count": 1,
+      "cross_media_days": 0,
+      "signal_type": "ONE_OFF",
+      "review_ready": false,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "Open",
+      "canonical_theme_id": "",
+      "next_action": "다음 기간 반복성·양사 공통 등장 여부 재검토"
+    },
+    {
+      "candidate_id": "C5506",
+      "proposed_theme": "AI 시대 학교 교육과정·역량 전환",
+      "article_count": 1,
+      "distinct_dates": 1,
+      "publisher_count": 1,
+      "cross_media_days": 0,
+      "signal_type": "ONE_OFF",
+      "review_ready": false,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "status": "Open",
+      "canonical_theme_id": "",
+      "next_action": "다음 기간 반복성·양사 공통 등장 여부 재검토"
+    },
+    {
+      "candidate_id": "C5507",
+      "proposed_theme": "조선업 AI CCTV 도입·노사정 합의 갈등",
       "article_count": 1,
       "distinct_dates": 1,
       "publisher_count": 1,

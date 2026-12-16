@@ -1,6 +1,6 @@
 {
   "schema_version": "ai_public_export_v1",
-  "generated_at": "2026-12-15T16:03:28+00:00",
+  "generated_at": "2026-12-16T09:51:11+00:00",
   "data_start": "2026-04-01",
   "data_cutoff": "2026-12-16",
   "coverage": {
@@ -175,6 +175,19 @@
       "theme": "종부세·보유세 제도 변화",
       "candidate_id": "",
       "candidate": ""
+    },
+    {
+      "article_id": "ART-009-0005778332",
+      "date": "2026-12-16",
+      "publisher": "매일경제",
+      "section": "A2면",
+      "headline": "\"AI시대 교실에 필요한 3가지는 질문·판단, 그리고 함께하는 힘\"",
+      "url": "https://n.news.naver.com/article/newspaper/009/0005778332?date=20261216",
+      "fact_summary": "정근식 서울시교육감은 15일 매일경제 서면 인터뷰에서 AI 시대 학생들에게 질문하는 힘, 판단하는 힘, 함께하는 힘이 필요하다고 밝혔다. 서울시교육청은 초중고 AI 교육 종합계획 목표를 'AI 시대를 책임 있게 주도하는 서울학생 양성'으로 세웠으며, 2026 전국 청소년 AI 경진대회는 학생이 스스로 문제를 찾고 결과물을 설명하는 과정을 평가했다.",
+      "theme_id": "",
+      "theme": "",
+      "candidate_id": "C5506",
+      "candidate": "AI 시대 학교 교육과정·역량 전환"
     },
     {
       "article_id": "ART-009-0005778333",
@@ -500,6 +513,19 @@
       "theme": "AI와 콘텐츠·창작의 역할 변화",
       "candidate_id": "",
       "candidate": ""
+    },
+    {
+      "article_id": "ART-015-0005366184",
+      "date": "2026-12-16",
+      "publisher": "한국경제",
+      "section": "A2면",
+      "headline": "합의 선언 3시간 앞두고 멈췄다…노조가 CCTV 거부한 이유",
+      "url": "https://n.news.naver.com/article/newspaper/015/0005366184?date=20261216",
+      "fact_summary": "이재명 대통령 제안으로 추진된 조선소 AI CCTV 1년 시범도입이 노사정 공동선언식 당일 무산됐다. 금속노조 산하 하청지회들이 논의에서 소외됐다며 반발해 금속노조가 참여를 거부하면서 HD현대중공업·한화오션·삼성중공업의 시범사업이 불발됐다.",
+      "theme_id": "",
+      "theme": "",
+      "candidate_id": "C5507",
+      "candidate": "조선업 AI CCTV 도입·노사정 합의 갈등"
     },
     {
       "article_id": "ART-015-0005366029",
