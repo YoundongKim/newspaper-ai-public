@@ -4,7 +4,7 @@
     "full_article_text_exported": false,
     "summaries_independently_written": true
   },
-  "as_of": "2026-12-16T21:14:00+09:00",
+  "as_of": "2026-12-17T03:05:30+09:00",
   "method": "최근 5/20/60 국내 거래일의 관측·편집 판단 빈도. 언급 빈도는 중요도/인과효과 아님. 상관계수는 선행 측정치 20쌍 이상, 5개 이상 서로 다른 값이 있을 때만 표시. 통계적 유의성·외부 검증·통제변수 보정 없음.",
   "windows": [
     {
@@ -71,21 +71,28 @@
           "positive_factor_down_days": 0
         },
         {
-          "factor_id": "F04_FX",
-          "assessed_days": 2,
+          "factor_id": "F06_INSTITUTION_FLOW",
+          "assessed_days": 3,
           "top_driver_days": 0,
-          "countervailing_days": 1,
+          "countervailing_days": 0,
           "positive_factor_down_days": 0
         },
         {
-          "factor_id": "F06_INSTITUTION_FLOW",
-          "assessed_days": 2,
+          "factor_id": "F04_FX",
+          "assessed_days": 1,
           "top_driver_days": 0,
           "countervailing_days": 0,
           "positive_factor_down_days": 0
         },
         {
           "factor_id": "F13_CORPORATE",
+          "assessed_days": 1,
+          "top_driver_days": 0,
+          "countervailing_days": 0,
+          "positive_factor_down_days": 0
+        },
+        {
+          "factor_id": "F15_NON_MEMORY",
           "assessed_days": 1,
           "top_driver_days": 0,
           "countervailing_days": 0,
@@ -300,27 +307,27 @@
         },
         {
           "factor_id": "F06_INSTITUTION_FLOW",
-          "assessed_days": 8,
+          "assessed_days": 9,
           "top_driver_days": 0,
           "countervailing_days": 2,
           "positive_factor_down_days": 1
         },
         {
           "factor_id": "F04_FX",
-          "assessed_days": 4,
-          "top_driver_days": 0,
-          "countervailing_days": 1,
-          "positive_factor_down_days": 0
-        },
-        {
-          "factor_id": "F08_HBM_EXECUTION",
-          "assessed_days": 2,
+          "assessed_days": 3,
           "top_driver_days": 0,
           "countervailing_days": 0,
           "positive_factor_down_days": 0
         },
         {
           "factor_id": "F15_NON_MEMORY",
+          "assessed_days": 3,
+          "top_driver_days": 0,
+          "countervailing_days": 0,
+          "positive_factor_down_days": 0
+        },
+        {
+          "factor_id": "F08_HBM_EXECUTION",
           "assessed_days": 2,
           "top_driver_days": 0,
           "countervailing_days": 0,
@@ -643,16 +650,23 @@
         },
         {
           "factor_id": "F06_INSTITUTION_FLOW",
-          "assessed_days": 13,
+          "assessed_days": 14,
           "top_driver_days": 0,
           "countervailing_days": 5,
           "positive_factor_down_days": 2
         },
         {
           "factor_id": "F04_FX",
-          "assessed_days": 4,
+          "assessed_days": 3,
           "top_driver_days": 0,
-          "countervailing_days": 1,
+          "countervailing_days": 0,
+          "positive_factor_down_days": 0
+        },
+        {
+          "factor_id": "F15_NON_MEMORY",
+          "assessed_days": 3,
+          "top_driver_days": 0,
+          "countervailing_days": 0,
           "positive_factor_down_days": 0
         },
         {
@@ -668,13 +682,6 @@
           "top_driver_days": 0,
           "countervailing_days": 2,
           "positive_factor_down_days": 1
-        },
-        {
-          "factor_id": "F15_NON_MEMORY",
-          "assessed_days": 2,
-          "top_driver_days": 0,
-          "countervailing_days": 0,
-          "positive_factor_down_days": 0
         }
       ],
       "exploratory_correlations": [
@@ -1086,14 +1093,14 @@
           "positive_factor_down_days": 0
         },
         {
-          "factor_id": "F04_FX",
-          "assessed_days": 1,
+          "factor_id": "F06_INSTITUTION_FLOW",
+          "assessed_days": 2,
           "top_driver_days": 0,
-          "countervailing_days": 0,
+          "countervailing_days": 1,
           "positive_factor_down_days": 0
         },
         {
-          "factor_id": "F06_INSTITUTION_FLOW",
+          "factor_id": "F04_FX",
           "assessed_days": 1,
           "top_driver_days": 0,
           "countervailing_days": 0,
@@ -1308,9 +1315,9 @@
         },
         {
           "factor_id": "F06_INSTITUTION_FLOW",
-          "assessed_days": 5,
+          "assessed_days": 6,
           "top_driver_days": 0,
-          "countervailing_days": 3,
+          "countervailing_days": 4,
           "positive_factor_down_days": 2
         },
         {
@@ -1644,9 +1651,9 @@
         },
         {
           "factor_id": "F06_INSTITUTION_FLOW",
-          "assessed_days": 9,
+          "assessed_days": 10,
           "top_driver_days": 0,
-          "countervailing_days": 6,
+          "countervailing_days": 7,
           "positive_factor_down_days": 4
         },
         {
