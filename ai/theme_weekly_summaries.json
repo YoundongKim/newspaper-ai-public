@@ -1,8 +1,8 @@
 {
   "schema_version": "ai_public_export_v1",
-  "generated_at": "2026-12-19T01:12:39+00:00",
+  "generated_at": "2026-12-20T21:23:30+00:00",
   "data_start": "2026-04-01",
-  "data_cutoff": "2026-12-19",
+  "data_cutoff": "2026-12-21",
   "coverage": {
     "publishers": [
       "매일경제",
@@ -10,9 +10,9 @@
     ],
     "print_pages": "A1-A10",
     "source_policy": "actual print-published articles only",
-    "completed_week_groups": 2043,
+    "completed_week_groups": 2094,
     "available_groups": 2043,
-    "pending_groups": 0
+    "pending_groups": 51
   },
   "copyright_policy": {
     "full_article_text_exported": false,

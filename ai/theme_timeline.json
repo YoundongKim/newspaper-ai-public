@@ -1,8 +1,8 @@
 {
   "schema_version": "ai_public_export_v1",
-  "generated_at": "2026-12-19T01:12:39+00:00",
+  "generated_at": "2026-12-20T21:23:30+00:00",
   "data_start": "2026-04-01",
-  "data_cutoff": "2026-12-19",
+  "data_cutoff": "2026-12-21",
   "coverage": {
     "publishers": [
       "매일경제",
@@ -170,6 +170,10 @@
     {
       "week_id": "2026-W51",
       "observed_days": 6
+    },
+    {
+      "week_id": "2026-W52",
+      "observed_days": 1
     }
   ],
   "rows": [
@@ -23206,6 +23210,149 @@
       "cross_media_days": 1,
       "maekyung_count": 1,
       "hankyung_count": 3
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T007",
+      "theme": "국민연금 스튜어드십 코드 강화",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 0,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T019",
+      "theme": "대미 투자·통상 협상",
+      "article_count": 3,
+      "daily_average": 3.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 3,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T048",
+      "theme": "북한 핵·미사일 위협 및 대북억지",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T049",
+      "theme": "한미·한일 안보협력 강화",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T050",
+      "theme": "한미 핵추진잠수함·조선방산 협력",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 0,
+      "hankyung_count": 1
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T055",
+      "theme": "도심 주택공급·용도규제 완화",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T064",
+      "theme": "종부세·보유세 제도 변화",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T083",
+      "theme": "정당·여권 인사·연대 재편",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T089",
+      "theme": "국내 정치 지지율·여권 갈등",
+      "article_count": 3,
+      "daily_average": 3.0,
+      "distinct_dates": 1,
+      "cross_media_days": 1,
+      "maekyung_count": 1,
+      "hankyung_count": 2
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T091",
+      "theme": "트럼프 행정부 통상·환율·금리 압박",
+      "article_count": 4,
+      "daily_average": 4.0,
+      "distinct_dates": 1,
+      "cross_media_days": 1,
+      "maekyung_count": 2,
+      "hankyung_count": 2
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T101",
+      "theme": "K방산 수출·현지생산·공급망 협력",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T105",
+      "theme": "공공기관 통폐합·기능개혁",
+      "article_count": 1,
+      "daily_average": 1.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 1,
+      "hankyung_count": 0
+    },
+    {
+      "week_id": "2026-W52",
+      "theme_id": "T122",
+      "theme": "정년연장·고령자 고용방식 개편",
+      "article_count": 2,
+      "daily_average": 2.0,
+      "distinct_dates": 1,
+      "cross_media_days": 0,
+      "maekyung_count": 2,
+      "hankyung_count": 0
     }
   ]
 }
