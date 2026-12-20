@@ -1,0 +1,907 @@
+{
+  "schema_version": "1.0",
+  "copyright_policy": {
+    "full_article_text_exported": false,
+    "summaries_independently_written": true
+  },
+  "report_date": "2026-12-21",
+  "as_of": "2026-12-21T03:00:00+09:00",
+  "run_kind": "scheduled",
+  "status": "no_new_session",
+  "kr_trade_date": "2026-12-18",
+  "us_previous_completed_trade_date": "2026-12-17",
+  "is_new_kr_session": false,
+  "scheduled_cutoff": "2026-12-21T03:00:00+09:00",
+  "timing": {
+    "research_start": "2026-12-21T02:57:54+09:00",
+    "research_as_of": "2026-12-21T03:00:00+09:00",
+    "note": "월요일 03:00 KST 정기 실행. 12/21 KRX 개장(09:00 KST) 전이므로 직전 완료 KRX 정규장은 2026-12-18(금) 유지(누적 27거래일·54행 중복 집계 없음). 미국도 일요일 낮(13:00 ET)으로 주말 휴장 상태다. 2026-12-19 19:34 KST 복구 실행 이후 새로 확인된 주말·월요일 새벽 소식만 차기 국내장 신호로 반영했다."
+  },
+  "market_calendar": {
+    "kr_status": "pre_open_monday",
+    "kr_last_regular_open": "2026-12-18T09:00:00+09:00",
+    "kr_last_regular_close": "2026-12-18T15:30:00+09:00",
+    "kr_next_regular_open": "2026-12-21T09:00:00+09:00",
+    "us_latest_regular_open": "2026-12-18T23:30:00+09:00",
+    "us_latest_regular_close": "2026-12-19T06:00:00+09:00",
+    "us_status_at_as_of": "weekend",
+    "us_next_regular_open": "2026-12-21T23:30:00+09:00",
+    "us_dst": false,
+    "us_eastern_offset": "-05:00",
+    "note": "12/21(월) KRX·미국 증시 모두 정상 개장 예정. 차주 12/24(목) 미국 증시 크리스마스 이브 조기 폐장(13:00 ET, 한국시간 12/25 03:00 마감), 12/25(금) 성탄절 한·미 동시 휴장."
+  },
+  "summary": "2026년 12월 21일 03:00 KST 기준 KRX 개장(09:00) 전이므로 새 국내 정규장 표본은 없다(직전 완료 KRX 거래일 2026-12-18, 누적 27거래일·54행 유지). 미국 증시도 일요일 낮 시간대로 새 정규장이 열리지 않아 12/18 미국 종가(SOX +0.14%, 마이크론 -6.22%, SK하이닉스 ADR -3.33%, 나스닥 +1.92%, 야간 원/달러 1,343.50원)와 12/18 19:00 KST DRAM 현물가(DDR5 -1.28%, DXI -1.26%)가 오늘 09:00 KRX 개장의 직전 외부 신호로 유지된다. 12/19 밤~20일 주말 사이 새로 확인된 주요 변화는 네 가지다. ① 올해 코스피에서 외국인이 229조7,900억원을 순매도할 때 기타법인이 역대 최대인 89조20억원을 순매수했고, 삼성전자(28조2,473억원)·SK하이닉스(60조121억원) 자사주 취득 체결액만 88조원을 넘었다(12/20 조선비즈·이데일리). ② 옴디아(Omdia)가 2027년 글로벌 D램 매출 전망을 1조1,428억달러(9월 전망 대비 +14.1%)로 올리며 사상 첫 1조달러 돌파를 예상한 반면, 내년 1분기 가격 정점·HBM 공급과잉 경고(12/19 한국경제 보도)와 중국 빅테크(알리바바·바이트댄스·텐센트)의 LTA 감축 시도 보도(12/18 KED Global 등, 양사 미확인)가 맞선다. ③ 한미 정상회담(삼성 1,330억달러·SK 440억달러 대미 투자 논의) 이후 해외 투자 확대가 국내 외환 수급 구조를 바꿀 수 있다는 분석(12/20 02:26 KST)과 엔비디아의 최종사용자 감시 강화·이사회 백악관 접촉 인정(12/20 15:42 KST)이 정책·AI 공급망 변수로 부각됐다. ④ 오늘(12/21) 09:00 관세청 12/1~20 수출 잠정치와 12/23 22:30 미국 11월 PCE 물가가 주간 핵심 지표로 대기 중이다.",
+  "us_current": {
+    "session_date": "2026-12-21",
+    "status": "weekend",
+    "as_of": "2026-12-21T03:00:00+09:00",
+    "regular_session_close_kst": "2026-12-22T06:00:00+09:00",
+    "attribution_boundary": "조사 시점(월요일 03:00 KST, 미 동부 일요일 13:00) 미국 정규장은 주말 휴장이며 지수 선물도 아직 일요일 저녁 개장(18:00 ET = 08:00 KST) 전이다. 12/18 미국 종가(12/19 06:00 KST 확정)와 주말 뉴스는 모두 12/21 이후 국내장 신호로만 사용한다.",
+    "metrics": []
+  },
+  "us_latest_completed_after_kr": {
+    "session_date": "2026-12-18",
+    "status": "closed",
+    "regular_session_close_kst": "2026-12-19T06:00:00+09:00",
+    "role": "next_kr_signal_only",
+    "metrics": [
+      {
+        "id": "US_SOX_RETURN",
+        "value": 0.14,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_SOX"
+        ],
+        "predetermined": false,
+        "level": 10194.41,
+        "note": "12/21 KRX 개장 전 직전 완료된 미국 반도체지수 종가."
+      },
+      {
+        "id": "US_SOXX_ETF_RETURN",
+        "value": -0.03,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:00:01+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "Q_SOXX_ETF"
+        ],
+        "predetermined": false,
+        "level": 148.74
+      },
+      {
+        "id": "US_NASDAQ_RETURN",
+        "value": 1.92,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_NASDAQ_COMPOSITE"
+        ],
+        "predetermined": false,
+        "level": 24888.18
+      },
+      {
+        "id": "US_SP500_RETURN",
+        "value": 1.46,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_SP500"
+        ],
+        "predetermined": false,
+        "level": 7301.32
+      },
+      {
+        "id": "US_DOW_RETURN",
+        "value": 1.23,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_DOW"
+        ],
+        "predetermined": false,
+        "level": 49574.63
+      },
+      {
+        "id": "US_MU_RETURN",
+        "value": -6.22,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_MU"
+        ],
+        "predetermined": false,
+        "level": 806.37
+      },
+      {
+        "id": "US_NVDA_RETURN",
+        "value": 2.5,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_NVDA"
+        ],
+        "predetermined": false,
+        "level": 141.22
+      },
+      {
+        "id": "US_AMD_RETURN",
+        "value": 1.12,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_AMD"
+        ],
+        "predetermined": false,
+        "level": 512.84
+      },
+      {
+        "id": "US_AVGO_RETURN",
+        "value": 0.51,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:00:01+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "Q_AVGO"
+        ],
+        "predetermined": false,
+        "level": 391.05
+      },
+      {
+        "id": "US_TSM_ADR_RETURN",
+        "value": -0.56,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_TSM_ADR"
+        ],
+        "predetermined": false,
+        "level": 355.06
+      },
+      {
+        "id": "US_VIX_CLOSE",
+        "value": 17.39,
+        "unit": "index",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T06:23:09+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_STOCK",
+          "Q_VIX"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "US_10Y_TREASURY",
+        "value": 4.979,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T05:00:00+09:00",
+        "available_at": "2026-12-19T06:05:27+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_KB_BOND",
+          "Q_US10Y_YIELD"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "US_2Y_TREASURY",
+        "value": 4.815,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T05:00:00+09:00",
+        "available_at": "2026-12-19T06:05:27+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_KB_BOND"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "DXY",
+        "value": 106.473,
+        "unit": "index",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T08:32:44+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_WATCH",
+          "Q_DXY"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "WTI_RETURN",
+        "value": -0.32,
+        "unit": "percent",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T06:00:00+09:00",
+        "available_at": "2026-12-19T07:14:57+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "US18_EINFOMAX_OIL",
+          "Q_WTI_FRONT_FUTURE"
+        ],
+        "predetermined": false,
+        "level": 81.25
+      },
+      {
+        "id": "USDKRW_NIGHT_CLOSE",
+        "value": 1343.5,
+        "unit": "krw_per_usd",
+        "session_date": "2026-12-18",
+        "observed_at": "2026-12-19T07:00:00+09:00",
+        "available_at": "2026-12-19T07:01:02+09:00",
+        "status": "final_after_kr_close",
+        "source_ids": [
+          "KR18_FX_NIGHT_KB",
+          "KR18_FX_NIGHT_EF"
+        ],
+        "predetermined": false
+      }
+    ]
+  },
+  "market_context": [
+    {
+      "id": "US_SOX_RETURN",
+      "value": 0.14,
+      "unit": "percent",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-19T06:00:00+09:00",
+      "available_at": "2026-12-19T06:23:09+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US18_EINFOMAX_STOCK",
+        "Q_SOX"
+      ],
+      "predetermined": false,
+      "level": 10194.41
+    },
+    {
+      "id": "US_NASDAQ_RETURN",
+      "value": 1.92,
+      "unit": "percent",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-19T06:00:00+09:00",
+      "available_at": "2026-12-19T06:23:09+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US18_EINFOMAX_STOCK",
+        "Q_NASDAQ_COMPOSITE"
+      ],
+      "predetermined": false,
+      "level": 24888.18
+    },
+    {
+      "id": "US_SP500_RETURN",
+      "value": 1.46,
+      "unit": "percent",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-19T06:00:00+09:00",
+      "available_at": "2026-12-19T06:23:09+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US18_EINFOMAX_STOCK",
+        "Q_SP500"
+      ],
+      "predetermined": false,
+      "level": 7301.32
+    },
+    {
+      "id": "US_MU_RETURN",
+      "value": -6.22,
+      "unit": "percent",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-19T06:00:00+09:00",
+      "available_at": "2026-12-19T06:23:09+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US18_EINFOMAX_STOCK",
+        "Q_MU"
+      ],
+      "predetermined": false,
+      "level": 806.37
+    },
+    {
+      "id": "US_NVDA_RETURN",
+      "value": 2.5,
+      "unit": "percent",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-19T06:00:00+09:00",
+      "available_at": "2026-12-19T06:23:09+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US18_EINFOMAX_STOCK",
+        "Q_NVDA"
+      ],
+      "predetermined": false,
+      "level": 141.22
+    },
+    {
+      "id": "US_TSM_ADR_RETURN",
+      "value": -0.56,
+      "unit": "percent",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-19T06:00:00+09:00",
+      "available_at": "2026-12-19T06:23:09+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US18_EINFOMAX_STOCK",
+        "Q_TSM_ADR"
+      ],
+      "predetermined": false,
+      "level": 355.06
+    },
+    {
+      "id": "USDKRW_NIGHT_CLOSE",
+      "value": 1343.5,
+      "unit": "krw_per_usd",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-19T07:00:00+09:00",
+      "available_at": "2026-12-19T07:01:02+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "KR18_FX_NIGHT_KB",
+        "KR18_FX_NIGHT_EF"
+      ],
+      "predetermined": false
+    },
+    {
+      "id": "DRAM_DDR5_16GBIT_4800_5600_SPOT_SESSION_CHANGE_POST_CLOSE",
+      "value": -1.28,
+      "unit": "percent",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-18T19:00:00+09:00",
+      "available_at": "2026-12-18T19:00:00+09:00",
+      "status": "published_snapshot",
+      "source_ids": [
+        "DX_SPOT_1218",
+        "TF_SPOT_1218"
+      ],
+      "predetermined": false,
+      "level": 51.333,
+      "note": "주말 중 DRAMeXchange 신규 갱신 없음. 12/18 19:00 KST 기준치 유지."
+    },
+    {
+      "id": "DXI_INDEX_POST_CLOSE",
+      "value": -1.26,
+      "unit": "percent",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-18T19:00:00+09:00",
+      "available_at": "2026-12-18T19:00:00+09:00",
+      "status": "published_snapshot",
+      "source_ids": [
+        "DX_SPOT_1218"
+      ],
+      "predetermined": false,
+      "level": 969764.3,
+      "note": "DRAMeXchange DXI 12/18 18:00 GMT+8 기준 969,764.30(-1.26%)."
+    },
+    {
+      "id": "KOSPI_YTD_FOREIGN_NET",
+      "value": -2297900,
+      "unit": "KRW_100m",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-18T15:30:00+09:00",
+      "available_at": "2026-12-20T09:34:42+09:00",
+      "status": "ytd_reported",
+      "source_ids": [
+        "KR20_EDAILY_BUYBACK",
+        "KR20_CHOSUN_BUYBACK"
+      ],
+      "predetermined": false,
+      "note": "연초~12/18 코스피 외국인 누적 순매도(이데일리·조선비즈, 원집계 KRX 동일)."
+    },
+    {
+      "id": "KOSPI_YTD_OTHER_CORP_NET",
+      "value": 890020,
+      "unit": "KRW_100m",
+      "session_date": "2026-12-18",
+      "observed_at": "2026-12-18T15:30:00+09:00",
+      "available_at": "2026-12-20T09:34:42+09:00",
+      "status": "ytd_reported",
+      "source_ids": [
+        "KR20_EDAILY_BUYBACK",
+        "KR20_CHOSUN_BUYBACK"
+      ],
+      "predetermined": false,
+      "note": "연초~12/18 코스피 기타법인 누적 순매수(2001년 집계 이후 역대 최대, 원집계 KRX 동일)."
+    },
+    {
+      "id": "DRAM_CONTRACT_CHANGE",
+      "value": null,
+      "unit": "percent",
+      "session_date": null,
+      "observed_at": "2026-12-21T03:00:00+09:00",
+      "available_at": null,
+      "status": "unavailable",
+      "source_ids": [],
+      "predetermined": false,
+      "missing_reason": "주말 기간 신규 DRAM 계약가격 발표 없음"
+    }
+  ],
+  "equities": [],
+  "cross_stock_comparison": "12/21 KRX 개장 전으로 직전 완료 거래일(12/18: 삼성전자 178,100원 -0.50%, SK하이닉스 1,225,000원 +0.08%)은 수정하지 않았다. 연간 수급 구도에서 올해 코스피 기타법인 순매수 89조20억원 중 두 회사의 자사주 취득 체결액이 삼성전자 28조2,473억원·SK하이닉스 60조121억원(합산 88조원 초과)으로 집계됐다. 다만 SK하이닉스는 20조원 자사주 매입이 12/16 종료된 뒤 12/18 밤 ADR(-3.33%)이 하락했고, 삼성전자는 12월 말 배당기준일 유지 및 내년 1월 추가 주주환원 기대가 거론되나 아직 회사 확정 공시가 아니다. 중국 빅테크 LTA 감축 시도설(삼성-바이트댄스·하이닉스-알리바바/텐센트 거론, 양사 미확인)과 한미 정상회담 대미투자(삼성 1,330억달러·SK 440억달러)는 양사 공통 점검 대상이다.",
+  "next_kr_signals": [
+    {
+      "factor_id": "F07_MEMORY_CYCLE",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "reported_interpretation",
+      "event_window": "before_kr_open",
+      "new_or_repeated": "주말 신규 전망·논쟁(12/20 옴디아 1조달러 상향, 12/19 피크아웃 논쟁) + 중국 LTA 보도(12/18)",
+      "reason": "12/20 보도에 따르면 옴디아(Omdia)는 2027년 글로벌 D램 매출 전망을 9월(1조14억달러) 대비 14.1% 높인 1조1,428억달러(2027년 ASP +40% 이상·출하량 +18.4%)로 상향했으나 2028년부터는 ASP 하락 전환을 예상했다. 마이크론 10-Q 세부(D램·낸드 매출 QoQ +17%·+18%, D램 비트 출하 증가·가격 상승세 둔화) 분석과 함께 '내년 1분기 정점·2~3년 내 HBM 공급과잉' 경고(12/19 한국경제 보도) 및 '2028년 공급과잉 시기상조'라는 증권가 반론이 맞선다. 중국 알리바바·바이트댄스·텐센트의 LTA 감축 시도 보도(12/18 KED Global 등)도 대기 변수다.",
+      "counterevidence": "옴디아 전망·증권가 반론·피크아웃 경고 모두 추정치이며, 중국 빅테크 LTA 재협상 보도 역시 삼성전자·SK하이닉스의 공식 확인이 없다. 현물가 하락을 곧바로 계약가·HBM 수요 감소로 단정할 수 없다.",
+      "source_ids": [
+        "MEM20_DAILY25_OMDIA",
+        "MEM20_NEWSWAY_SHIP",
+        "KR19_HK_PEAK",
+        "KR19_HK_2028",
+        "MEM18_KED_CHINA",
+        "MEM18_HERALD_CHINA"
+      ],
+      "event_at": "2026-12-20T21:16:32+09:00"
+    },
+    {
+      "factor_id": "F13_CORPORATE",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "before_kr_open",
+      "new_or_repeated": "주말 신규 수급 통계 보도(12/20 조선비즈·이데일리 KRX 연간 누적)",
+      "reason": "연초~12/18 코스피에서 외국인이 229조7,900억원을 순매도한 가운데 기타법인이 사상 최대인 89조20억원을 순매수했으며, 삼성전자(28조2,473억원)와 SK하이닉스(60조121억원)의 자사주 취득 체결액이 대부분을 차지했다. 조선비즈는 내년 1월 삼성전자 추가 주주환원(증권가 추산 잔여 재원 50~70조원, 우선주 활용 10~20조원 가능성) 기대를 전했다.",
+      "counterevidence": "SK하이닉스 20조원 자사주 매입은 12/16 종료돼 단기 매수 공백 우려가 남아 있으며, 삼성전자 추가 자사주 규모는 증권가 추산이지 확정 공시가 아니다. 기타법인 수급에는 자사주 외 거래도 포함된다.",
+      "source_ids": [
+        "KR20_CHOSUN_BUYBACK",
+        "KR20_EDAILY_BUYBACK"
+      ],
+      "event_at": "2026-12-20T13:49:54+09:00"
+    },
+    {
+      "factor_id": "F04_FX",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "reported_interpretation",
+      "event_window": "before_kr_open",
+      "new_or_repeated": "일요일 신규 분석(12/20 02:26·13:00 연합인포맥스)",
+      "reason": "12/20 연합인포맥스는 지난주 원/달러 야간 종가가 1,343.50원(주간 +18.50원)으로 상승한 배경에 외국인 11거래일 순매도·EWY 분배금(약 23억달러) 환전 수요를 짚었고, 한미 정상회담(삼성 1,330억달러·SK 440억달러 대미투자·미국산 에너지 구매 확대) 이후 수출 달러의 해외 투자 전환이 국내 달러 공급을 줄일 수 있다고 분석했다.",
+      "counterevidence": "해외 이익·현지 차입 활용과 집행 시차, 연말 수출 네고 유입 여부에 따라 실제 외환시장 수급은 달라질 수 있다.",
+      "source_ids": [
+        "KR20_EF_FX_EQUATION",
+        "KR20_EF_FX_WEEKLY",
+        "KR18_FX_NIGHT_KB",
+        "KR18_FX_NIGHT_EF"
+      ],
+      "event_at": "2026-12-20T13:00:02+09:00"
+    },
+    {
+      "factor_id": "F12_POLICY",
+      "direction": "negative",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "before_kr_open",
+      "new_or_repeated": "일요일 추가 보도(12/20 15:42 엔비디아 이사회 서한·12/19 공급망 감시)",
+      "reason": "12/20 연합인포맥스(원출처 NYT)에 따르면 엔비디아 이사회는 미 상원 서한에서 젠슨 황 CEO 복귀 전 백악관/재무장관(베선트)·DNI 국장 접촉을 처음 인정했고 내년 1월 추가 질의·상원 은행위 청문회·주주 소송이 예고됐다. 또한 BIS 규제 강화에 따른 엔비디아의 최종사용자 감시 요구로 소규모 클러스터 조달 기간이 8개월→12개월로 늘어 일부 출하 지연이 예상된다(12/19).",
+      "counterevidence": "이사회 서한과 소송·청문회는 거버넌스·정치 이슈로 즉각적인 HBM 주문 감소를 뜻하지 않는다. 마러라고 정상회담에서 확인된 삼성·SK 대미투자 역시 기업 자율 판단임을 청와대가 밝혔다.",
+      "source_ids": [
+        "US20_EF_NVDA_BOARD",
+        "KR19_EF_NVDA_CTRL",
+        "KR19_EF_SEMIFAB",
+        "US18_BIS_ENTITY"
+      ],
+      "event_at": "2026-12-20T15:42:00+09:00"
+    },
+    {
+      "factor_id": "F03_RATES",
+      "direction": "unclear",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "reported_interpretation",
+      "event_window": "before_kr_open",
+      "new_or_repeated": "주간 핵심 거시 일정(12/21 수출·12/23 PCE)",
+      "reason": "오늘(12/21) 09:00 KST 관세청 12월 1~20일 수출 잠정치와 12/23(수) 22:30 KST 미국 11월 PCE(시장 예상 근원 전월비 +0.2%·전년비 +3.3%, 헤드라인 +3.7%)·3Q GDP 확정치(연율 4.3%)가 이번 주 핵심 분수령이다. 연준 12/9 인상(4.00~4.25%)·BOJ 12/18 인상(1.50%) 이후 미 10년물 금리가 4.979%에 위치해 지표 서프라이즈 민감도가 높다.",
+      "counterevidence": "발표 전 예상치이며 연말 거래량 감소·산타랠리 기대와 맞물려 반응 방향을 예단할 수 없다.",
+      "source_ids": [
+        "KR20_FN_WEEKLY",
+        "KR20_EF_FX_WEEKLY",
+        "KR19_TOP_WEEKLY",
+        "US18_KB_BOND"
+      ],
+      "event_at": "2026-12-20T18:25:04+09:00"
+    }
+  ],
+  "research_coverage": {
+    "F01_US_SEMI": "주말 휴장. 12/18 미국 종가(SOX +0.14%, MU -6.22%, NVDA +2.50%, SK하이닉스 ADR -3.33%) 유지.",
+    "F02_GLOBAL_RISK": "주말 휴장. S&P500 +1.46%, 나스닥 +1.92%, VIX 17.39, WTI -0.32% 유지.",
+    "F03_RATES": "12/23 22:30 KST 미국 11월 PCE·3Q GDP 확정치 및 12/21 09:00 1~20일 수출 대기.",
+    "F04_FX": "12/20 02:26·13:00 연합인포맥스의 대미투자 외환 방정식 및 주간 원/달러 전망 확인. 야간 종가 1,343.50원 유지.",
+    "F05_FOREIGN_FLOW": "새 KRX 세션 없음. 올해 누적 외국인 코스피 -229조7,900억원 순매도 및 11거래일 연속 매도 배경 확인.",
+    "F06_INSTITUTION_FLOW": "새 KRX 세션 없음. 올해 누적 기관 +49조8,760억원 순매수 확인.",
+    "F07_MEMORY_CYCLE": "옴디아 2027 D램 1조1,428억달러(+14.1% 상향, 2028 ASP 하락) vs 내년 1Q 정점론(12/19), 마이크론 10-Q 세부(12/20), 중국 LTA 감축 시도 보도(12/18) 확인. 주말 현물 갱신 없음.",
+    "F08_HBM_EXECUTION": "주말 양사의 공식 HBM 인증·수주 공시 미확인. 2~3년 내 HBM 공급과잉 경고(12/19)와 시기상조 반론 확인.",
+    "F09_AI_CAPEX": "앤트로픽 시총 2조달러 돌파(12/21 나스닥100 편입 예정) vs AI CAPEX 내러티브 약화·엔비디아 출하 지연 보도 확인.",
+    "F10_EARNINGS": "주말 양사 신규 실적·가이던스 없음. 4Q 영업이익 추가 개선 여부가 연말 서버 출하량에 달렸다는 분석(12/20) 확인.",
+    "F11_SUPPLY_CAPEX": "삼성 1,330억달러 대미투자 과제(12/19) 및 2028년 공급과잉 시기상조 반론 확인.",
+    "F12_POLICY": "엔비디아 이사회 백악관/베선트 접촉 인정 및 내년 1월 청문회·소송 부담(12/20) 확인.",
+    "F13_CORPORATE": "올해 기타법인 +89조20억원 중 삼성(28.2조)·SK하이닉스(60.0조) 자사주 체결 확인. 내년 1월 삼성 추가 환원 기대(추정) 보도.",
+    "F14_POSITIONING": "주말 거래 없음. 삼성 연말 배당기준일·숏커버 유인 vs SK 자사주 매입 종료(12/16) 이후 수급 공백 대조.",
+    "F15_NON_MEMORY": "당일 삼성 비메모리 신규 사건 미확인."
+  },
+  "next_checks": [
+    "오늘(12/21) 09:00 KST 관세청 12/1~20일 수출 잠정치(반도체 수출 증가율 유지 여부) 및 KRX 개장(마이크론 -6.22%·SK하이닉스 ADR -3.33%·DDR5 현물 -1.28% 반영)",
+    "12/21(월) KRX에서 자사주 매입 종료 이후 SK하이닉스 외국인·기관 수급 유지 여부와 삼성전자 연말 배당·수급 차별화",
+    "12/23(수) 22:30 KST 미국 11월 PCE 물가·3Q GDP 확정치 및 미 10년물 국채금리 5% 돌파 여부",
+    "12/24(목) 미국 증시 조기 폐장(한국시간 12/25 03:00 마감) 및 12/25(금) 성탄절 한·미 동시 휴장"
+  ],
+  "shorts_candidates": [
+    {
+      "hook": "올해 외국인이 코스피에서 230조원 팔 때 '기타법인'이 89조원을 샀는데, 거의 전부가 삼전·하이닉스 자사주였습니다.",
+      "why_surprising": "연초 이후 12/18까지 외국인이 229조7,900억원을 순매도한 하락 압력 속에서, 기관(49조8,760억원)보다 1.8배 큰 89조20억원(2001년 집계 이후 사상 최대)을 기타법인이 순매수했고 그중 삼성전자(28조2,473억원)와 SK하이닉스(60조121억원) 자사주 취득 체결액만 88조원을 넘었다.",
+      "verified_facts": "KRX 연간 누적(연초~12/18, 조선비즈·이데일리 인용): 외국인 -229조7,900억원, 개인 +90조9,120억원, 기관 +49조8,760억원, 기타법인 +89조20억원. 동 기간 자사주 취득 체결: SK하이닉스 60조121억원(12/16 20조원 매입 종료 보도), 삼성전자 28조2,473억원.",
+      "caveat": "조선비즈와 이데일리는 같은 KRX 누적 집계를 인용해 독립 검증 두 건이 아니며, 기타법인에는 자사주 외 일반·계열사 거래가 섞일 수 있다. SK하이닉스 자사주 매입은 12/16 끝났고 내년 1월 삼성전자 추가 주주환원(잔여 재원 50~70조원·우선주 10~20조원 추산)은 증권가 추정일 뿐 회사 확정 공시가 아니다. 투자 권유가 아니다.",
+      "next_check": "12/21(월) 개장 이후 자사주 공백 구간에서 외국인 매도 진정 여부와 내년 1월 삼성전자 추가 주주환원 공시",
+      "source_ids": [
+        "KR20_CHOSUN_BUYBACK",
+        "KR20_EDAILY_BUYBACK",
+        "KR19_TOP_WEEKLY"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "MEM20_DAILY25_OMDIA",
+      "url": "https://www.daily25news.com/news/articleView.html?idxno=10491",
+      "title": "삼성전자·SK하이닉스에 또 청신호…내년 D램 시장 사상 첫 1조달러 전망 < 뉴스 < 기사본문 - 데일리25",
+      "publisher": "데일리25 (한국경제 12/20 옴디아 보도 인용)",
+      "published_at": "2026-12-20T21:16:32+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "MEM20_NEWSWAY_SHIP",
+      "url": "https://www.newsway.co.kr/news/view?ud=2026122021005718260",
+      "title": "D램값 상승세 둔화···삼성전자·SK하이닉스 실적 변수는 출하량 - 뉴스웨이",
+      "publisher": "뉴스웨이",
+      "published_at": "2026-12-20T21:01:05+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "KR20_FN_WEEKLY",
+      "url": "https://www.fnnews.com/news/202612201825345775",
+      "title": "코스피 ‘산타랠리’ 올까… 수출 실적에 주목 [주간 증시 전망] - 파이낸셜뉴스",
+      "publisher": "파이낸셜뉴스",
+      "published_at": "2026-12-20T18:25:04+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "US20_EF_NVDA_BOARD",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450510",
+      "title": "엔비디아 이사회 \"젠슨 황 복귀 불가피했다.…베선트 접촉 첫 인정\" < 해외주식 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-20T15:42:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR20_CHOSUN_BUYBACK",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/20/BWC6ZMRPFVAV5GSPM52QOGVDX4/",
+      "title": "외국인 230조 팔 때 기타법인 90조 샀다…삼성전자 추가 자사주 매입 주목 - 조선비즈",
+      "publisher": "조선비즈",
+      "published_at": "2026-12-20T04:49:54.295Z",
+      "source_type": "news_report"
+    },
+    {
+      "id": "KR20_EDAILY_BUYBACK",
+      "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01256246645680488",
+      "title": "외국인 올해 230조 던질 때…코스피, 자사주로 버텼다",
+      "publisher": "이데일리 마켓인",
+      "published_at": "2026-12-20T09:34:42+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "KR20_EF_FX_WEEKLY",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450504",
+      "title": "[외환-주간] 美 PCE가 연준 '백투백' 이끌까…상방 압력 시험대 < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-20T13:00:02+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR20_EF_FX_EQUATION",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450477",
+      "title": "수출로 번 달러, 투자로 나가는 달러…마러라고 이후 '환율 방정식' < 경제정책 < 정책/금융 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-20T02:26:23+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR19_HK_PEAK",
+      "url": "https://www.hankyung.com/article/2026121904797",
+      "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 | 한국경제",
+      "publisher": "한국경제",
+      "published_at": "2026-12-19T21:13:15+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "KR19_HK_2028",
+      "url": "https://www.hankyung.com/article/2026121893046",
+      "title": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 | 한국경제",
+      "publisher": "한국경제",
+      "published_at": "2026-12-19T20:53:34+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "KR19_EF_SEMIFAB",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450450",
+      "title": "\"세계 첨단 반도체 50%를 美에서\"…삼성 1천330억弗 투자가 마주한 현실 < IB/기업 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-19T08:45:21+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR19_TOP_WEEKLY",
+      "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=100734",
+      "title": "[다음 주 증시 전망] '산타랠리' 마지막 관문은 美 PCE·수출…외국인 복귀가 방향 가른다 < 경제 < 뉴스 < 기사본문 - 톱뉴스",
+      "publisher": "서울톱뉴스",
+      "published_at": "2026-12-19T08:02:29+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "KR19_EF_NVDA_CTRL",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450407",
+      "title": "엔비디아, 칩 최종 사용자까지 감시 요구…일부 공급 지연될 듯 < 해외주식 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-19T04:51:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "MEM18_KED_CHINA",
+      "url": "https://www.kedglobal.com/korean-chipmakers/newsView/ked202612180003",
+      "title": "China’s tech giants seek to cut memory orders from Samsung, SK Hynix - KED Global",
+      "publisher": "KED Global",
+      "published_at": "2026-12-18T17:26:02+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "MEM18_HERALD_CHINA",
+      "url": "https://mbiz.heraldcorp.com/article/10973673",
+      "title": "China's big tech firms seek to cut memory chip orders from Samsung Electronics, SK hynix amid CXMT price pressure - The Herald Business",
+      "publisher": "The Herald Business",
+      "published_at": "2026-12-18T09:58:31+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "US18_BIS_ENTITY",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450436",
+      "title": "美 상무부, 수출통제 명단에 '메가스피드' 추가…韓 포함 47개 기업·개인 < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-19T07:25:41+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US18_EINFOMAX_STOCK",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450418",
+      "title": "[뉴욕증시] 반도체 주춤해도 랠리는 계속…3대 지수 사흘째 동반↑ < 특파원의 뉴욕마켓 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-19T06:23:09+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US18_EINFOMAX_WATCH",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450449",
+      "title": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓ < 뉴욕마켓워치 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-19T08:32:44+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US18_EINFOMAX_OIL",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450433",
+      "title": "[뉴욕유가] 이틀째 급등 뒤 숨고르기 속 혼조…WTI 0.32%↓ < 특파원의 뉴욕마켓 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-19T07:14:57+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US18_KB_BOND",
+      "url": "https://kbthink.com/news-list/view.html?newsId=20261219060528740",
+      "title": "[뉴욕채권] 증시 사흘째 상승에 베어 플랫…변동은 제한적 | KB의 생각",
+      "publisher": "KB의 생각 (출처=연합인포맥스)",
+      "published_at": "2026-12-19T06:05:27+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR18_FX_NIGHT_KB",
+      "url": "https://kbthink.com/news-list/view.html?newsId=20261219070102245",
+      "title": "달러-원 환율 1,343.50원으로 야간거래 마감 | KB의 생각",
+      "publisher": "KB의 생각 (출처=연합인포맥스)",
+      "published_at": "2026-12-19T07:01:02+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR18_FX_NIGHT_EF",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450451",
+      "title": "[외환] 강달러에 2주 연속 상승…1,340원 중반대 < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-19T09:36:02+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "DX_SPOT_1218",
+      "url": "https://www.dramexchange.com/",
+      "title": "DRAM Spot Price — DDR5 16Gb 4800/5600 & DXI, Dec.18 18:00 GMT+8",
+      "publisher": "TrendForce / DRAMeXchange",
+      "published_at": "2026-12-18T19:00:00+09:00",
+      "source_type": "industry_public_price_snapshot"
+    },
+    {
+      "id": "TF_SPOT_1218",
+      "url": "https://www.trendforce.com/price/dram/dram_spot",
+      "title": "DRAM Price Trends | TrendForce",
+      "publisher": "TrendForce",
+      "published_at": "2026-12-18T19:00:00+09:00",
+      "source_type": "industry_public_price_snapshot"
+    },
+    {
+      "id": "Q_SOX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=5d",
+      "title": "^SOX timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_SOXX_ETF",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=1d&range=5d",
+      "title": "SOXX timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_NASDAQ_COMPOSITE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=5d",
+      "title": "^IXIC timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_SP500",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=5d",
+      "title": "^GSPC timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_DOW",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&range=5d",
+      "title": "^DJI timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_NVDA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=5d",
+      "title": "NVDA timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_MU",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=5d",
+      "title": "MU timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_AMD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?interval=1d&range=5d",
+      "title": "AMD timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_AVGO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=5d",
+      "title": "AVGO timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_TSM_ADR",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=5d",
+      "title": "TSM timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_VIX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=5d",
+      "title": "^VIX timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_DXY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=5d",
+      "title": "DX-Y.NYB timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_US10Y_YIELD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=5d",
+      "title": "^TNX timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_WTI_FRONT_FUTURE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1d&range=5d",
+      "title": "CL=F timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    }
+  ],
+  "limitations": [
+    "2026-12-21 03:00 KST 기준 KRX 개장(09:00) 전이고 미국 정규장도 주말 휴장 상태다. equities=[]로 기록해 직전 완료 거래일(2026-12-18)을 중복 표본으로 세지 않고 누적 27거래일(54행)을 유지한다.",
+    "12/18 미국 종가(12/19 06:00 KST 확정)와 12/18 19:00 KST DRAM 현물가(-1.28%), 주말 보도(연간 기타법인 89조원 순매수, 옴디아 2027 D램 1조달러 전망, 피크아웃 논쟁, 한미 정상회담 외환·대미투자 분석, 중국 빅테크 LTA 감축 시도설)는 모두 12/21 이후 국내장 신호로만 기록했다.",
+    "KRX 연간 누적 수급(조선비즈·이데일리)과 주간 순매도 수치는 매체 간 원집계 동일 또는 소폭 차이(주간 외국인 순매도 파이낸셜뉴스 5조3,703억원 vs 서울톱뉴스 5조4,800억원)가 있어 단정하지 않고 병기했다.",
+    "중국 빅테크 LTA 감축 시도는 The Information을 인용한 2차 보도(KED Global·헤럴드경제)이며 삼성전자·SK하이닉스 공식 확인이 없다.",
+    "주말 기간 신규 DRAM 계약가격 발표와 양사의 공식 HBM 인증·실적 공시는 확인하지 못했다.",
+    "요인 선정 빈도는 설명력·인과·예측력이 아니며 투자 권유가 아니다."
+  ]
+}
