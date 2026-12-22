@@ -46141,7 +46141,7 @@
         "자사주 매입 종료 이후 기관(-574.1억원)·외국인(-3,067.4억원) 동반 순매도 지속 여부 및 오늘 밤 미국 11월 PCE 물가"
       ],
       "report_date": "2026-12-23",
-      "research_as_of": "2026-12-23T03:03:00+09:00",
+      "research_as_of": "2026-12-23T03:04:00+09:00",
       "market_context": [
         {
           "id": "US_SOX_RETURN",
@@ -46497,7 +46497,7 @@
           "value": null,
           "unit": "percent",
           "session_date": null,
-          "observed_at": "2026-12-23T03:03:00+09:00",
+          "observed_at": "2026-12-23T03:04:00+09:00",
           "available_at": null,
           "status": "unavailable",
           "source_ids": [],
@@ -47018,7 +47018,7 @@
         "트럼프 대통령의 수출통제 현대화법 서명 여부·중국 맞대응 및 12/28 삼성전자 배당기준일 앞둔 수급 변화"
       ],
       "report_date": "2026-12-23",
-      "research_as_of": "2026-12-23T03:03:00+09:00",
+      "research_as_of": "2026-12-23T03:04:00+09:00",
       "market_context": [
         {
           "id": "US_SOX_RETURN",
@@ -47374,7 +47374,7 @@
           "value": null,
           "unit": "percent",
           "session_date": null,
-          "observed_at": "2026-12-23T03:03:00+09:00",
+          "observed_at": "2026-12-23T03:04:00+09:00",
           "available_at": null,
           "status": "unavailable",
           "source_ids": [],
