@@ -1,0 +1,1339 @@
+{
+  "schema_version": "1.0",
+  "copyright_policy": {
+    "full_article_text_exported": false,
+    "summaries_independently_written": true
+  },
+  "report_date": "2026-12-23",
+  "as_of": "2026-12-23T03:02:10+09:00",
+  "run_kind": "scheduled",
+  "status": "partial",
+  "kr_trade_date": "2026-12-22",
+  "us_previous_completed_trade_date": "2026-12-21",
+  "is_new_kr_session": true,
+  "scheduled_cutoff": "2026-12-23T03:00:00+09:00",
+  "timing": {
+    "research_start": "2026-12-23T02:57:59+09:00",
+    "research_as_of": "2026-12-23T03:02:10+09:00",
+    "note": "2026-12-23(수) 03:00 KST 정기 실행. 직전 완료된 KRX 정규장은 2026-12-22(화)이며, 이를 선행한 미국 정규장은 2026-12-21(월, 12/22 06:00 KST 마감)이다. 2026-12-22 미국 정규장은 조사 시점(03:00 KST = 미 동부 13:00) 장중(intraday) 진행 중이므로 종가로 쓰지 않고 차기 12/23 국내장 신호로만 분리했다. 신규 국내 거래일 표본(2026-12-22)을 history.json에 1행씩 추가해 누적 29거래일·58행이 된다."
+  },
+  "market_calendar": {
+    "kr_regular_open": "2026-12-22T09:00:00+09:00",
+    "kr_regular_close": "2026-12-22T15:30:00+09:00",
+    "kr_session_note": "12/22(화) KRX 정상 개장·마감. 12/23~24 정상 개장 후 12/25(금) 성탄절 휴장.",
+    "us_prior_regular_open": "2026-12-21T23:30:00+09:00",
+    "us_prior_regular_close": "2026-12-22T06:00:00+09:00",
+    "us_current_regular_open": "2026-12-22T23:30:00+09:00",
+    "us_current_regular_close_kst": "2026-12-23T06:00:00+09:00",
+    "us_eastern_offset": "-05:00",
+    "us_dst": false,
+    "source_ids": [
+      "KR22_YNA_CLOSE",
+      "US21_FP_CLOSE",
+      "US22_YNA_OPEN"
+    ]
+  },
+  "summary": "2026-12-22(화) KRX 정규장은 간밤 미국 하원이 대중국 반도체 수출통제 현대화법(S.6088·매치법·칩보안법·AI감시법 등) 패키지를 찬성 331표 대 0표로 만장일치 통과시키고 필라델피아 반도체지수(-0.68%)·마이크론(-0.79%)·SK하이닉스 ADR(-0.67%)이 3대 지수 상승(+0.45~0.66%)과 달리 하락한 여파로 약세 출발해 낙폭을 키웠다. 미 10년물 국채금리의 5% 재돌파(5.018%)와 연준 내년 1월 추가 인상 확률 84% 반영 속에 외국인이 13거래일 연속 순매도(코스피 -1조1,359억원)를 이어가며 삼성전자 보통주(-4,380.0억원·1위)·SK하이닉스(-3,067.4억원·2위)·삼성전자우(-2,239.0억원·3위)를 집중 매도했다. 삼성전자는 장중 한때 보합(185,600원)을 시도했으나 178,900원(-3.61%, 기관 +493.8억원 순매수)에 마감했고, SK하이닉스는 기관(-574.1억원) 매도까지 겹치며 1,182,000원(-5.21%)으로 더 크게 밀렸다. 한편 장 마감 후 12/22 DDR5 현물가는 -1.31%(50.167달러)·DXI -1.24%로 나흘째 하락했고, 현재 진행 중인 12/22 미국 장중에는 수출통제법 중국 보복 우려와 호르무즈 해협 유조선 4척 폭발(WTI +2.92%·84.33달러), 미 12월 소비자신뢰지수 급락(92.2)이 맞물리며 SOX가 -5.65%(NVDA -4.83%·AMD -7.43%·MU -3.93%) 급락 중이어서 12/23 KRX 개장에 강한 하방 신호가 되고 있다.",
+  "us_current": {
+    "session_date": "2026-12-22",
+    "status": "intraday",
+    "as_of": "2026-12-23T03:00:11+09:00",
+    "regular_session_open_kst": "2026-12-22T23:30:00+09:00",
+    "regular_session_close_kst": "2026-12-23T06:00:00+09:00",
+    "attribution_boundary": "2026-12-22 미국 정규장은 12/22 23:30 KST 개장해 조사 시점(12/23 03:00 KST, 미 동부 13:00) 장중 진행 중이다. 미국 장중치(SOX -5.65%, AMD -7.43%, NVDA -4.83%, MU -3.93%, WTI +2.92%, 10년물 5.011%), 호르무즈 해협 유조선 폭발(00:29 KST), 미 12월 소비자신뢰지수 급락(02:25 KST), 젠슨 황 팟캐스트(02:56 KST), SK하이닉스 실리콘밸리 AI 테스트베드 보도(19:34 KST)는 모두 12/22 KRX 마감 뒤 정보이므로 12/23 이후 국내장 신호로만 사용한다.",
+    "metrics": [
+      {
+        "id": "US_SOX_RETURN",
+        "value": -5.65,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:07+09:00",
+        "available_at": "2026-12-23T03:00:07+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_SOX",
+          "US22_YNA_OPEN"
+        ],
+        "predetermined": false,
+        "level": 9553.599,
+        "note": "전일 종가 10,125.62 대비 장중 -5.65% 급락(종가 아님)."
+      },
+      {
+        "id": "US_SOXX_ETF_RETURN",
+        "value": -5.75,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:08+09:00",
+        "available_at": "2026-12-23T03:00:08+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_SOXX_ETF"
+        ],
+        "predetermined": false,
+        "level": 139.037,
+        "note": "전일 종가 147.52 대비 장중 -5.75%."
+      },
+      {
+        "id": "US_NASDAQ_RETURN",
+        "value": -1.59,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:05+09:00",
+        "available_at": "2026-12-23T03:00:05+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_NASDAQ_COMPOSITE",
+          "US22_YNA_OPEN"
+        ],
+        "predetermined": false,
+        "level": 24619.227
+      },
+      {
+        "id": "US_SP500_RETURN",
+        "value": -0.8,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:08+09:00",
+        "available_at": "2026-12-23T03:00:08+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_SP500",
+          "US22_YNA_OPEN"
+        ],
+        "predetermined": false,
+        "level": 7290.51
+      },
+      {
+        "id": "US_DOW_RETURN",
+        "value": -0.31,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:11+09:00",
+        "available_at": "2026-12-23T03:00:11+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_DOW",
+          "US22_YNA_OPEN"
+        ],
+        "predetermined": false,
+        "level": 49647.14
+      },
+      {
+        "id": "US_NVDA_RETURN",
+        "value": -4.83,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:02+09:00",
+        "available_at": "2026-12-23T03:00:02+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_NVDA",
+          "US22_YNA_OPEN"
+        ],
+        "predetermined": false,
+        "level": 134.61
+      },
+      {
+        "id": "US_MU_RETURN",
+        "value": -3.93,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:11+09:00",
+        "available_at": "2026-12-23T03:00:11+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_MU",
+          "US22_YNA_OPEN"
+        ],
+        "predetermined": false,
+        "level": 768.565
+      },
+      {
+        "id": "US_AMD_RETURN",
+        "value": -7.43,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:03+09:00",
+        "available_at": "2026-12-23T03:00:03+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_AMD",
+          "US22_YNA_OPEN"
+        ],
+        "predetermined": false,
+        "level": 467.42
+      },
+      {
+        "id": "US_AVGO_RETURN",
+        "value": -3.5,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:10+09:00",
+        "available_at": "2026-12-23T03:00:10+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_AVGO",
+          "US22_YNA_OPEN"
+        ],
+        "predetermined": false,
+        "level": 385.795
+      },
+      {
+        "id": "US_TSM_ADR_RETURN",
+        "value": -4.29,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:11+09:00",
+        "available_at": "2026-12-23T03:00:11+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_TSM_ADR"
+        ],
+        "predetermined": false,
+        "level": 342.68
+      },
+      {
+        "id": "US_VIX_CLOSE",
+        "value": 17.75,
+        "unit": "index",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T02:45:01+09:00",
+        "available_at": "2026-12-23T02:45:01+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_VIX"
+        ],
+        "predetermined": false,
+        "note": "장중 수치(+4.41%, 종가 아님)."
+      },
+      {
+        "id": "US_10Y_TREASURY",
+        "value": 5.011,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T02:45:04+09:00",
+        "available_at": "2026-12-23T02:45:04+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_US10Y_YIELD",
+          "US22_EF_BOND"
+        ],
+        "predetermined": false,
+        "note": "Yahoo 장중 5.011%(전일 5.010% 대비 +0.1bp; 연합인포맥스 07:45 ET 기준 5.023%, 2년물 4.867%)."
+      },
+      {
+        "id": "DXY",
+        "value": 106.149,
+        "unit": "index",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T02:50:11+09:00",
+        "available_at": "2026-12-23T02:50:11+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_DXY",
+          "KR22_FX_NY"
+        ],
+        "predetermined": false
+      },
+      {
+        "id": "WTI_RETURN",
+        "value": 2.92,
+        "unit": "percent",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T02:50:08+09:00",
+        "available_at": "2026-12-23T02:50:08+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_WTI_FRONT_FUTURE",
+          "US22_EF_OIL"
+        ],
+        "predetermined": false,
+        "level": 84.33,
+        "note": "호르무즈 해협 유조선 4척 폭발 보도로 급등(연합인포맥스 00:29 KST 기준 84.53달러, +3.49%)."
+      },
+      {
+        "id": "USDKRW_NIGHT_INTRADAY",
+        "value": 1337.19,
+        "unit": "krw_per_usd",
+        "session_date": "2026-12-22",
+        "observed_at": "2026-12-23T03:00:11+09:00",
+        "available_at": "2026-12-23T03:00:11+09:00",
+        "status": "intraday",
+        "source_ids": [
+          "Q_KRW_FX",
+          "KR22_FX_NY"
+        ],
+        "predetermined": false,
+        "note": "Yahoo 장중 1,337.19원. 12/22 21:55 KST 연합인포맥스 기준 1,338.70원(서울 마감 직후 한때 1,343.30원)."
+      }
+    ]
+  },
+  "market_context": [
+    {
+      "id": "US_SOX_RETURN",
+      "value": -0.68,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T07:06:08+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_FP_CLOSE",
+        "KR22_YNA_CLOSE",
+        "Q_SOX"
+      ],
+      "predetermined": true,
+      "level": 10125.62,
+      "note": "선행 12/21 미국 정규장 종가 10,125.62(-0.68%; 연합뉴스 표기 -0.67%)."
+    },
+    {
+      "id": "US_SOXX_ETF_RETURN",
+      "value": -0.82,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T06:00:01+09:00",
+      "status": "final",
+      "source_ids": [
+        "Q_SOXX_ETF"
+      ],
+      "predetermined": true,
+      "level": 147.52
+    },
+    {
+      "id": "US_NASDAQ_RETURN",
+      "value": 0.52,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T06:13:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_SEOUL_CLOSE",
+        "US21_FP_CLOSE",
+        "Q_NASDAQ_COMPOSITE"
+      ],
+      "predetermined": true,
+      "level": 25017.28,
+      "note": "4거래일 연속 상승, 종가 기준 25,000선 회복."
+    },
+    {
+      "id": "US_SP500_RETURN",
+      "value": 0.66,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T06:13:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_SEOUL_CLOSE",
+        "US21_FP_CLOSE",
+        "Q_SP500"
+      ],
+      "predetermined": true,
+      "level": 7349.16
+    },
+    {
+      "id": "US_DOW_RETURN",
+      "value": 0.45,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T06:13:00+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_SEOUL_CLOSE",
+        "US21_FP_CLOSE",
+        "Q_DOW"
+      ],
+      "predetermined": true,
+      "level": 49799.83
+    },
+    {
+      "id": "US_NVDA_RETURN",
+      "value": 0.16,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T07:06:08+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_FP_CLOSE",
+        "Q_NVDA"
+      ],
+      "predetermined": true,
+      "level": 141.44
+    },
+    {
+      "id": "US_MU_RETURN",
+      "value": -0.79,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T07:06:08+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_FP_CLOSE",
+        "Q_MU"
+      ],
+      "predetermined": true,
+      "level": 800.0
+    },
+    {
+      "id": "US_AMD_RETURN",
+      "value": -1.54,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T07:06:08+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_FP_CLOSE",
+        "Q_AMD"
+      ],
+      "predetermined": true,
+      "level": 504.94
+    },
+    {
+      "id": "US_AVGO_RETURN",
+      "value": 2.42,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T07:06:08+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_FP_CLOSE",
+        "Q_AVGO"
+      ],
+      "predetermined": true,
+      "level": 399.79
+    },
+    {
+      "id": "US_TSM_ADR_RETURN",
+      "value": 0.84,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T06:00:01+09:00",
+      "status": "final",
+      "source_ids": [
+        "Q_TSM_ADR",
+        "US21_FP_CLOSE"
+      ],
+      "predetermined": true,
+      "level": 358.04,
+      "note": "같은 세션 SK하이닉스 ADR -0.67%(파이낸셜포스트)."
+    },
+    {
+      "id": "US_VIX_CLOSE",
+      "value": 17.0,
+      "unit": "index",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T07:06:08+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_FP_CLOSE",
+        "Q_VIX"
+      ],
+      "predetermined": true
+    },
+    {
+      "id": "DXY",
+      "value": 106.16,
+      "unit": "index",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T06:00:01+09:00",
+      "status": "final",
+      "source_ids": [
+        "Q_DXY"
+      ],
+      "predetermined": true
+    },
+    {
+      "id": "US_10Y_TREASURY",
+      "value": 5.018,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T05:00:00+09:00",
+      "available_at": "2026-12-22T07:06:08+09:00",
+      "status": "final",
+      "source_ids": [
+        "US21_FP_CLOSE",
+        "Q_US10Y_YIELD"
+      ],
+      "predetermined": true,
+      "note": "파이낸셜포스트 5.018%(+3.9bp), Yahoo 일봉 종가 5.010%."
+    },
+    {
+      "id": "WTI_RETURN",
+      "value": 0.85,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-22T06:00:00+09:00",
+      "available_at": "2026-12-22T06:00:01+09:00",
+      "status": "final",
+      "source_ids": [
+        "Q_WTI_FRONT_FUTURE"
+      ],
+      "predetermined": true,
+      "level": 81.94
+    },
+    {
+      "id": "DRAM_DDR5_16GBIT_4800_5600_SPOT_SESSION_CHANGE",
+      "value": -0.97,
+      "unit": "percent",
+      "session_date": "2026-12-21",
+      "observed_at": "2026-12-21T19:10:00+09:00",
+      "available_at": "2026-12-21T19:10:00+09:00",
+      "status": "published_snapshot",
+      "source_ids": [
+        "DX_SPOT_1221"
+      ],
+      "predetermined": true,
+      "level": 50.833,
+      "measurement_scope": "12/22 KRX 개장 전 마지막 공개 스냅샷(12/21 19:10 KST, DDR5 16Gb 현물 평균 50.833달러, -0.97%)."
+    },
+    {
+      "id": "KOSPI_OPEN_RETURN",
+      "value": -0.54,
+      "unit": "percent",
+      "session_date": "2026-12-22",
+      "observed_at": "2026-12-22T09:00:00+09:00",
+      "available_at": "2026-12-22T15:57:15+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR22_EF_CLOSE",
+        "Q_KOSPI"
+      ],
+      "predetermined": false,
+      "level": 5261.63,
+      "note": "전일 5,290.34 대비 -28.71pt(-0.54%) 약보합 출발(Yahoo 5m 시가 5,261.63)."
+    },
+    {
+      "id": "KOSPI_RETURN",
+      "value": -2.21,
+      "unit": "percent",
+      "session_date": "2026-12-22",
+      "observed_at": "2026-12-22T15:30:00+09:00",
+      "available_at": "2026-12-22T15:33:43+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR22_EF_CLOSE",
+        "KR22_YNA_CLOSE",
+        "Q_KOSPI"
+      ],
+      "predetermined": false,
+      "level": 5173.41,
+      "note": "-116.93pt(-2.21%)."
+    },
+    {
+      "id": "KOSDAQ_RETURN",
+      "value": -1.97,
+      "unit": "percent",
+      "session_date": "2026-12-22",
+      "observed_at": "2026-12-22T15:30:00+09:00",
+      "available_at": "2026-12-22T15:57:15+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR22_EF_CLOSE",
+        "Q_KOSDAQ"
+      ],
+      "predetermined": false,
+      "level": 744.27,
+      "note": "-14.92pt(-1.97%)."
+    },
+    {
+      "id": "KOSPI_FOREIGN_NET",
+      "value": -11359,
+      "unit": "krw_100m",
+      "session_date": "2026-12-22",
+      "observed_at": "2026-12-22T15:30:00+09:00",
+      "available_at": "2026-12-22T15:52:15+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR22_YNA_CLOSE",
+        "KR22_EF_CLOSE"
+      ],
+      "predetermined": false,
+      "note": "연합뉴스 -1조1,359억원(13거래일 연속 순매도, 6~7월 이후 최장). 전기·전자 업종 외국인 -1조1,227억원."
+    },
+    {
+      "id": "KOSPI_INSTITUTION_NET",
+      "value": 63,
+      "unit": "krw_100m",
+      "session_date": "2026-12-22",
+      "observed_at": "2026-12-22T15:30:00+09:00",
+      "available_at": "2026-12-22T15:52:15+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR22_YNA_CLOSE",
+        "KR22_EF_CLOSE"
+      ],
+      "predetermined": false,
+      "note": "장중 -2,700억원대 순매도 후 마감 동시호가 등 거쳐 +63억원 소폭 매수 우위 전환. 전기·전자 업종은 -1,842억원 순매도."
+    },
+    {
+      "id": "KOSPI_INDIVIDUAL_NET",
+      "value": 10045,
+      "unit": "krw_100m",
+      "session_date": "2026-12-22",
+      "observed_at": "2026-12-22T15:30:00+09:00",
+      "available_at": "2026-12-22T15:52:15+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR22_YNA_CLOSE"
+      ],
+      "predetermined": false,
+      "note": "개인 +1조45억원 순매수(전기·전자 +1조2,190억원)."
+    },
+    {
+      "id": "USDKRW_DAY_CLOSE",
+      "value": 1339.3,
+      "unit": "krw_per_usd",
+      "session_date": "2026-12-22",
+      "observed_at": "2026-12-22T15:30:00+09:00",
+      "available_at": "2026-12-22T18:34:54+09:00",
+      "status": "final",
+      "source_ids": [
+        "KR22_EF_FX_DAY"
+      ],
+      "predetermined": false,
+      "note": "전일 주간종가 1,332.40원 대비 +6.90원 상승(4거래일 만 반등). 연말 거래량 91.83억달러(이달 첫 100억달러 하회) 속 외국인 주식 매도·달러선물 +3,825계약 순매수 반영."
+    },
+    {
+      "id": "DRAM_DDR5_16GBIT_4800_5600_SPOT_SESSION_CHANGE_POST_CLOSE",
+      "value": -1.31,
+      "unit": "percent",
+      "session_date": "2026-12-22",
+      "observed_at": "2026-12-22T19:10:00+09:00",
+      "available_at": "2026-12-22T19:10:00+09:00",
+      "status": "published_snapshot",
+      "source_ids": [
+        "DX_SPOT_1222"
+      ],
+      "predetermined": false,
+      "level": 50.167,
+      "measurement_scope": "DRAMeXchange Dec.22 18:10 GMT+8(19:10 KST) DDR5 16Gb (2Gx8) 4800/5600 현물 세션 평균 50.167달러(-1.31%, 나흘 연속 하락). DDR5 eTT는 30.000달러(0.00%), DXI 지수는 948,149.80(-1.24%). KRX 마감 뒤 발표되어 12/23 이후 신호."
+    },
+    {
+      "id": "DRAM_CONTRACT_CHANGE",
+      "value": null,
+      "unit": "percent",
+      "session_date": null,
+      "observed_at": "2026-12-23T03:02:10+09:00",
+      "available_at": null,
+      "status": "unavailable",
+      "source_ids": [],
+      "predetermined": false,
+      "missing_reason": "당일 신규 DRAM 계약가격 발표 없음(월간 계약가 기준)."
+    }
+  ],
+  "equities": [
+    {
+      "ticker": "005930",
+      "company": "삼성전자",
+      "kr_trade_date": "2026-12-22",
+      "price": {
+        "venue": "KRX",
+        "session": "regular_close",
+        "currency": "KRW",
+        "previous_close": 185600,
+        "open": 183900,
+        "close": 178900,
+        "high": 185600,
+        "low": 178000,
+        "return_pct": -3.61,
+        "gap_return_pct": -0.92,
+        "intraday_return_pct": -2.72,
+        "excess_vs_kospi_pct": -1.4,
+        "volume_shares": 13554566,
+        "source_ids": [
+          "KR22_HK_SEC",
+          "KR22_YNA_CLOSE",
+          "Q_KR_005930"
+        ],
+        "nxt_note": "한국경제 KRX 정규장 기준 거래량 13,554,566주(거래대금 2조4,444억원), 시가 183,900원·고가 185,600원·저가 178,000원·종가 178,900원. Yahoo Finance 5분봉 합산 거래량(11,530,978주)과는 집계 범위 차이가 있다."
+      },
+      "summary": "12/22 KRX 정규장에서 삼성전자는 미 하원의 대중 반도체 수출통제법(S.6088·매치법 등) 만장일치 통과와 전날 미국 반도체지수 약세(-0.68%), 미 10년물 국채금리 5% 재돌파(5.018%) 영향으로 -0.92%(183,900원) 하락 출발했다. 장 초반 185,600원 보합을 시도했으나 외국인이 보통주(-4,380.0억원·1위)와 우선주(-2,239.0억원·3위)를 합산 6,619억원 순매도하며 178,900원(-3.61%)으로 밀렸다. 다만 기관 순매수(+493.8억원)와 2027년 HBM 출하량 1위(40%) 역전·20조원 이상 HBM4E 증설 보도가 SK하이닉스(-5.21%) 대비 낙폭을 1.60%p 방어했다.",
+      "top_driver_ids": [
+        "F12_POLICY",
+        "F01_US_SEMI",
+        "F03_RATES"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "F12_POLICY",
+          "relation": "candidate_driver",
+          "direction": "negative",
+          "confidence": "high",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-22T07:06:08+09:00",
+          "new_or_repeated": "new",
+          "reason": "미 상원(12/20)에 이어 미 하원이 12/21(현지시간) 대중국 반도체 수출통제 강화 법안(S.6088·매치법·AI감시법·칩보안법 등)을 찬성 331표 대 0표로 만장일치 통과시켜 대통령 서명만 남겨두면서, 중국 시안 팹 연간 장비 승인 불확실성과 글로벌 반도체 공급망·보복 리스크가 투자심리를 급격히 위축시켰다.",
+          "counterevidence": "법안에는 비우려국 본사 기업의 기존 중국 팹 예외 조항이 포함돼 신한투자증권(김기백 연구원) 등은 삼성·SK하이닉스 직접 타격이 제한적일 수 있다고 평가했다.",
+          "source_ids": [
+            "KR22_HK_BILL",
+            "KR22_YNA_CLOSE",
+            "KR22_EF_CLOSE",
+            "US21_FP_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F01_US_SEMI",
+          "relation": "candidate_driver",
+          "direction": "negative",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-22T06:00:00+09:00",
+          "new_or_repeated": "new",
+          "reason": "선행 12/21 미국 정규장에서 나스닥(+0.52%)·S&P500(+0.66%)이 상승했음에도 SOX(-0.68%)·SOXX(-0.82%)·마이크론(-0.79%)·AMD(-1.54%)·ASML ADR(-1.80%)이 약세를 보여 국내 개장 갭 하락(-0.92%)의 직접적 배경이 됐다.",
+          "counterevidence": "미국장 엔비디아(+0.16%)·TSM ADR(+0.84%)·브로드컴(+2.42%)은 상승했고 SOX 낙폭(-0.68%) 대비 삼성전자 낙폭(-3.61%)이 5배 이상 커 국내 수급 요인이 더 크게 작용했다.",
+          "source_ids": [
+            "US21_FP_CLOSE",
+            "KR22_YNA_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F03_RATES",
+          "relation": "candidate_driver",
+          "direction": "negative",
+          "confidence": "medium",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-22T07:06:08+09:00",
+          "new_or_repeated": "new",
+          "reason": "미국 10년물 국채금리가 5.018%(Yahoo 5.010%)로 5%선을 다시 넘어섰고 CME 페드워치가 내년 1월 연준 25bp 추가 금리 인상 확률을 84% 반영하면서, 11월 PCE 발표를 앞두고 대형 반도체주의 밸류에이션·위험선호 부담으로 거론됐다.",
+          "counterevidence": "금리 상승에도 선행 미국 빅테크(알파벳·마이크로소프트·아마존 등)는 상승 마감했고 당일 국내 국고채 3년물 금리는 3.475%로 하락해 금리만으로 반도체 급락을 설명하기 어렵다.",
+          "source_ids": [
+            "US21_FP_CLOSE",
+            "KR22_EF_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F05_FOREIGN_FLOW",
+          "relation": "confirmation",
+          "direction": "negative",
+          "confidence": "high",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": "2026-12-22T15:30:00+09:00",
+          "new_or_repeated": "repeated",
+          "reason": "외국인이 코스피에서 13거래일 연속 순매도(-1조1,359억원)를 기록하며 삼성전자 보통주 -4,380.0억원(-242.9만주, 순매도 1위)과 삼성전자우 -2,239.0억원(-143.1만주, 순매도 3위)을 집중 매도해 -3.61% 하락과 일치했다.",
+          "counterevidence": "수급은 매매 결과이며 개인은 코스피에서 +1조45억원(전기·전자 +1조2,190억원)을 순매수해 물량을 받았다.",
+          "source_ids": [
+            "KR22_YNA_FRGN",
+            "KR22_YNA_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F06_INSTITUTION_FLOW",
+          "relation": "countervailing",
+          "direction": "positive",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": "2026-12-22T15:30:00+09:00",
+          "new_or_repeated": "repeated",
+          "reason": "코스피 전체 기관이 장중 2,700억원대 매도 후 마감 +63억원으로 전환한 가운데 삼성전자는 +493.8억원(+27.7만주, 기관 순매수 상위)을 기록해 SK하이닉스(-574.1억원 순매도) 대비 낙폭을 일부 완화했다.",
+          "counterevidence": "기관 순매수에도 외국인 6,619억원(보통주+우선주) 매도 물량을 감당하지 못해 주가는 -3.61% 하락했다.",
+          "source_ids": [
+            "KR22_YNA_INST",
+            "KR22_EF_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F08_HBM_EXECUTION",
+          "relation": "countervailing",
+          "direction": "positive",
+          "confidence": "low",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-22T07:39:00+09:00",
+          "new_or_repeated": "new",
+          "reason": "전일 장후 카운터포인트(15:55 KST) 및 12/22 07:39 KST KB증권의 '2027년 HBM 출하량 삼성 40%로 1위 탈환' 전망과 한국경제의 평택 P4·P5·P3 1c D램(HBM4E) 20조원+α 증설 보도가 나왔으나 당일 하락을 막지는 못했다.",
+          "counterevidence": "점유율 전망은 내년 추정치이고 HBM4E 투자는 중장기 CAPEX 부담 측면도 있어 단기 매도세를 돌려세우지 못했다.",
+          "source_ids": [
+            "KR21_EF_HBM_CP",
+            "KR21_HK_20T_HBM4E"
+          ]
+        },
+        {
+          "factor_id": "F04_FX",
+          "relation": "confirmation",
+          "direction": "negative",
+          "confidence": "low",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": "2026-12-22T15:30:00+09:00",
+          "new_or_repeated": "new",
+          "reason": "외국인 주식 매도와 달러선물 순매수(+3,825계약)가 맞물리며 원/달러 주간 종가가 1,339.30원(+6.90원)으로 4거래일 만에 반등해 위험회피 흐름과 동행했다.",
+          "counterevidence": "연말 거래량이 91.83억달러로 얇아진 데 따른 수급 민감도 확대 영향도 크다.",
+          "source_ids": [
+            "KR22_EF_FX_DAY"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "SEC_FOREIGN_NET",
+          "value": -4380.0,
+          "unit": "krw_100m",
+          "session_date": "2026-12-22",
+          "observed_at": "2026-12-22T15:30:00+09:00",
+          "available_at": "2026-12-22T15:45:32+09:00",
+          "status": "final",
+          "source_ids": [
+            "KR22_YNA_FRGN"
+          ],
+          "predetermined": false,
+          "note": "KRX·연합인포맥스 15:30 기준 보통주 -4,380.0억원(-242.9만주, 코스피 외국인 순매도 1위). 별도로 삼성전자우 -2,239.0억원(-143.1만주, 순매도 3위)."
+        },
+        {
+          "id": "SEC_INSTITUTION_NET",
+          "value": 493.8,
+          "unit": "krw_100m",
+          "session_date": "2026-12-22",
+          "observed_at": "2026-12-22T15:30:00+09:00",
+          "available_at": "2026-12-22T15:45:20+09:00",
+          "status": "final",
+          "source_ids": [
+            "KR22_YNA_INST"
+          ],
+          "predetermined": false,
+          "note": "KRX·연합인포맥스 15:30 기준 보통주 +493.8억원(+27.7만주, 코스피 기관 순매수 1위)."
+        }
+      ],
+      "next_checks": [
+        "12/22 미국 장중 SOX -5.65%(NVDA -4.83%·MU -3.93%·AMD -7.43%) 급락과 12/22 19:10 KST DDR5 현물가 4거래일 연속 하락(-1.31%, 50.167달러)의 12/23 시초가 반영",
+        "호르무즈 해협 유조선 4척 폭발에 따른 유가 급등(WTI +2.92%, 84.33달러)과 오늘 밤(12/23 22:30 KST) 미국 11월 PCE 물가·3Q GDP 확정치",
+        "트럼프 대통령의 수출통제 현대화법 서명 여부·중국 맞대응 및 12/28 삼성전자 배당기준일 앞둔 수급 변화"
+      ]
+    },
+    {
+      "ticker": "000660",
+      "company": "SK하이닉스",
+      "kr_trade_date": "2026-12-22",
+      "price": {
+        "venue": "KRX",
+        "session": "regular_close",
+        "currency": "KRW",
+        "previous_close": 1247000,
+        "open": 1228000,
+        "close": 1182000,
+        "high": 1242000,
+        "low": 1170000,
+        "return_pct": -5.21,
+        "gap_return_pct": -1.52,
+        "intraday_return_pct": -3.75,
+        "excess_vs_kospi_pct": -3.0,
+        "volume_shares": 1697547,
+        "source_ids": [
+          "KR22_HK_SKH",
+          "KR22_YNA_CLOSE",
+          "Q_KR_000660"
+        ],
+        "nxt_note": "한국경제 KRX 정규장 기준 거래량 1,697,547주(거래대금 2조274억원), 시가 1,228,000원·고가 1,242,000원·저가 1,170,000원·종가 1,182,000원. Yahoo Finance 5분봉 저가(1,173,500원)·합산 거래량(1,422,430주)과는 집계 차이가 있다."
+      },
+      "summary": "12/22 KRX 정규장에서 SK하이닉스는 미 하원의 대중 반도체 수출통제법(S.6088·매치법) 만장일치 통과와 전날 미국 SOX(-0.68%)·마이크론(-0.79%)·SK하이닉스 ADR(-0.67%) 하락 여파로 -1.52%(1,228,000원) 갭 하락 출발했다. 장중 카운터포인트·KB증권의 '2027년 HBM 출하량 점유율 2위(46%→37%) 하락' 전망과 자사주 매입 종료 후 기관(-574.1억원)·외국인(-3,067.4억원) 동반 순매도가 겹치며 한때 1,170,000원(-6.17%)까지 밀린 뒤 1,182,000원(-5.21%)에 마감했다.",
+      "top_driver_ids": [
+        "F12_POLICY",
+        "F01_US_SEMI",
+        "F08_HBM_EXECUTION"
+      ],
+      "factor_assessments": [
+        {
+          "factor_id": "F12_POLICY",
+          "relation": "candidate_driver",
+          "direction": "negative",
+          "confidence": "high",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-22T07:06:08+09:00",
+          "new_or_repeated": "new",
+          "reason": "미 하원이 12/21(현지시간) 상원안 그대로 수출통제 현대화법(S.6088·매치법·칩보안법·AI감시법) 패키지를 331 대 0으로 통과시키면서 우시(DRAM)·다롄(NAND) 공장의 연간 장비 승인 심사와 HBM 후공정(TC/하이브리드 본더) 장비 통제 확대·중국 보복 우려가 투자심리를 압박했다.",
+          "counterevidence": "동맹국 본사 기업 기존 중국 팹 예외 조항이 포함돼 즉각적인 조업 중단 규제는 아니며 중국 메모리 업체 견제에 따른 중장기 반사이익 시각도 병존한다.",
+          "source_ids": [
+            "KR22_HK_BILL",
+            "KR22_YNA_CLOSE",
+            "US21_FP_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F01_US_SEMI",
+          "relation": "candidate_driver",
+          "direction": "negative",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-22T06:00:00+09:00",
+          "new_or_repeated": "new",
+          "reason": "선행 12/21 미국 정규장에서 SOX(-0.68%)와 메모리 동종주 마이크론(-0.79%), SK하이닉스 ADR(-0.67%), 장비주 ASML ADR(-1.80%)이 나스닥(+0.52%) 상승과 엇갈리며 약세를 보여 시초가 -1.52% 하락 출발로 이어졌다.",
+          "counterevidence": "선행 SK하이닉스 ADR 낙폭(-0.67%) 대비 12/22 KRX 낙폭(-5.21%)이 약 7.8배 커 장중 하락(-3.75%)은 국내 수급과 점유율·자사주 공백 영향이 컸다.",
+          "source_ids": [
+            "US21_FP_CLOSE",
+            "KR22_YNA_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F08_HBM_EXECUTION",
+          "relation": "candidate_driver",
+          "direction": "negative",
+          "confidence": "medium",
+          "evidence_type": "reported_interpretation",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-22T07:39:00+09:00",
+          "new_or_repeated": "new",
+          "reason": "12/21 장후 카운터포인트(15:55 KST)와 12/22 07:39 KST KB증권이 2027년 SK하이닉스 HBM 출하량 점유율이 46%→37%로 낮아져 삼성전자(40%)에 1위를 내줄 것으로 전망하고 삼성전자의 20조원+α HBM4E 증설 보도가 겹치며 삼성전자(-3.61%) 대비 1.60%p 더 하락하는 배경이 됐다.",
+          "counterevidence": "출하량 기준 전망은 매출·수익성 점유율이나 확정 계약과 다르며, 삼성전자 증설 보도는 전일 오후부터 알려진 소식이다.",
+          "source_ids": [
+            "KR21_EF_HBM_CP",
+            "KR21_HK_20T_HBM4E"
+          ]
+        },
+        {
+          "factor_id": "F05_FOREIGN_FLOW",
+          "relation": "confirmation",
+          "direction": "negative",
+          "confidence": "high",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": "2026-12-22T15:30:00+09:00",
+          "new_or_repeated": "repeated",
+          "reason": "외국인이 SK하이닉스를 -3,067.4억원(-25.7만주, 거래소 외국인 순매도 2위) 순매도하며 전일에 이어 이틀 연속 매도 강도를 키웠고 주가 -5.21% 급락과 일치했다.",
+          "counterevidence": "수급은 매매 결과이며 전기·전자 업종 전반에 개인 순매수(+1조2,190억원)가 유입됐다.",
+          "source_ids": [
+            "KR22_YNA_FRGN",
+            "KR22_YNA_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F06_INSTITUTION_FLOW",
+          "relation": "confirmation",
+          "direction": "negative",
+          "confidence": "medium",
+          "evidence_type": "observed",
+          "event_window": "during_kr",
+          "event_at": "2026-12-22T15:30:00+09:00",
+          "new_or_repeated": "new",
+          "reason": "사흘 연속 순매수하던 기관이 -574.1억원(-4.7만주, 거래소 기관 순매도 상위) 순매도로 전환했고, 신한투자증권은 자사주 매입(12/16 종료) 공백을 메우던 금융투자·연기금 매수세 약화를 지적했다.",
+          "counterevidence": "삼성전자(+493.8억원)에는 기관 매수가 유지돼 업종 내 종목별 수급이 갈렸다.",
+          "source_ids": [
+            "KR22_YNA_INST",
+            "KR22_EF_CLOSE"
+          ]
+        },
+        {
+          "factor_id": "F07_MEMORY_CYCLE",
+          "relation": "background",
+          "direction": "negative",
+          "confidence": "low",
+          "evidence_type": "observed",
+          "event_window": "before_kr_open",
+          "event_at": "2026-12-21T19:10:00+09:00",
+          "new_or_repeated": "repeated",
+          "reason": "선행 12/21 19:10 KST DRAMeXchange DDR5 16Gb 현물가가 -0.97%(50.833달러), DXI가 -1.00% 하락하며 단기 현물 가격 약세 흐름이 이어졌다.",
+          "counterevidence": "현물은 소규모 거래 시장이며 SK하이닉스의 주력인 HBM·장기계약(LTA) 가격과 직접 동일하지 않다.",
+          "source_ids": [
+            "DX_SPOT_1221"
+          ]
+        }
+      ],
+      "features": [
+        {
+          "id": "SKH_FOREIGN_NET",
+          "value": -3067.4,
+          "unit": "krw_100m",
+          "session_date": "2026-12-22",
+          "observed_at": "2026-12-22T15:30:00+09:00",
+          "available_at": "2026-12-22T15:45:32+09:00",
+          "status": "final",
+          "source_ids": [
+            "KR22_YNA_FRGN"
+          ],
+          "predetermined": false,
+          "note": "KRX·연합인포맥스 15:30 기준 -3,067.4억원(-25.7만주, 코스피 외국인 순매도 2위)."
+        },
+        {
+          "id": "SKH_INSTITUTION_NET",
+          "value": -574.1,
+          "unit": "krw_100m",
+          "session_date": "2026-12-22",
+          "observed_at": "2026-12-22T15:30:00+09:00",
+          "available_at": "2026-12-22T15:45:20+09:00",
+          "status": "final",
+          "source_ids": [
+            "KR22_YNA_INST"
+          ],
+          "predetermined": false,
+          "note": "KRX·연합인포맥스 15:30 기준 -574.1억원(-4.7만주, 코스피 기관 순매도 상위)."
+        }
+      ],
+      "next_checks": [
+        "12/22 미국 장중 SOX -5.65%(NVDA -4.83%·MU -3.93%) 급락 및 DDR5 현물 4일 연속 하락(-1.31%)의 12/23 시초가 반영",
+        "12/22 19:34 KST 보도된 SK하이닉스 미 실리콘밸리 'SK AI 테스트베드'(1~5MW 커스텀 HBM 검증) 구축 소식에 대한 평가",
+        "자사주 매입 종료 이후 기관(-574.1억원)·외국인(-3,067.4억원) 동반 순매도 지속 여부 및 오늘 밤 미국 11월 PCE 물가"
+      ]
+    }
+  ],
+  "cross_stock_comparison": "12/22 KRX에서 삼성전자(-3.61%)와 SK하이닉스(-5.21%)가 미 의회 수출통제법 331 대 0 가결 및 외국인 동반 매도(삼성 보통주+우선주 -6,619억원 vs SK하이닉스 -3,067.4억원)로 동반 급락했으나 SK하이닉스의 낙폭이 1.60%p 더 컸다. 삼성전자는 기관이 +493.8억원 순매수하며 12/28 배당기준일 앞둔 수급과 2027년 HBM 출하량 1위(40%) 역전 전망이 하방을 일부 완충한 반면, SK하이닉스는 기관도 -574.1억원 순매도로 돌아서며 자사주 매입 공백과 점유율 하락 전망(46%→37%)이 겹쳤다.",
+  "shorts_candidates": [
+    {
+      "hook": "미국 의회가 반도체 수출통제법을 331 대 0 만장일치로 통과시키자, 외국인이 삼전·하이닉스만 9,686억 팔고 미국 반도체지수는 -5.6% 급락 중입니다.",
+      "why_surprising": "12/21 반등 하루 만에 미 하원이 상원과 동일하게 대중국 AI 반도체·장비 수출통제 패키지(매치법·칩보안법 등)를 331 대 0 만장일치로 통과시키면서, 12/22 국내장에서는 외국인이 삼성전자 보통주(-4,380억)·SK하이닉스(-3,067억)·삼성전자우(-2,239억)를 합산 9,686억원 순매도했고 밤사이 미국 장중에는 SOX가 -5.65%(AMD -7.43%·엔비디아 -4.83%)까지 급락하고 있다.",
+      "verified_facts": "12/21(현지시간) 미 하원 수출통제 현대화법(S.6088) 331-0 가결. 12/22 KRX 종가: 삼성전자 178,900원(-3.61%, 외국인 -4,380.0억·삼성전자우 -2,239.0억·기관 +493.8억), SK하이닉스 1,182,000원(-5.21%, 외국인 -3,067.4억·기관 -574.1억). 12/23 03:00 KST 미국 장중 SOX -5.65%·NVDA -4.83%·MU -3.93%·WTI +2.92%(호르무즈 유조선 4척 폭발).",
+      "caveat": "수출통제법에는 비우려국 본사 기업의 기존 중국 팹 예외 조항이 포함돼 있고 대통령 서명이 남았으며, 미국 SOX -5.65%는 03:00 KST 장중 수치로 종가가 아니다. 또한 호르무즈 유가 급등(+2.92%)과 12/23 22:30 KST 미국 11월 PCE 물가 변수가 섞여 있다. 투자 권유가 아니다.",
+      "next_check": "12/23(수) KRX 개장 시 미국 SOX 급락 반영 폭과 밤 22:30 KST 미국 11월 PCE 물가·트럼프 대통령 서명 여부",
+      "source_ids": [
+        "KR22_HK_BILL",
+        "KR22_YNA_CLOSE",
+        "KR22_YNA_FRGN",
+        "KR22_YNA_INST",
+        "US22_YNA_OPEN",
+        "US22_EF_OIL",
+        "Q_SOX"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "KR22_YNA_CLOSE",
+      "url": "https://www.yna.co.kr/view/AKR20261222044551008",
+      "title": "美반도체 수출통제법 악재? 삼전닉스 3∼5%대 급락 마감(종합) | 연합뉴스",
+      "publisher": "연합뉴스",
+      "published_at": "2026-12-22T15:52:15+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR22_EF_CLOSE",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450863",
+      "title": "[증시-마감] '산타랠리' 언제오나…'삼전닉스' 약세에 코스피 2%대 하락 < 증권 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-22T15:57:15+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR22_YNA_FRGN",
+      "url": "https://www.yna.co.kr/view/AKR20261222140500008",
+      "title": "[표] 거래소 외국인 순매수도 상위종목(22일) | 연합뉴스",
+      "publisher": "연합뉴스 (자료=KRX·연합인포맥스)",
+      "published_at": "2026-12-22T15:45:32+09:00",
+      "source_type": "exchange_data_republished"
+    },
+    {
+      "id": "KR22_YNA_INST",
+      "url": "https://www.yna.co.kr/view/AKR20261222140700008",
+      "title": "[표] 거래소 기관 순매수도 상위종목(22일) | 연합뉴스",
+      "publisher": "연합뉴스 (자료=KRX·연합인포맥스)",
+      "published_at": "2026-12-22T15:45:20+09:00",
+      "source_type": "exchange_data_republished"
+    },
+    {
+      "id": "KR22_HK_SEC",
+      "url": "https://markets.hankyung.com/stock/005930",
+      "title": "삼성전자 | 한국경제",
+      "publisher": "한국경제",
+      "published_at": null,
+      "source_type": "market_quote_page"
+    },
+    {
+      "id": "KR22_HK_SKH",
+      "url": "https://markets.hankyung.com/stock/000660",
+      "title": "SK하이닉스 | 한국경제",
+      "publisher": "한국경제",
+      "published_at": null,
+      "source_type": "market_quote_page"
+    },
+    {
+      "id": "KR22_HK_BILL",
+      "url": "https://www.hankyung.com/article/2026122246096",
+      "title": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세 | 한국경제",
+      "publisher": "한국경제",
+      "published_at": "2026-12-22T09:46:53+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "KR21_HK_20T_HBM4E",
+      "url": "https://www.hankyung.com/article/2026122136981",
+      "title": "HBM에 20조+α…삼성, 물량 총공세 | 한국경제",
+      "publisher": "한국경제",
+      "published_at": "2026-12-21T17:51:15+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "KR21_EF_HBM_CP",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450650",
+      "title": "삼성전자, 내년 HBM 출하량 SK하이닉스 제치고 1위 전망 < IB/기업 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-21T15:55:15+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR22_EF_FX_DAY",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450888",
+      "title": "[외환-마감] 연말휴가에 거래량 줄고, 환율은 뛰고…6.90원↑ < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-22T18:34:54+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR22_EF_INV_170B",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450880",
+      "title": "위성락 \"올해 대미 현금투자 100억弗 수준…삼성·SK 추가 투자 1천700억弗\" < IB/기업 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-22T17:24:14+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR22_EF_SKH_TESTBED",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450892",
+      "title": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축 < IB/기업 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-22T19:34:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US21_SEOUL_CLOSE",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500006",
+      "title": "[서울데이터랩]미 증시 일제 상승 마감…S＆P500 0.66%·나스닥 0.52% 올라",
+      "publisher": "서울신문",
+      "published_at": "2026-12-22T06:13:00+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "US21_FP_CLOSE",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308046",
+      "title": "[뉴욕증시] 기술주 강세에 나흘 연속 상승…나스닥 2만5000선 회복 < 경제일반 < 금융 < 기사본문 - 파이낸셜포스트",
+      "publisher": "파이낸셜포스트",
+      "published_at": "2026-12-22T07:06:08+09:00",
+      "source_type": "news_report"
+    },
+    {
+      "id": "US22_YNA_OPEN",
+      "url": "https://www.yna.co.kr/view/AKR20261223000300009",
+      "title": "뉴욕증시, 반도체 수출통제법 통과에 혼조 출발 | 연합뉴스",
+      "publisher": "연합뉴스",
+      "published_at": "2026-12-23T00:01:28+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US22_EF_BOND",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450897",
+      "title": "미 국채가 약세…유가 상승에 인플레 경계 < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-22T23:54:55+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR22_FX_NY",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450898",
+      "title": "달러-원, 뉴욕장서 1,330원 후반대 거래 < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-22T23:59:17+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US22_EF_OIL",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450901",
+      "title": "IRGC \"호르무즈 해협서 유조선 4척 폭발\"…유가 3%대↑ < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-23T00:29:12+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US22_EF_CB",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450902",
+      "title": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려 < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-23T02:25:24+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US22_EF_JENSEN",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450903",
+      "title": "젠슨 황 \"경영 일선에 완전히 복귀\"…CEO 공백 대비책 마련 < 채권/외환 < 기사본문 - 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-23T02:56:32+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "DX_SPOT_1222",
+      "url": "https://www.dramexchange.com/",
+      "title": "DRAM Spot Price — DDR5 16Gb 4800/5600 & DXI, Dec.22 18:10 GMT+8",
+      "publisher": "TrendForce / DRAMeXchange",
+      "published_at": "2026-12-22T19:10:00+09:00",
+      "source_type": "industry_public_price_snapshot"
+    },
+    {
+      "id": "DX_SPOT_1221",
+      "url": "https://www.dramexchange.com/",
+      "title": "DRAM Spot Price — DDR5 16Gb 4800/5600 & DXI, Dec.21 18:10 GMT+8",
+      "publisher": "TrendForce / DRAMeXchange",
+      "published_at": "2026-12-21T19:10:00+09:00",
+      "source_type": "industry_public_price_snapshot"
+    },
+    {
+      "id": "Q_KR_005930",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?interval=5m&range=5d",
+      "title": "005930.KS KRX intraday/close quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_KR_000660",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?interval=5m&range=5d",
+      "title": "000660.KS KRX intraday/close quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_KOSPI",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?interval=1d&range=5d",
+      "title": "^KS11 KOSPI market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_KOSDAQ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKQ11?interval=1d&range=5d",
+      "title": "^KQ11 KOSDAQ market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_SOX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=5d",
+      "title": "^SOX timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_SOXX_ETF",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?interval=1d&range=5d",
+      "title": "SOXX timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_NASDAQ_COMPOSITE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=5d",
+      "title": "^IXIC timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_SP500",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=5d",
+      "title": "^GSPC timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_DOW",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&range=5d",
+      "title": "^DJI timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_NVDA",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=5d",
+      "title": "NVDA timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_MU",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=5d",
+      "title": "MU timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_AMD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?interval=1d&range=5d",
+      "title": "AMD timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_AVGO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=5d",
+      "title": "AVGO timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_TSM_ADR",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=5d",
+      "title": "TSM timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_VIX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=5d",
+      "title": "^VIX timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_DXY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=5d",
+      "title": "DX-Y.NYB timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_US10Y_YIELD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=5d",
+      "title": "^TNX timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_WTI_FRONT_FUTURE",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1d&range=5d",
+      "title": "CL=F timestamped market quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    },
+    {
+      "id": "Q_KRW_FX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?interval=5m&range=2d",
+      "title": "KRW=X timestamped FX quote",
+      "publisher": "Yahoo Finance chart API",
+      "published_at": null,
+      "source_type": "market_data_api"
+    }
+  ],
+  "limitations": [
+    "2026-12-22 미국 정규장(us_current)은 조사 시점(12/23 03:00 KST) 장중 진행 중이므로 종가로 기록하지 않았으며 12/23 이후 국내장 신호로만 분리했다.",
+    "12/22 KRX 정규장 거래량은 한국경제(삼성전자 13,554,566주·SK하이닉스 1,697,547주)를 주 수치로 사용했으며, Yahoo Finance 5분봉 합산 거래량(11,530,978주·1,422,430주) 및 SK하이닉스 장중 저가(한국경제·연합뉴스 1,170,000원 vs Yahoo 5분봉 1,173,500원)와 집계 범위·시세 차이가 존재한다.",
+    "12/22 19:10 KST DDR5 현물가(-1.31%)·DXI(-1.24%), 19:34 KST SK하이닉스 실리콘밸리 AI 테스트베드 보도, 밤사이 호르무즈 유조선 폭발(WTI +2.92%)과 미국 장중 SOX 급락(-5.65%)은 KRX 마감 뒤 정보이므로 당일 원인에서 제외하고 12/23 이후 신호로 남겼다.",
+    "신규 DRAM 계약가격 발표가 없어 DRAM_CONTRACT_CHANGE는 null로 남겼다.",
+    "요인 순위는 근거 기반 편집 판단이며 주가 기여율이나 인과효과 추정치가 아니다."
+  ]
+}
