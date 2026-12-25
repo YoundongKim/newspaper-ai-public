@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.0",
+  "copyright_policy": {
+    "full_article_text_exported": false,
+    "summaries_independently_written": true
+  },
+  "report_date": "2026-12-26",
+  "as_of": "2026-12-26T02:59:40+09:00",
+  "run_kind": "scheduled",
+  "status": "no_new_session",
+  "kr_trade_date": "2026-12-24",
+  "us_previous_completed_trade_date": "2026-12-23",
+  "is_new_kr_session": false,
+  "scheduled_cutoff": "2026-12-26T03:00:00+09:00",
+  "timing": {
+    "research_start": "2026-12-26T02:59:40+09:00",
+    "research_as_of": "2026-12-26T02:59:40+09:00",
+    "note": "토요일 03:00 KST 정기 실행. 어제(12/25 금·성탄절)는 한·미 증시 모두 휴장해 신규 국내 정규장이 없으므로 직전 완료 KRX 거래일 2026-12-24를 유지한다(중복 집계 없음, 누적 31거래일·62행). 미국도 12/25 성탄절 휴장 상태였으며 12/25 오후~밤 새로 확인된 국민연금 국내주식 상한 축소·일중 증시 반응·야간 환율만 차기 12/28(월) 국내장 신호로 기록했다."
+  },
+  "market_calendar": {
+    "kr_status": "weekend_after_christmas_holiday",
+    "kr_last_regular_open": "2026-12-24T09:00:00+09:00",
+    "kr_last_regular_close": "2026-12-24T15:30:00+09:00",
+    "kr_next_regular_open": "2026-12-28T09:00:00+09:00",
+    "us_latest_regular_open": "2026-12-24T23:30:00+09:00",
+    "us_latest_regular_close": "2026-12-25T03:00:00+09:00",
+    "us_status_at_as_of": "holiday",
+    "us_next_regular_open": "2026-12-28T23:30:00+09:00",
+    "us_eastern_offset": "-05:00",
+    "us_dst": false,
+    "note": "12/25(금) 성탄절 한·미 동시 휴장 후 주말(12/26~27) 휴장. 차기 KRX는 12/28(월) 09:00 KST 개장 예정.",
+    "source_ids": [
+      "KR25_EF_FX_CLOSE",
+      "US25_EF_CN_CLOSE",
+      "US25_EF_JP_CLOSE"
+    ]
+  },
+  "summary": "2026-12-26(토) 03:00 KST 기준 전일(12/25 성탄절) 한·미 증시 동시 휴장으로 신규 KRX·미국 정규장 거래가 없었다(직전 KRX 완료 거래일 2026-12-24 유지, 누적 31거래일·62행). 전일(12/25 12:18 KST 보고서 이후) 새로 확인된 차기 12/28(월) 국내장 체크 포인트는 세 가지다. ① 국민연금 기금운용위원회가 내년 한시적 전략적자산배분(SAA) 확대(±6%p)를 종료하고 국내주식 SAA를 ±4%p로 낮춰 내년도 국내주식 투자 상한을 28.8%→26.8%(-2%p)로 축소하는 한편 전략적 환헤지·한은 650억달러 FX 스와프를 1년 연장하고 환중립 성과평가를 도입했다(12/25 12:59 KST). ② 성탄절에도 개장한 일본 닛케이225(-0.61%)와 중국 상하이(-0.73%)·선전(-2.09%) 증시가 트럼프 대통령의 대중 반도체 수출통제 현대화법 서명 예고 여파로 하락(중국 반도체 소재·장비 지수 장중 -4%·창신메모리 -1%대)했다. ③ 서울 외환시장은 25일 주간 거래 '제로'(1,334.10원 대체 고시) 후 야간 1,337.00원(전일 주간 종가 대비 +1.60원)에서 한산하게 마감했으며, DRAMeXchange 신규 현물 업데이트는 없었다.",
+  "us_current": {
+    "session_date": "2026-12-25",
+    "status": "holiday",
+    "as_of": "2026-12-26T02:59:40+09:00",
+    "regular_session_close_kst": "2026-12-26T06:00:00+09:00",
+    "attribution_boundary": "12/25(금) 미국 증시는 성탄절 휴장이었다. 직전 완료된 미국 조기폐장 세션은 12/24(12/25 03:00 KST 마감: SOX -0.90%·NVDA +0.72%·MU -1.41%·S&P500 +0.71%)이며, 12/25 오후~밤 확인된 국민연금 국내주식 상한 축소·아시아 반도체 약세·야간 원/달러 소폭 반등은 모두 차기 12/28(월) KRX 개장 신호로만 기록한다.",
+    "metrics": []
+  },
+  "market_context": [
+    {
+      "id": "KR_NPS_DOMESTIC_EQUITY_CAP",
+      "value": 26.8,
+      "unit": "percent",
+      "session_date": "2026-12-25",
+      "observed_at": "2026-12-25T12:59:00+09:00",
+      "available_at": "2026-12-25T12:59:00+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR25_EF_NPS_CAP"
+      ],
+      "predetermined": false,
+      "note": "국민연금 기금위 내년 국내주식 투자 상한 28.8%→26.8%(-2%p) 축소(목표 20.8%+SAA ±4%p+TAA ±2%p). 전략적 환헤지·한은 650억달러 스와프 1년 연장 병행."
+    },
+    {
+      "id": "CN_SHCOMP_RETURN",
+      "value": -0.73,
+      "unit": "percent",
+      "session_date": "2026-12-25",
+      "observed_at": "2026-12-25T16:00:00+09:00",
+      "available_at": "2026-12-25T18:15:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US25_EF_CN_CLOSE"
+      ],
+      "predetermined": false,
+      "level": 3557.74,
+      "note": "성탄절 개장 중국 상하이 -0.73%·선전 -2.09%(1,961.50). 미 칩 통제법 서명 예고에 반도체 소재·장비 약세."
+    },
+    {
+      "id": "JP_NIKKEI225_RETURN",
+      "value": -0.61,
+      "unit": "percent",
+      "session_date": "2026-12-25",
+      "observed_at": "2026-12-25T15:30:00+09:00",
+      "available_at": "2026-12-25T17:42:00+09:00",
+      "status": "final_after_kr_close",
+      "source_ids": [
+        "US25_EF_JP_CLOSE"
+      ],
+      "predetermined": false,
+      "level": 60245.04,
+      "note": "토픽스 -0.37%(3,910.96). 미·중 반도체 수출 갈등 우려 반영."
+    },
+    {
+      "id": "USDKRW_NIGHT_CLOSE",
+      "value": 1337.0,
+      "unit": "krw_per_usd",
+      "session_date": "2026-12-25",
+      "observed_at": "2026-12-25T21:21:00+09:00",
+      "available_at": "2026-12-25T23:26:00+09:00",
+      "status": "reported",
+      "source_ids": [
+        "KR25_EF_FX_NIGHT",
+        "KR25_EF_FX_CLOSE"
+      ],
+      "predetermined": false,
+      "note": "12/25 주간 거래 '제로'(1,334.10원 대체 고시) 후 야간 1,337.00원 소량 체결(+1.60원 vs 12/24 주간 종가 1,335.40원)."
+    },
+    {
+      "id": "DRAM_CONTRACT_CHANGE",
+      "value": null,
+      "unit": "percent",
+      "session_date": null,
+      "observed_at": "2026-12-26T02:59:40+09:00",
+      "available_at": null,
+      "status": "unavailable",
+      "source_ids": [
+        "MEM25_DRAMEXCHANGE"
+      ],
+      "predetermined": false,
+      "missing_reason": "12/25 성탄절로 DRAMeXchange 신규 현물(최근 Dec.24 -0.67% $49.167)·계약가격 업데이트 없음."
+    }
+  ],
+  "equities": [],
+  "cross_stock_comparison": "12/25 성탄절 휴장으로 신규 KRX 주가는 없다(직전 12/24 종가: 삼성전자 183,700원 +1.60%, SK하이닉스 1,178,000원 +0.08% 유지). 국민연금 내년 국내주식 상한 축소(28.8%→26.8%)는 시총 비중이 큰 두 종목의 향후 연기금 리밸런싱 여유폭을 줄이는 공통 변수이며, 중국 증시 반도체·장비 약세와 12/24 미국장 MU -1.41%·DDR5 현물 4일째 하락은 차기 12/28 개장 시 단기 점검 대상이다.",
+  "next_kr_signals": [
+    {
+      "factor_id": "F06_INSTITUTION_FLOW",
+      "direction": "negative",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-25T12:59:00+09:00",
+      "new_or_repeated": "new",
+      "reason": "국민연금 기금운용위원회가 내년부터 한시적 SAA 확대(±6%p)를 종료하고 국내주식 허용 범위를 ±4%p로 축소해 국내주식 투자 상한을 28.8%에서 26.8%(-2%p)로 낮춘다고 발표해 연초 연기금 수급 상단 경계감이 생겼다.",
+      "counterevidence": "목표 비중 상단 조정은 즉각적인 기계적 매도를 뜻하지 않으며, 정부 39조4천억 미래대응기금의 지수 대형주 유입 기대가 맞서고 있어 순매수 전환 속도를 단정할 수 없다.",
+      "source_ids": [
+        "KR25_EF_NPS_CAP"
+      ]
+    },
+    {
+      "id": "F12_POLICY",
+      "direction": "negative",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-25T18:15:00+09:00",
+      "new_or_repeated": "repeated",
+      "reason": "성탄절 휴장 중 개장한 일본(닛케이 -0.61%)과 중국(선전 -2.09%·반도체 소재/장비 장중 -4% 급락)이 트럼프 대통령의 대중 반도체 수출통제 현대화법 서명 예고 여파로 동반 하락해 12/28 아시아 반도체 심리 부담이 확인됐다.",
+      "counterevidence": "트럼프 대통령이 법안 세부사항 상당 부분이 대통령 재량에 달렸다고 언급해(12/25 11:54 KST) 실제 집행 강도와 중국 기존 팹 예외 적용 범위에 따라 영향이 달라질 수 있다.",
+      "source_ids": [
+        "US25_EF_CN_CLOSE",
+        "US25_EF_JP_CLOSE"
+      ]
+    },
+    {
+      "id": "F04_FX",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "low",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-25T23:26:00+09:00",
+      "new_or_repeated": "new",
+      "reason": "국민연금 전략적 환헤지 및 한은과의 650억달러 FX 스와프 1년 연장이 원화 안정 요인인 반면, 25일 야간 서울환시에서는 한산한 거래 속 1,337.00원으로 12/24 주간 종가(1,335.40원) 대비 소폭 올랐다.",
+      "counterevidence": "성탄절 주간 거래량이 '제로'였고 야간 체결도 극히 적어 연휴 이후 정상 장세의 방향성으로 해석하기 어렵다.",
+      "source_ids": [
+        "KR25_EF_NPS_CAP",
+        "KR25_EF_FX_NIGHT",
+        "KR25_EF_FX_CLOSE"
+      ]
+    }
+  ],
+  "shorts_candidates": [],
+  "sources": [
+    {
+      "id": "KR25_EF_NPS_CAP",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451329",
+      "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소 | 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-25T12:59:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US25_EF_JP_CLOSE",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451332",
+      "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합 | 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-25T17:42:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR25_EF_FX_CLOSE",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451333",
+      "title": "[외환-마감] 성탄절 환시는 개점휴업…거래 제로 | 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-25T17:54:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "US25_EF_CN_CLOSE",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451334",
+      "title": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓ | 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-25T18:15:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "KR25_EF_FX_NIGHT",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451335",
+      "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대 | 연합인포맥스",
+      "publisher": "연합인포맥스",
+      "published_at": "2026-12-25T23:26:00+09:00",
+      "source_type": "news_wire"
+    },
+    {
+      "id": "MEM25_DRAMEXCHANGE",
+      "url": "https://www.dramexchange.com/",
+      "title": "DRAMeXchange DRAM Spot Price & DXI (latest update Dec.24 2026 18:10 GMT+8)",
+      "publisher": "DRAMeXchange (TrendForce)",
+      "published_at": "2026-12-24T19:10:00+09:00",
+      "source_type": "market_data"
+    }
+  ],
+  "limitations": [
+    "12/25(금) 성탄절 한·미 동시 휴장 및 12/26(토) 주말 휴장으로 새 국내 정규장이 없어 equities=[] 및 status=no_new_session으로 기록하고 누적 31거래일·62행을 유지했다.",
+    "12/25 서울 외환시장 주간 거래는 체결 없이 전일 야간 종가(1,334.10원)로 대체 고시됐으며 야간 체결도 극히 제한적이었다.",
+    "DRAMeXchange 신규 현물 업데이트 및 DRAM 월간 계약가격 발표는 없어 DRAM_CONTRACT_CHANGE는 null로 남겼다."
+  ]
+}

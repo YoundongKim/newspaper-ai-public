@@ -4,1373 +4,227 @@
     "full_article_text_exported": false,
     "summaries_independently_written": true
   },
-  "report_date": "2026-12-25",
-  "as_of": "2026-12-25T12:18:36+09:00",
+  "report_date": "2026-12-26",
+  "as_of": "2026-12-26T02:59:40+09:00",
   "run_kind": "scheduled",
-  "status": "complete",
+  "status": "no_new_session",
   "kr_trade_date": "2026-12-24",
   "us_previous_completed_trade_date": "2026-12-23",
-  "is_new_kr_session": true,
-  "scheduled_cutoff": "2026-12-25T03:00:00+09:00",
+  "is_new_kr_session": false,
+  "scheduled_cutoff": "2026-12-26T03:00:00+09:00",
   "timing": {
-    "research_start": "2026-12-25T12:18:32+09:00",
-    "research_as_of": "2026-12-25T12:18:36+09:00",
-    "delay_note": "2026-12-25(금) 성탄절 공휴일 12:13 KST 이후 실행(정기 03:00 대비 지연 실행으로 실제 조사 기준시각 기록). 직전 완료 KRX 정규장은 어제인 2026-12-24(목)이며 이를 선행한 완료 미국 정규장은 2026-12-23(수, 12/24 06:00 KST 마감)다. 12/24 국내장 마감 후 열린 12/24 미국 성탄이브 조기폐장 세션(13:00 ET = 12/25 03:00 KST 마감)은 이미 종료(closed)됐고 오늘(12/25)은 한·미 모두 성탄절 휴장이므로, 12/24 미국 조기폐장 결과·트럼프 대통령 수출통제법 서명 선회 및 12/25 오전 후속 반응은 차기 12/28(월) 국내장 신호로만 분리했다. 신규 KRX 거래일(2026-12-24) 2종목을 추가해 누적 31거래일·62행이 된다."
+    "research_start": "2026-12-26T02:59:40+09:00",
+    "research_as_of": "2026-12-26T02:59:40+09:00",
+    "note": "토요일 03:00 KST 정기 실행. 어제(12/25 금·성탄절)는 한·미 증시 모두 휴장해 신규 국내 정규장이 없으므로 직전 완료 KRX 거래일 2026-12-24를 유지한다(중복 집계 없음, 누적 31거래일·62행). 미국도 12/25 성탄절 휴장 상태였으며 12/25 오후~밤 새로 확인된 국민연금 국내주식 상한 축소·일중 증시 반응·야간 환율만 차기 12/28(월) 국내장 신호로 기록했다."
   },
   "market_calendar": {
-    "kr_regular_open": "2026-12-24T09:00:00+09:00",
-    "kr_regular_close": "2026-12-24T15:30:00+09:00",
-    "kr_session_note": "12/24(목) KRX 정상 개장·마감. 12/25(금) 성탄절·12/26~27 주말 휴장 후 12/28(월) 09:00 KRX 개장 예정(12월 말 배당 매수 시한 부근).",
-    "us_prior_regular_open": "2026-12-23T23:30:00+09:00",
-    "us_prior_regular_close": "2026-12-24T06:00:00+09:00",
-    "us_current_regular_open": "2026-12-24T23:30:00+09:00",
-    "us_current_regular_close_kst": "2026-12-25T03:00:00+09:00",
+    "kr_status": "weekend_after_christmas_holiday",
+    "kr_last_regular_open": "2026-12-24T09:00:00+09:00",
+    "kr_last_regular_close": "2026-12-24T15:30:00+09:00",
+    "kr_next_regular_open": "2026-12-28T09:00:00+09:00",
+    "us_latest_regular_open": "2026-12-24T23:30:00+09:00",
+    "us_latest_regular_close": "2026-12-25T03:00:00+09:00",
+    "us_status_at_as_of": "holiday",
+    "us_next_regular_open": "2026-12-28T23:30:00+09:00",
     "us_eastern_offset": "-05:00",
     "us_dst": false,
+    "note": "12/25(금) 성탄절 한·미 동시 휴장 후 주말(12/26~27) 휴장. 차기 KRX는 12/28(월) 09:00 KST 개장 예정.",
     "source_ids": [
-      "KR24_EINFOMAX_CLOSE",
-      "US23_EINFOMAX_WATCH",
-      "US24_EINFOMAX_STOCK"
+      "KR25_EF_FX_CLOSE",
+      "US25_EF_CN_CLOSE",
+      "US25_EF_JP_CLOSE"
     ]
   },
-  "summary": "2026-12-24(목) 성탄이브 KRX 정규장은 선행 12/23 미국장 반등(SOX +1.74%·NVDA +4.36%·트럼프 대통령의 대중 반도체 수출통제법 거부권 시사)과 개장 전 발표된 미·중 무역휴전 6개월 연장(08:45 KST), 정부 39조4천억 미래대응기금 여유자금의 지수 대형주 유입 기대 속 기관의 대규모 순매수(+1조5,423억~+1조7,874억원)에 힘입어 코스피가 +0.44%(5,246.43) 상승 마감했다. 다만 연말 코스피 거래대금이 연중 최저(10조4,000억원)로 줄어든 가운데 하루 만에 순매도로 복귀한 외국인(-3,937억~-4,073억원)과 개인(-1조1,799억~-1조1,824억원)이 매도 우위를 보였고 피지컬 AI(현대차 +3.16% 등)로 순환매가 확산되며 반도체 투톱의 명암이 갈렸다. 삼성전자는 기관 +5,540억원 순매수에 힘입어 183,700원(+1.60%)으로 오른 반면, SK하이닉스는 개장 전 AI·반도체 외부 펀드 최대 100억달러(13조4천억) 출자 공시·대법원 최태원 회장 이혼소송 마무리(11:26 KST)·기관 +4,577억원 순매수에도 외국인 -1,603억원 매도와 전일 MU 약보합(-0.37%)·DDR5 현물 약세 속에 1,178,000원(+0.08%) 강보합에 그쳤다. 한편 KRX 마감 뒤 19:10 KST DDR5 현물가 4일째 하락(-0.67%, $49.167), 12/24 미국 조기폐장(13:00 ET) 막판 트럼프 대통령의 대중 반도체 수출통제법 서명 선회(거부권 불행사 → 3대 지수 산타랠리 속 SOX -0.90%·MU -1.41% 역행) 및 중국 대사관 경고(12/25 07:24 KST)·대통령 재량 발언(11:54 KST)은 휴장 뒤 차기 12/28 KRX 신호다.",
+  "summary": "2026-12-26(토) 03:00 KST 기준 전일(12/25 성탄절) 한·미 증시 동시 휴장으로 신규 KRX·미국 정규장 거래가 없었다(직전 KRX 완료 거래일 2026-12-24 유지, 누적 31거래일·62행). 전일(12/25 12:18 KST 보고서 이후) 새로 확인된 차기 12/28(월) 국내장 체크 포인트는 세 가지다. ① 국민연금 기금운용위원회가 내년 한시적 전략적자산배분(SAA) 확대(±6%p)를 종료하고 국내주식 SAA를 ±4%p로 낮춰 내년도 국내주식 투자 상한을 28.8%→26.8%(-2%p)로 축소하는 한편 전략적 환헤지·한은 650억달러 FX 스와프를 1년 연장하고 환중립 성과평가를 도입했다(12/25 12:59 KST). ② 성탄절에도 개장한 일본 닛케이225(-0.61%)와 중국 상하이(-0.73%)·선전(-2.09%) 증시가 트럼프 대통령의 대중 반도체 수출통제 현대화법 서명 예고 여파로 하락(중국 반도체 소재·장비 지수 장중 -4%·창신메모리 -1%대)했다. ③ 서울 외환시장은 25일 주간 거래 '제로'(1,334.10원 대체 고시) 후 야간 1,337.00원(전일 주간 종가 대비 +1.60원)에서 한산하게 마감했으며, DRAMeXchange 신규 현물 업데이트는 없었다.",
   "us_current": {
-    "session_date": "2026-12-24",
-    "status": "closed",
-    "as_of": "2026-12-25T12:04:30+09:00",
-    "regular_session_open_kst": "2026-12-24T23:30:00+09:00",
-    "regular_session_close_kst": "2026-12-25T03:00:00+09:00",
-    "attribution_boundary": "12/24 미국 정규장은 크리스마스이브 13:00 ET(12/25 03:00 KST) 조기 폐장했으며 오늘(12/25)은 한·미 모두 성탄절 휴장이다. 따라서 12/24 미국장 결과(S&P500 +0.71%·나스닥 +0.63%·SOX -0.90%·NVDA +0.72%·MU -1.41%), 장 막판 트럼프 대통령의 대중 반도체 수출통제법 서명 선언(12/25 03:18 KST), 주미 중국대사관의 단호한 대응 경고(07:24 KST), 트럼프 대통령의 '법안 세부사항 대통령 재량' 완화성 발언(11:54 KST)은 모두 12/24 KRX 마감 뒤 사건으로 12/28 이후 국내장 신호다.",
-    "metrics": [
-      {
-        "id": "US_SOX_RETURN",
-        "value": -0.9,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T04:15:59+09:00",
-        "available_at": "2026-12-25T03:43:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_SOX",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "전일(12/23) 종가 9,831.27 대비 성탄이브 13:00 ET 조기폐장 -0.90%(인포맥스 -0.90%). 트럼프 대통령 수출통제법 서명 선회 영향.",
-        "level": 9743.25
-      },
-      {
-        "id": "US_SOXX_ETF_RETURN",
-        "value": -0.96,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:00:00+09:00",
-        "available_at": "2026-12-25T03:00:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_SOXX_ETF"
-        ],
-        "predetermined": false,
-        "note": "전일 종가 $143.13 대비 13:00 ET 조기폐장 종가.",
-        "level": 141.76
-      },
-      {
-        "id": "US_NASDAQ_RETURN",
-        "value": 0.63,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T04:15:59+09:00",
-        "available_at": "2026-12-25T03:43:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_NASDAQ_COMPOSITE",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "전일 종가 25,028.96 대비 +0.63%(+158.19p). 산타랠리 첫날 상승.",
-        "level": 25187.15
-      },
-      {
-        "id": "US_SP500_RETURN",
-        "value": 0.71,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:41:06+09:00",
-        "available_at": "2026-12-25T03:43:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_SP500",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "전일 종가 7,378.44 대비 +0.71%(+52.49p).",
-        "level": 7430.93
-      },
-      {
-        "id": "US_DOW_RETURN",
-        "value": 0.86,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:50:51+09:00",
-        "available_at": "2026-12-25T03:43:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_DOW",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "전일 종가 50,106.46 대비 +0.86%(+432.69p).",
-        "level": 50539.15
-      },
-      {
-        "id": "US_NVDA_RETURN",
-        "value": 0.72,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:00:00+09:00",
-        "available_at": "2026-12-25T03:00:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_NVDA",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "장중 +2%대 상승폭을 줄여 +0.72%($141.83) 마감.",
-        "level": 141.83
-      },
-      {
-        "id": "US_MU_RETURN",
-        "value": -1.41,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:00:01+09:00",
-        "available_at": "2026-12-25T03:00:01+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_MU",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "전일 $771.03 대비 -1.41%($760.19) 하락.",
-        "level": 760.19
-      },
-      {
-        "id": "US_AMD_RETURN",
-        "value": -1.34,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:00:01+09:00",
-        "available_at": "2026-12-25T03:00:01+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_AMD",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "전일 $487.62 대비 -1.34%($481.10) 하락.",
-        "level": 481.1
-      },
-      {
-        "id": "US_AVGO_RETURN",
-        "value": -0.32,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:00:01+09:00",
-        "available_at": "2026-12-25T03:00:01+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_AVGO"
-        ],
-        "predetermined": false,
-        "note": "전일 $399.65 대비 -0.32%($398.38) 약보합.",
-        "level": 398.38
-      },
-      {
-        "id": "US_TSM_ADR_RETURN",
-        "value": -0.5,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:00:02+09:00",
-        "available_at": "2026-12-25T03:00:02+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_TSM",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "전일 $349.85 대비 -0.50%($348.11) 하락.",
-        "level": 348.11
-      },
-      {
-        "id": "US_VIX_CLOSE",
-        "value": 14.82,
-        "unit": "index",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:15:00+09:00",
-        "available_at": "2026-12-25T03:15:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "Q_VIX",
-          "US24_EINFOMAX_STOCK"
-        ],
-        "predetermined": false,
-        "note": "전일 15.68 대비 -5.48% 하락한 14.82 마감."
-      },
-      {
-        "id": "DXY",
-        "value": 106.114,
-        "unit": "index",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T06:00:00+09:00",
-        "available_at": "2026-12-25T08:13:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US24_EINFOMAX_FX",
-          "Q_DXY"
-        ],
-        "predetermined": false,
-        "note": "연합인포맥스 24일 16:00 ET 마감가 106.114(-0.220%). Yahoo 종가 106.064."
-      },
-      {
-        "id": "US_10Y_TREASURY",
-        "value": 5.03,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T04:00:00+09:00",
-        "available_at": "2026-12-25T06:50:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US24_EINFOMAX_BOND",
-          "Q_TNX"
-        ],
-        "predetermined": false,
-        "note": "미 채권시장 14:00 ET 조기마감 기준 인포맥스 5.030%(+0.20bp)·Yahoo 5.028%."
-      },
-      {
-        "id": "WTI_RETURN",
-        "value": -0.44,
-        "unit": "percent",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T03:44:59+09:00",
-        "available_at": "2026-12-25T04:04:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US24_EINFOMAX_OIL",
-          "Q_WTI"
-        ],
-        "predetermined": false,
-        "note": "WTI 2월물 $80.93(-0.44%)로 12/16 이후 최저치 마감(인포맥스 4451304).",
-        "level": 80.93
-      },
-      {
-        "id": "USDKRW_NIGHT_INTRADAY",
-        "value": 1334.1,
-        "unit": "krw_per_usd",
-        "session_date": "2026-12-24",
-        "observed_at": "2026-12-25T07:00:00+09:00",
-        "available_at": "2026-12-25T09:41:00+09:00",
-        "status": "final",
-        "source_ids": [
-          "US24_EINFOMAX_FX_KR",
-          "Q_USDKRW"
-        ],
-        "predetermined": false,
-        "note": "12/25 오전 7시 뉴욕장 종가 1,334.10원(인포맥스 4451321). Yahoo 12:04 KST 기준 1,333.10원."
-      }
-    ],
-    "notable_events": [
-      "12/24 19:10 KST DRAMeXchange DDR5 16Gb 현물가 -0.67%($49.167, 4거래일 연속 하락), DXI 928,996.40(-0.74%) 발표.",
-      "12/25 03:18 KST(미 조기폐장 막판) 트럼프 대통령, NBC 인터뷰에서 하루 만에 입장을 바꿔 '수출통제 현대화법(매치법 포함)'에 거부권 없이 곧 서명하겠다고 표명 → 3대 지수 산타랠리(+0.63%~+0.86%) 속 필라델피아반도체 -0.90%·MU -1.41%·AMD -1.34% 하락.",
-      "12/25 07:24 KST 주미 중국대사관, X에 외교부 대변인 성명을 리트윗하며 법안 입법 절차를 멈추지 않으면 단호한 대응 조치를 취하겠다고 경고.",
-      "12/25 09:20 KST 키움증권·한국은행 인용 보도로 내년 1분기 삼성전자·SK하이닉스 성과급 세전 60조원 전망 및 달러 네고 공급 변수 부각.",
-      "12/25 11:54 KST 트럼프 대통령, 마러라고에서 대중 칩 통제법에 서명하되 '세부 사항의 상당 부분은 대통령(재량)에 달려 있다'고 언급하며 중국 반발 무마 시도."
-    ]
+    "session_date": "2026-12-25",
+    "status": "holiday",
+    "as_of": "2026-12-26T02:59:40+09:00",
+    "regular_session_close_kst": "2026-12-26T06:00:00+09:00",
+    "attribution_boundary": "12/25(금) 미국 증시는 성탄절 휴장이었다. 직전 완료된 미국 조기폐장 세션은 12/24(12/25 03:00 KST 마감: SOX -0.90%·NVDA +0.72%·MU -1.41%·S&P500 +0.71%)이며, 12/25 오후~밤 확인된 국민연금 국내주식 상한 축소·아시아 반도체 약세·야간 원/달러 소폭 반등은 모두 차기 12/28(월) KRX 개장 신호로만 기록한다.",
+    "metrics": []
   },
   "market_context": [
     {
-      "id": "US_SOX_RETURN",
-      "value": 1.74,
+      "id": "KR_NPS_DOMESTIC_EQUITY_CAP",
+      "value": 26.8,
       "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:29:00+09:00",
-      "status": "final",
+      "session_date": "2026-12-25",
+      "observed_at": "2026-12-25T12:59:00+09:00",
+      "available_at": "2026-12-25T12:59:00+09:00",
+      "status": "reported",
       "source_ids": [
-        "US23_EINFOMAX_STOCK",
-        "Q_SOX"
+        "KR25_EF_NPS_CAP"
       ],
-      "predetermined": true,
-      "level": 9831.27,
-      "note": "트럼프 WSJ 대중 칩 규제법 회의적 입장 여파로 3거래일 만 반등(인포맥스 보도 표기 +1.75%, Yahoo 종가 계산 +1.74%)."
+      "predetermined": false,
+      "note": "국민연금 기금위 내년 국내주식 투자 상한 28.8%→26.8%(-2%p) 축소(목표 20.8%+SAA ±4%p+TAA ±2%p). 전략적 환헤지·한은 650억달러 스와프 1년 연장 병행."
     },
     {
-      "id": "US_SOXX_ETF_RETURN",
-      "value": 1.79,
+      "id": "CN_SHCOMP_RETURN",
+      "value": -0.73,
       "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:00:00+09:00",
-      "status": "final",
+      "session_date": "2026-12-25",
+      "observed_at": "2026-12-25T16:00:00+09:00",
+      "available_at": "2026-12-25T18:15:00+09:00",
+      "status": "final_after_kr_close",
       "source_ids": [
-        "Q_SOXX_ETF"
+        "US25_EF_CN_CLOSE"
       ],
-      "predetermined": true,
-      "level": 143.13,
-      "note": "전일 $140.61 대비 +1.79% 마감."
+      "predetermined": false,
+      "level": 3557.74,
+      "note": "성탄절 개장 중국 상하이 -0.73%·선전 -2.09%(1,961.50). 미 칩 통제법 서명 예고에 반도체 소재·장비 약세."
     },
     {
-      "id": "US_NASDAQ_RETURN",
-      "value": 1.14,
+      "id": "JP_NIKKEI225_RETURN",
+      "value": -0.61,
       "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:29:00+09:00",
-      "status": "final",
+      "session_date": "2026-12-25",
+      "observed_at": "2026-12-25T15:30:00+09:00",
+      "available_at": "2026-12-25T17:42:00+09:00",
+      "status": "final_after_kr_close",
       "source_ids": [
-        "US23_EINFOMAX_STOCK",
-        "Q_NASDAQ_COMPOSITE"
+        "US25_EF_JP_CLOSE"
       ],
-      "predetermined": true,
-      "level": 25028.96,
-      "note": "+282.98p 상승, 25,000선 회복."
-    },
-    {
-      "id": "US_SP500_RETURN",
-      "value": 0.82,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:29:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_STOCK",
-        "Q_SP500"
-      ],
-      "predetermined": true,
-      "level": 7378.44,
-      "note": "+60.37p 마감."
-    },
-    {
-      "id": "US_DOW_RETURN",
-      "value": 0.65,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:29:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_STOCK",
-        "Q_DOW"
-      ],
-      "predetermined": true,
-      "level": 50106.46,
-      "note": "+325.23p 상승, 50,000선 회복."
-    },
-    {
-      "id": "US_NVDA_RETURN",
-      "value": 4.36,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:29:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_STOCK",
-        "Q_NVDA"
-      ],
-      "predetermined": true,
-      "level": 140.81,
-      "note": "트럼프 수출통제법 회의론·스페이스X $250B 구매 보도 영향 급반등."
-    },
-    {
-      "id": "US_MU_RETURN",
-      "value": -0.37,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:00:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "Q_MU"
-      ],
-      "predetermined": true,
-      "level": 771.03,
-      "note": "엔비디아·SOX 반등 속에서도 홀로 약보합 마감."
-    },
-    {
-      "id": "US_AMD_RETURN",
-      "value": 2.52,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:29:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_STOCK",
-        "Q_AMD"
-      ],
-      "predetermined": true,
-      "level": 487.62
-    },
-    {
-      "id": "US_AVGO_RETURN",
-      "value": 2.75,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:29:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_STOCK",
-        "Q_AVGO"
-      ],
-      "predetermined": true,
-      "level": 399.65
-    },
-    {
-      "id": "US_TSM_ADR_RETURN",
-      "value": 0.8,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:00:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "Q_TSM"
-      ],
-      "predetermined": true,
-      "level": 349.85
-    },
-    {
-      "id": "US_VIX_CLOSE",
-      "value": 15.68,
-      "unit": "index",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T06:00:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "Q_VIX"
-      ],
-      "predetermined": true,
-      "note": "전일 17.35 대비 -9.63% 하락."
-    },
-    {
-      "id": "DXY",
-      "value": 106.348,
-      "unit": "index",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T08:25:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_FX",
-        "Q_DXY"
-      ],
-      "predetermined": true,
-      "note": "11월 근원 PCE +3.4%·3Q GDP +4.3% 영향 +0.22% 강세(Yahoo 106.37)."
-    },
-    {
-      "id": "US_10Y_TREASURY",
-      "value": 5.028,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T05:00:00+09:00",
-      "available_at": "2026-12-24T08:15:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_BOND",
-        "Q_TNX"
-      ],
-      "predetermined": true,
-      "note": "+1.70bp 상승. 슈퍼코어 PCE 전년비 +3.8%로 2년 8개월 최고."
-    },
-    {
-      "id": "US_2Y_TREASURY",
-      "value": 4.865,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T05:00:00+09:00",
-      "available_at": "2026-12-24T08:15:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_BOND"
-      ],
-      "predetermined": true,
-      "note": "+2.20bp 상승(10Y-2Y 스프레드 +16.30bp)."
-    },
-    {
-      "id": "WTI_RETURN",
-      "value": -3.62,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-24T06:00:00+09:00",
-      "available_at": "2026-12-24T07:08:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "US23_EINFOMAX_OIL",
-        "Q_WTI"
-      ],
-      "predetermined": true,
-      "level": 81.29,
-      "note": "트럼프 이란 즉각 공격 부인 및 미 원유재고 +82.8만배럴 증가에 -$3.05 급락."
+      "predetermined": false,
+      "level": 60245.04,
+      "note": "토픽스 -0.37%(3,910.96). 미·중 반도체 수출 갈등 우려 반영."
     },
     {
       "id": "USDKRW_NIGHT_CLOSE",
       "value": 1337.0,
       "unit": "krw_per_usd",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T07:00:00+09:00",
-      "available_at": "2026-12-24T09:26:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "KR24_EINFOMAX_FX_MORN"
-      ],
-      "predetermined": true,
-      "note": "12/24 오전 7시 뉴욕장 종가, 전일 서울 종가 대비 -1.90원(인포맥스 4451169)."
-    },
-    {
-      "id": "DRAM_DDR5_16GBIT_4800_5600_SPOT_SESSION_CHANGE",
-      "value": -1.33,
-      "unit": "percent",
-      "session_date": "2026-12-23",
-      "observed_at": "2026-12-23T19:10:00+09:00",
-      "available_at": "2026-12-23T19:10:00+09:00",
-      "status": "published_snapshot",
-      "source_ids": [
-        "MEM24_DRAMEXCHANGE"
-      ],
-      "predetermined": true,
-      "level": 49.5,
-      "note": "직전 KRX 마감 뒤(12/23 19:10 KST) 갱신돼 12/24 국내장 개장 전 선행 반영된 DDR5 16Gb 현물가($49.500)."
-    },
-    {
-      "id": "KOSPI_OPEN_RETURN",
-      "value": 1.34,
-      "unit": "percent",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T09:00:00+09:00",
-      "available_at": "2026-12-24T09:03:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "KR24_EINFOMAX_CLOSE"
-      ],
-      "predetermined": false,
-      "level": 5293.32
-    },
-    {
-      "id": "KOSPI_RETURN",
-      "value": 0.44,
-      "unit": "percent",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T15:30:00+09:00",
-      "available_at": "2026-12-24T16:08:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "KR24_EINFOMAX_CLOSE",
-        "KR24_ETODAY_CLOSE"
-      ],
-      "predetermined": false,
-      "level": 5246.43,
-      "note": "전일 5,223.44 대비 +22.99p(+0.44%). 시가 5,293.32(+1.34%), 장중 고점 5,297.60, 거래대금 10조4천억(연중 최저)."
-    },
-    {
-      "id": "KOSDAQ_RETURN",
-      "value": -0.45,
-      "unit": "percent",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T15:30:00+09:00",
-      "available_at": "2026-12-24T17:00:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "KR24_ETODAY_CLOSE"
-      ],
-      "predetermined": false,
-      "level": 737.23,
-      "note": "전일 740.53 대비 -3.30p(-0.45%)."
-    },
-    {
-      "id": "KOSPI_FOREIGN_NET",
-      "value": -4073.0,
-      "unit": "krw_100m",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T15:30:00+09:00",
-      "available_at": "2026-12-24T16:08:00+09:00",
+      "session_date": "2026-12-25",
+      "observed_at": "2026-12-25T21:21:00+09:00",
+      "available_at": "2026-12-25T23:26:00+09:00",
       "status": "reported",
       "source_ids": [
-        "KR24_EINFOMAX_CLOSE",
-        "KR24_ETODAY_CLOSE"
+        "KR25_EF_FX_NIGHT",
+        "KR25_EF_FX_CLOSE"
       ],
       "predetermined": false,
-      "note": "연합인포맥스 -4,073억원(이투데이 17:00 KRX 마감 보도 -3,937억원). 전일(23일) 반짝 순매수 후 하루 만에 매도 전환."
-    },
-    {
-      "id": "KOSPI_INSTITUTION_NET",
-      "value": 15423.0,
-      "unit": "krw_100m",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T15:30:00+09:00",
-      "available_at": "2026-12-24T16:08:00+09:00",
-      "status": "reported",
-      "source_ids": [
-        "KR24_EINFOMAX_CLOSE",
-        "KR24_ETODAY_CLOSE"
-      ],
-      "predetermined": false,
-      "note": "연합인포맥스 +1조5,423억원(이투데이 보도 +1조7,874억원). 미래대응기금 여유자금 집행 영향 추정."
-    },
-    {
-      "id": "KOSPI_INDIVIDUAL_NET",
-      "value": -11799.0,
-      "unit": "krw_100m",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T15:30:00+09:00",
-      "available_at": "2026-12-24T16:08:00+09:00",
-      "status": "reported",
-      "source_ids": [
-        "KR24_EINFOMAX_CLOSE"
-      ],
-      "predetermined": false,
-      "note": "연합인포맥스 -1조1,799억원(기타 매체 -1조1,824억)."
-    },
-    {
-      "id": "USDKRW_DAY_CLOSE",
-      "value": 1335.4,
-      "unit": "krw_per_usd",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T15:30:00+09:00",
-      "available_at": "2026-12-24T18:07:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "KR24_EINFOMAX_FX"
-      ],
-      "predetermined": false,
-      "note": "전일 서울장 대비 -3.50원 하락 마감(시가 1,338.30·저가 1,333.00). 수출업체 네고 우위."
-    },
-    {
-      "id": "KR_3Y_KTB_YIELD",
-      "value": 3.456,
-      "unit": "percent",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T15:30:00+09:00",
-      "available_at": "2026-12-24T18:37:00+09:00",
-      "status": "final",
-      "source_ids": [
-        "KR24_EINFOMAX_BOND"
-      ],
-      "predetermined": false,
-      "note": "전일 대비 -0.7bp 하락(3거래일 연속 3.5% 하회). 10년물 3.642%(-1.8bp)."
-    },
-    {
-      "id": "DRAM_DDR5_16GBIT_4800_5600_SPOT_SESSION_CHANGE_POST_CLOSE",
-      "value": -0.67,
-      "unit": "percent",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-24T19:10:00+09:00",
-      "available_at": "2026-12-24T19:10:00+09:00",
-      "status": "published_snapshot",
-      "source_ids": [
-        "MEM24_DRAMEXCHANGE"
-      ],
-      "predetermined": false,
-      "level": 49.167,
-      "note": "KRX 마감 뒤(Dec.24 18:10 GMT+8 = 19:10 KST) 발표로 4거래일 연속 하락($49.167). eTT -0.50%($29.750), DXI -0.74%(928,996.40). 차기 12/28 국내장 신호."
+      "note": "12/25 주간 거래 '제로'(1,334.10원 대체 고시) 후 야간 1,337.00원 소량 체결(+1.60원 vs 12/24 주간 종가 1,335.40원)."
     },
     {
       "id": "DRAM_CONTRACT_CHANGE",
       "value": null,
       "unit": "percent",
-      "session_date": "2026-12-24",
-      "observed_at": "2026-12-25T12:18:36+09:00",
-      "available_at": "2026-12-25T12:18:36+09:00",
+      "session_date": null,
+      "observed_at": "2026-12-26T02:59:40+09:00",
+      "available_at": null,
       "status": "unavailable",
-      "missing_reason": "2026-12-24~25 기준 신규 DRAM 월간 계약가격 발표 없음.",
       "source_ids": [
-        "MEM24_DRAMEXCHANGE"
+        "MEM25_DRAMEXCHANGE"
       ],
-      "predetermined": false
+      "predetermined": false,
+      "missing_reason": "12/25 성탄절로 DRAMeXchange 신규 현물(최근 Dec.24 -0.67% $49.167)·계약가격 업데이트 없음."
     }
   ],
-  "equities": [
+  "equities": [],
+  "cross_stock_comparison": "12/25 성탄절 휴장으로 신규 KRX 주가는 없다(직전 12/24 종가: 삼성전자 183,700원 +1.60%, SK하이닉스 1,178,000원 +0.08% 유지). 국민연금 내년 국내주식 상한 축소(28.8%→26.8%)는 시총 비중이 큰 두 종목의 향후 연기금 리밸런싱 여유폭을 줄이는 공통 변수이며, 중국 증시 반도체·장비 약세와 12/24 미국장 MU -1.41%·DDR5 현물 4일째 하락은 차기 12/28 개장 시 단기 점검 대상이다.",
+  "next_kr_signals": [
     {
-      "ticker": "005930",
-      "company": "삼성전자",
-      "kr_trade_date": "2026-12-24",
-      "price": {
-        "venue": "KRX",
-        "session": "regular_close",
-        "currency": "KRW",
-        "previous_close": 180800,
-        "open": 184100,
-        "close": 183700,
-        "high": 185000,
-        "low": 181600,
-        "return_pct": 1.6,
-        "gap_return_pct": 1.83,
-        "intraday_return_pct": -0.22,
-        "excess_vs_kospi_pct": 1.16,
-        "volume_shares": 11210688,
-        "source_ids": [
-          "KR24_HK_005930",
-          "KR24_EINFOMAX_CLOSE",
-          "KR24_ETODAY_CLOSE",
-          "Q_KR_005930"
-        ],
-        "nxt_note": "한국경제 KRX 정규장 표기 거래량 11,210,688주(거래대금 2,057,287백만원); Yahoo 1d 12,222,643주·5m 합산 9,168,521주와 집계 범위 차이 존재."
-      },
-      "summary": "삼성전자는 24일 개장 전 미·중 무역휴전 6개월 연장 합의와 간밤 뉴욕증시 반도체 급반등(SOX +1.74%·NVDA +4.36%)에 힘입어 184,100원(+1.83%)으로 갭상승 출발한 뒤, 기관 +5,540억원(미래대응기금 집행 기대 등) 순매수가 외국인 -958억원(삼성전자우 -533억원 별도) 매도를 압도하며 183,700원(+1.60%, KOSPI 대비 +1.16%p)으로 마감했다.",
-      "top_driver_ids": [
-        "F06_INSTITUTION_FLOW",
-        "F01_US_SEMI",
-        "F12_POLICY"
-      ],
-      "factor_assessments": [
-        {
-          "factor_id": "F06_INSTITUTION_FLOW",
-          "relation": "candidate_driver",
-          "direction": "positive",
-          "confidence": "high",
-          "evidence_type": "reported_interpretation",
-          "event_window": "during_kr",
-          "event_at": "2026-12-24T15:30:00+09:00",
-          "new_or_repeated": "repeated",
-          "reason": "기관이 유가증권시장 +1조5,423억~+1조7,874억원을 순매수하는 가운데 삼성전자를 5,540억원 집중 매수하며 지수와 주가 상승을 주도했다. 시장에서는 전날 개시된 미래대응기금 여유자금이 연기금투자풀을 통해 지수 대형주 중심으로 집행되고 있다는 해석이 이어졌다.",
-          "counterevidence": "연말 코스피 거래대금이 10조4,000억원(연중 최저)으로 줄어든 가운데 시초가 184,100원(+1.83%) 대비 종가 183,700원(+1.60%)으로 장중 소폭 밀렸으며(+1.60%는 사실상 갭 상승분 유지), 외국인(-958억)과 개인(코스피 -1조1,799억) 매도세 속에 185,000원 위 안착에는 실패했다.",
-          "source_ids": [
-            "KR24_EINFOMAX_FUND",
-            "KR24_EINFOMAX_CLOSE",
-            "KR24_ETODAY_CLOSE"
-          ]
-        },
-        {
-          "factor_id": "F01_US_SEMI",
-          "relation": "candidate_driver",
-          "direction": "positive",
-          "confidence": "medium",
-          "evidence_type": "reported_interpretation",
-          "event_window": "pre_kr_open",
-          "event_at": "2026-12-24T06:29:00+09:00",
-          "new_or_repeated": "new",
-          "reason": "간밤(12/23) 뉴욕증시에서 트럼프 대통령의 대중 수출통제법 거부권 시사(WSJ)와 스페이스X $250B 구매 보도 여파로 SOX(+1.74%)·NVDA(+4.36%)·AVGO(+2.75%)·AMD(+2.52%)가 3일 만에 반등하면서 개장 직후 +1.83% 갭상승의 발판을 마련했다.",
-          "counterevidence": "같은 날 미국 메모리 대표주 마이크론(MU)은 -0.37%로 약보합에 머물렀으며, 장 마감 뒤 열린 12/24 미국 조기폐장에서는 트럼프 대통령이 수출통제법 서명 의사로 선회하면서 SOX(-0.90%)·MU(-1.41%)가 하루 만에 다시 내렸다.",
-          "source_ids": [
-            "US23_EINFOMAX_STOCK",
-            "US23_EINFOMAX_WATCH",
-            "Q_MU",
-            "US24_EINFOMAX_SIGN"
-          ]
-        },
-        {
-          "factor_id": "F12_POLICY",
-          "relation": "candidate_driver",
-          "direction": "positive",
-          "confidence": "medium",
-          "evidence_type": "observed",
-          "event_window": "pre_kr_open",
-          "event_at": "2026-12-24T08:45:00+09:00",
-          "new_or_repeated": "new",
-          "reason": "08:45 KST 보도된 베선트 미 재무장관·그리어 USTR 대표의 미·중 무역휴전('부산 합의') 내년 7월 10일까지 6개월 연장 발표가 개장 전 관세·무역 충돌 우려를 완화해 대형주 위험선호 회복에 기여했다.",
-          "counterevidence": "무역휴전 연장 합의에는 첨단 AI 반도체 수출통제나 희토류 핵심 사안이 포함되지 않았고, 12/25 03:18 KST 트럼프 대통령이 수출통제법 서명을 공식화하며 주미 중국대사관이 반발(07:24 KST)해 차기 장 불확실성이 다시 커졌다.",
-          "source_ids": [
-            "KR24_EINFOMAX_TRUCE",
-            "KR24_EINFOMAX_CLOSE",
-            "US24_EINFOMAX_SIGN",
-            "US25_EINFOMAX_CN"
-          ]
-        },
-        {
-          "factor_id": "F05_FOREIGN_FLOW",
-          "relation": "countervailing",
-          "direction": "negative",
-          "confidence": "medium",
-          "evidence_type": "observed",
-          "event_window": "during_kr",
-          "event_at": "2026-12-24T15:30:00+09:00",
-          "new_or_repeated": "new",
-          "reason": "전날 14거래일 만에 순매수로 돌아섰던 외국인이 하루 만에 코스피 -3,937억~-4,073억원 순매도로 돌아서며 삼성전자 보통주(-958억원)·삼성전자우(-533억원)를 매도해 장중 추가 상승 탄력을 눌렀다.",
-          "counterevidence": "기관의 +5,540억원 매수 규모가 외국인 매도의 약 5.8배에 달했고 연말 결산 배당기준일(12/28 매수 시한) 접근 요인도 겹쳐 주가는 +1.60%로 코스피(+0.44%)를 상회했다.",
-          "source_ids": [
-            "KR24_ETODAY_CLOSE",
-            "KR24_EINFOMAX_CLOSE"
-          ]
-        },
-        {
-          "factor_id": "F07_MEMORY_CYCLE",
-          "relation": "background",
-          "direction": "negative",
-          "confidence": "low",
-          "evidence_type": "observed",
-          "event_window": "after_kr_close",
-          "event_at": "2026-12-24T19:10:00+09:00",
-          "new_or_repeated": "repeated",
-          "reason": "선행 12/23 DDR5 16Gb 현물가 -1.33%($49.500)에 이어 24일 장 마감 뒤 19:10 KST에도 -0.67%($49.167)로 4거래일 연속 하락해 연휴 후 범용 D램 가격 부담이 누적되고 있다.",
-          "counterevidence": "HBM 중심 장기공급계약 및 내년 초 성과급·설비투자 호황 기반 펀더멘털과는 단기 현물가 흐름이 분리될 수 있다.",
-          "source_ids": [
-            "MEM24_DRAMEXCHANGE",
-            "US25_EINFOMAX_BONUS"
-          ]
-        }
-      ],
-      "features": [
-        {
-          "id": "SEC_FOREIGN_NET",
-          "value": -958.0,
-          "unit": "krw_100m",
-          "session_date": "2026-12-24",
-          "observed_at": "2026-12-24T15:30:00+09:00",
-          "available_at": "2026-12-24T17:00:00+09:00",
-          "status": "reported",
-          "source_ids": [
-            "KR24_ETODAY_CLOSE"
-          ],
-          "predetermined": false,
-          "note": "이투데이 마감 보도 기준 삼성전자 보통주 외국인 -958억원(삼성전자우 -533억원 별도)."
-        },
-        {
-          "id": "SEC_INSTITUTION_NET",
-          "value": 5540.0,
-          "unit": "krw_100m",
-          "session_date": "2026-12-24",
-          "observed_at": "2026-12-24T15:30:00+09:00",
-          "available_at": "2026-12-24T17:00:00+09:00",
-          "status": "reported",
-          "source_ids": [
-            "KR24_ETODAY_CLOSE"
-          ],
-          "predetermined": false,
-          "note": "이투데이 마감 보도 기준 삼성전자 기관 +5,540억원(23~24일 이틀간 약 7,970억원 집중 매수)."
-        }
-      ],
-      "next_checks": [
-        "12/28(월) 성탄절 연휴 후 개장 시 12/24 미국 조기폐장 SOX -0.90%·트럼프 수출통제법 서명 선언('세부사항 대통령 재량' 발언)과 배당기준일 매수 수요 충돌 점검",
-        "DDR5 16Gb 현물가 $49.167(-0.67%, 4일 연속 하락) 추세 전환 여부 확인"
+      "factor_id": "F06_INSTITUTION_FLOW",
+      "direction": "negative",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-25T12:59:00+09:00",
+      "new_or_repeated": "new",
+      "reason": "국민연금 기금운용위원회가 내년부터 한시적 SAA 확대(±6%p)를 종료하고 국내주식 허용 범위를 ±4%p로 축소해 국내주식 투자 상한을 28.8%에서 26.8%(-2%p)로 낮춘다고 발표해 연초 연기금 수급 상단 경계감이 생겼다.",
+      "counterevidence": "목표 비중 상단 조정은 즉각적인 기계적 매도를 뜻하지 않으며, 정부 39조4천억 미래대응기금의 지수 대형주 유입 기대가 맞서고 있어 순매수 전환 속도를 단정할 수 없다.",
+      "source_ids": [
+        "KR25_EF_NPS_CAP"
       ]
     },
     {
-      "ticker": "000660",
-      "company": "SK하이닉스",
-      "kr_trade_date": "2026-12-24",
-      "price": {
-        "venue": "KRX",
-        "session": "regular_close",
-        "currency": "KRW",
-        "previous_close": 1177000,
-        "open": 1201000,
-        "close": 1178000,
-        "high": 1208000,
-        "low": 1171000,
-        "return_pct": 0.08,
-        "gap_return_pct": 2.04,
-        "intraday_return_pct": -1.92,
-        "excess_vs_kospi_pct": -0.36,
-        "volume_shares": 1769312,
-        "source_ids": [
-          "KR24_HK_000660",
-          "KR24_EINFOMAX_CLOSE",
-          "KR24_ETODAY_CLOSE",
-          "Q_KR_000660"
-        ],
-        "nxt_note": "한국경제 KRX 정규장 표기 거래량 1,769,312주(거래대금 2,093,381백만원); Yahoo 1d 1,819,439주·5m 합산 1,547,056주."
-      },
-      "summary": "SK하이닉스는 개장 전 AI·반도체 외부 전문펀드 최대 100억달러(13조4천억원) 출자 공시(08:46 KST), 미·중 무역휴전 6개월 연장(08:45 KST), 직전 미국장 SK하이닉스 ADR +1.72% 반등에 힘입어 1,201,000원(+2.04%)으로 갭상승 출발했으나, 외국인 -1,603억원 매도(삼성전자 -958억 대비 강한 매도 압력)와 직전 MU 약보합(-0.37%)·현대차그룹 등 피지컬 AI로의 순환매 속에 장중 -1.92% 반납하며 기관 +4,577억원 순매수로 1,178,000원(+0.08%) 강보합 마감에 만족했다.",
-      "top_driver_ids": [
-        "F06_INSTITUTION_FLOW",
-        "F05_FOREIGN_FLOW",
-        "F13_CORPORATE"
-      ],
-      "factor_assessments": [
-        {
-          "factor_id": "F06_INSTITUTION_FLOW",
-          "relation": "candidate_driver",
-          "direction": "positive",
-          "confidence": "high",
-          "evidence_type": "observed",
-          "event_window": "during_kr",
-          "event_at": "2026-12-24T15:30:00+09:00",
-          "new_or_repeated": "repeated",
-          "reason": "기관이 SK하이닉스를 4,577억원 순매수(23~24일 이틀 합산 6,343억원)하며 외국인의 집중 매도 물량을 받아내 장중 저점 1,171,000원(-0.51%)에서 하락 전환을 막고 +0.08% 강보합으로 방어했다.",
-          "counterevidence": "4,577억원의 대규모 기관 순매수에도 시초가 +2.04%(1,201,000원)·장중 고점 +2.63%(1,208,000원) 대비 상승분을 거의 전부 반납하며 삼성전자(+1.60%) 대비 -1.52%p 부진했다.",
-          "source_ids": [
-            "KR24_ETODAY_CLOSE",
-            "KR24_EINFOMAX_FUND"
-          ]
-        },
-        {
-          "factor_id": "F05_FOREIGN_FLOW",
-          "relation": "candidate_driver",
-          "direction": "negative",
-          "confidence": "medium",
-          "evidence_type": "observed",
-          "event_window": "during_kr",
-          "event_at": "2026-12-24T15:30:00+09:00",
-          "new_or_repeated": "new",
-          "reason": "외국인이 하루 만에 순매도로 전환하며 SK하이닉스를 1,603억원 순매도해(삼성전자 보통주 -958억원보다 1.67배 큰 규모), 시초가 +2.04% 급등 출발 후 장중 -1.92% 하락 반납의 주된 수급 압력으로 작용했다.",
-          "counterevidence": "기관 순매수(+4,577억원)가 외국인 순매도(-1,603억원)를 2.85배 웃돌았고 전일 SK하이닉스 ADR도 +1.72% 반등해 외국인 매도만으로 오후 정체를 전부 설명하기보다 피지컬 AI(현대차 +3.16%·LG전자 +5.5%) 순환매와 직전 MU 약세(-0.37%) 영향이 복합됐다.",
-          "source_ids": [
-            "KR24_ETODAY_CLOSE",
-            "US23_EINFOMAX_STOCK"
-          ]
-        },
-        {
-          "factor_id": "F13_CORPORATE",
-          "relation": "candidate_driver",
-          "direction": "mixed",
-          "confidence": "medium",
-          "evidence_type": "observed",
-          "event_window": "pre_kr_open",
-          "event_at": "2026-12-24T08:46:00+09:00",
-          "new_or_repeated": "new",
-          "reason": "개장 전 SK하이닉스가 내년 1년간 외부 전문 운용사 AI·반도체 펀드에 최대 100억달러(약 13조4천억원) 출자를 결정했다고 공시('주주환원 재원 영향 없음' 명시)했고, 11:26 KST 대법원이 최태원 SK그룹 회장의 이혼소송 재상고를 기각해 9년여 지배구조·지분 리스크가 해소됐다.",
-          "counterevidence": "장 마감 뒤(15:37 KST)에는 강남 옛 르메르디앙호텔 부지 매입 소식까지 이어졌으나 당일 주가는 +0.08%에 그쳐 대규모 현금·자본 배분 뉴스가 즉각적인 주가 재평가로 연결되진 않았다.",
-          "source_ids": [
-            "KR24_EINFOMAX_FUND13",
-            "KR24_EINFOMAX_DIVORCE",
-            "KR24_EINFOMAX_HOTEL"
-          ]
-        },
-        {
-          "factor_id": "F01_US_SEMI",
-          "relation": "countervailing",
-          "direction": "mixed",
-          "confidence": "medium",
-          "evidence_type": "reported_interpretation",
-          "event_window": "after_kr_close",
-          "event_at": "2026-12-25T03:43:00+09:00",
-          "new_or_repeated": "repeated",
-          "reason": "직전 12/23 미국장에서 NVDA(+4.36%)·SK하이닉스 ADR(+1.72%) 반등에도 마이크론(MU -0.37%)만 소외됐고, 12/24 미국 조기폐장에서도 트럼프 대통령의 수출통제법 서명 선언 여파로 SOX -0.90%·MU -1.41%($760.19) 추가 하락이 발생해 연휴 후 차기 KRX 부담이 이어졌다.",
-          "counterevidence": "12/25 11:54 KST 트럼프 대통령이 법안 세부사항이 대통령 재량에 달렸다고 한발 물러섰고 DXY가 106.11로 약세 전환해 전면 규제 충격은 일부 중화될 수 있다.",
-          "source_ids": [
-            "US23_EINFOMAX_STOCK",
-            "US24_EINFOMAX_STOCK",
-            "US24_EINFOMAX_SIGN",
-            "US25_EINFOMAX_FLEX"
-          ]
-        }
-      ],
-      "features": [
-        {
-          "id": "SKH_FOREIGN_NET",
-          "value": -1603.0,
-          "unit": "krw_100m",
-          "session_date": "2026-12-24",
-          "observed_at": "2026-12-24T15:30:00+09:00",
-          "available_at": "2026-12-24T17:00:00+09:00",
-          "status": "reported",
-          "source_ids": [
-            "KR24_ETODAY_CLOSE"
-          ],
-          "predetermined": false,
-          "note": "이투데이 마감 보도 기준 SK하이닉스 외국인 -1,603억원 순매도(하루 만에 매도 전환)."
-        },
-        {
-          "id": "SKH_INSTITUTION_NET",
-          "value": 4577.0,
-          "unit": "krw_100m",
-          "session_date": "2026-12-24",
-          "observed_at": "2026-12-24T15:30:00+09:00",
-          "available_at": "2026-12-24T17:00:00+09:00",
-          "status": "reported",
-          "source_ids": [
-            "KR24_ETODAY_CLOSE"
-          ],
-          "predetermined": false,
-          "note": "이투데이 마감 보도 기준 SK하이닉스 기관 +4,577억원 순매수(23~24일 이틀 합산 +6,343억원)."
-        }
-      ],
-      "next_checks": [
-        "12/28(월) KRX에서 미국 MU 이틀 연속 약세(-0.37% → -1.41%) 및 DDR5 현물가 4일째 하락(-0.67%, $49.167) 소화 여부",
-        "13조4천억 외부 AI·반도체 펀드 출자와 트럼프 수출통제법 서명 후 행정부 재량 범위 구체화 모니터링"
-      ]
-    }
-  ],
-  "cross_stock_comparison": "12/24 KRX에서 기관은 삼성전자(+5,540억)와 SK하이닉스(+4,577억)를 합산 1조원 넘게 동반 순매수(이틀 누적 1조4,300억대)했지만, 주가는 삼성전자 +1.60%(183,700원) vs SK하이닉스 +0.08%(1,178,000원)로 +1.52%p 격차가 벌어졌다. 외국인 순매도 강도가 SK하이닉스(-1,603억)에 삼성전자(-958억, 우선주 -533억)보다 더 집중됐고, 전날 미국장 MU 약보합(-0.37%)으로 메모리 업종 부담이 남았으며, 삼성전자가 연말 배당기준일(12/28 매수 시한) 수급과 미래대응기금 시총 1위 집중 수혜를 받은 반면 SK하이닉스는 13조4천억 외부 출자·총수 소송 해소 이벤트에도 시초가 +2.04% 급등을 지키지 못했다. 차기 12/24 미국 조기폐장에서도 NVDA +0.72% vs MU -1.41%로 메모리 약세가 이어져 연휴 뒤에도 두 종목 간 차별화 지속 여부가 핵심이다.",
-  "shorts_candidates": [
-    {
-      "hook": "기관이 이틀간 삼성전자·SK하이닉스를 1조 4천억 넘게 쓸어 담았는데, SK하이닉스는 또 제자리(+0.08%)로 끝났습니다.",
-      "why_surprising": "12/24 KRX에서 미·중 무역휴전 6개월 연장과 기관의 삼성전자 +5,540억·SK하이닉스 +4,577억 집중 매수가 겹치며 SK하이닉스도 +2.04%(120만1천원)로 힘차게 출발했지만, 하루 만에 변심한 외국인이 SK하이닉스(-1,603억)를 더 집중 매도하면서 장중 상승분을 거의 다 반납(+0.08%)해 삼성전자(+1.60%)와 이틀 연속 1.5%p 안팎 벌어졌다.",
-      "verified_facts": "12/24 KRX 종가: 삼성전자 183,700원(+1.60%, 기관 +5,540억·외국인 -958억), SK하이닉스 1,178,000원(+0.08%, 시가 +2.04% 후 장중 -1.92%, 기관 +4,577억·외국인 -1,603억). 코스피 +0.44%(5,246.43), 거래대금 10조4,000억원 연중 최저. SK하이닉스 13조4천억 AI·반도체 펀드 출자 공시.",
-      "caveat": "단 1거래일의 장중 변동과 수급 집계 결과이며, 연말 배당기준일 수급 차이와 현대차·로봇 등 피지컬 AI 순환매가 겹쳤다. 투자 권유가 아니다.",
-      "next_check": "12/28(월) 연휴 후 개장 시 12/24 미국 조기폐장 SOX -0.90%·MU -1.41% 반영 여부",
+      "id": "F12_POLICY",
+      "direction": "negative",
+      "relation": "background",
+      "confidence": "medium",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-25T18:15:00+09:00",
+      "new_or_repeated": "repeated",
+      "reason": "성탄절 휴장 중 개장한 일본(닛케이 -0.61%)과 중국(선전 -2.09%·반도체 소재/장비 장중 -4% 급락)이 트럼프 대통령의 대중 반도체 수출통제 현대화법 서명 예고 여파로 동반 하락해 12/28 아시아 반도체 심리 부담이 확인됐다.",
+      "counterevidence": "트럼프 대통령이 법안 세부사항 상당 부분이 대통령 재량에 달렸다고 언급해(12/25 11:54 KST) 실제 집행 강도와 중국 기존 팹 예외 적용 범위에 따라 영향이 달라질 수 있다.",
       "source_ids": [
-        "KR24_ETODAY_CLOSE",
-        "KR24_EINFOMAX_CLOSE",
-        "KR24_EINFOMAX_FUND13"
+        "US25_EF_CN_CLOSE",
+        "US25_EF_JP_CLOSE"
       ]
     },
     {
-      "hook": "하루 만에 말을 바꾼 트럼프: '무역전쟁 우려'라던 반도체 통제법 서명 선언에, 산타랠리 속 반도체만 홀로 빠졌습니다.",
-      "why_surprising": "12/23에는 트럼프 대통령이 WSJ에 대중 반도체 통제법이 무역전쟁을 부른다며 거부권을 시사해 SOX +1.74%·엔비디아 +4.36% 반등과 코스피 상승을 이끌었지만, 24일 미·중 무역휴전 6개월 연장과 같은 날 성탄이브 조기폐장 막판 NBC 인터뷰에서 '서명하겠다'고 급선회해 나스닥 +0.63% 속 SOX -0.90%·마이크론 -1.41%로 반도체만 소외됐다.",
-      "verified_facts": "12/24 미국 조기폐장(13:00 ET = 12/25 03:00 KST): 다우 +0.86%, S&P500 +0.71%, 나스닥 +0.63% vs SOX -0.90%, MU -1.41%, AMD -1.34%, TSM -0.50%, NVDA +0.72%. 12/25 07:24 KST 주미 중국대사관 경고 성명 리트윗. 12/25 11:54 KST 트럼프 '세부 사항은 대통령 재량' 발언.",
-      "caveat": "법안 시행 세칙이 행정부 재량으로 조율될 수 있어 실제 기업 영향은 최종 서명문과 시행령에 달려 있으며, 12/25 한·미 증시 휴장 상태다.",
-      "next_check": "12/28(월) KRX 개장 전 트럼프 대통령 최종 서명 여부 및 중국 측 추가 대응 수위 확인",
+      "id": "F04_FX",
+      "direction": "mixed",
+      "relation": "background",
+      "confidence": "low",
+      "evidence_type": "observed",
+      "event_window": "after_kr_close",
+      "event_at": "2026-12-25T23:26:00+09:00",
+      "new_or_repeated": "new",
+      "reason": "국민연금 전략적 환헤지 및 한은과의 650억달러 FX 스와프 1년 연장이 원화 안정 요인인 반면, 25일 야간 서울환시에서는 한산한 거래 속 1,337.00원으로 12/24 주간 종가(1,335.40원) 대비 소폭 올랐다.",
+      "counterevidence": "성탄절 주간 거래량이 '제로'였고 야간 체결도 극히 적어 연휴 이후 정상 장세의 방향성으로 해석하기 어렵다.",
       "source_ids": [
-        "US23_EINFOMAX_STOCK",
-        "US24_EINFOMAX_SIGN",
-        "US24_EINFOMAX_STOCK",
-        "US25_EINFOMAX_CN",
-        "US25_EINFOMAX_FLEX"
+        "KR25_EF_NPS_CAP",
+        "KR25_EF_FX_NIGHT",
+        "KR25_EF_FX_CLOSE"
       ]
     }
   ],
+  "shorts_candidates": [],
   "sources": [
     {
-      "id": "US23_EINFOMAX_STOCK",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451117",
-      "title": "[뉴욕증시] 트럼프 반도체 규제 제동에 랠리 재개…3대 지수↑ | 연합인포맥스",
+      "id": "KR25_EF_NPS_CAP",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451329",
+      "title": "국민연금 내년 국내주식 투자상한 28.8%→26.8% 축소 | 연합인포맥스",
       "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T06:29:00+09:00",
+      "published_at": "2026-12-25T12:59:00+09:00",
       "source_type": "news_wire"
     },
     {
-      "id": "US23_EINFOMAX_OIL",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451120",
-      "title": "[뉴욕유가] 이란 관련 당장 계획 無 트럼프 발언에 급락…WTI 3.6%↓ | 연합인포맥스",
+      "id": "US25_EF_JP_CLOSE",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451332",
+      "title": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합 | 연합인포맥스",
       "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T07:08:00+09:00",
+      "published_at": "2026-12-25T17:42:00+09:00",
       "source_type": "news_wire"
     },
     {
-      "id": "US23_EINFOMAX_BOND",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451132",
-      "title": "[뉴욕채권] 국채가 소폭 약세…증시 반등 속 美 물가 우려 지속 | 연합인포맥스",
+      "id": "KR25_EF_FX_CLOSE",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451333",
+      "title": "[외환-마감] 성탄절 환시는 개점휴업…거래 제로 | 연합인포맥스",
       "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T08:15:00+09:00",
+      "published_at": "2026-12-25T17:54:00+09:00",
       "source_type": "news_wire"
     },
     {
-      "id": "US23_EINFOMAX_FX",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451135",
-      "title": "[뉴욕환시] 달러, 물가 압력·성장 호조에 강세…장중 상승폭 축소 | 연합인포맥스",
+      "id": "US25_EF_CN_CLOSE",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451334",
+      "title": "[중국증시-마감] 트럼프의 칩 통제법 서명 예고에 하락…선전 2%대↓ | 연합인포맥스",
       "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T08:25:00+09:00",
+      "published_at": "2026-12-25T18:15:00+09:00",
       "source_type": "news_wire"
     },
     {
-      "id": "US23_EINFOMAX_WATCH",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451146",
-      "title": "[뉴욕마켓워치] 물가 불안에도 산타 랠리 다시 시동…주식·달러↑채권↓ | 연합인포맥스",
+      "id": "KR25_EF_FX_NIGHT",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451335",
+      "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대 | 연합인포맥스",
       "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T08:47:00+09:00",
+      "published_at": "2026-12-25T23:26:00+09:00",
       "source_type": "news_wire"
     },
     {
-      "id": "KR24_EINFOMAX_TRUCE",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451144",
-      "title": "베선트·그리어 미·중 무역 휴전 내년 7월까지 6개월 연장 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T08:45:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_EINFOMAX_FUND13",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451145",
-      "title": "SK하이닉스, 여윳돈 13조원 AI·반도체에 굴린다(종합) | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T08:46:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_EINFOMAX_FX_MORN",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451169",
-      "title": "[외환] 强달러에도 위험선호·유가 급락…1,330원대 중후반 복귀 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T09:26:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_EINFOMAX_DIVORCE",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451209",
-      "title": "9년 이혼 소송 털어낸 최태원…AI·반도체 경영에 전념 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T11:26:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_EINFOMAX_FUND",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451252",
-      "title": "미래대응기금 효과에 코스피 상승세 지속…기관 1조원대 순매수 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T14:59:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_EINFOMAX_HOTEL",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451258",
-      "title": "SK하이닉스, 르메르디앙호텔 부지 매입…강남 신사옥 짓는다 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T15:37:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_EINFOMAX_CLOSE",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451262",
-      "title": "[증시-마감] 코스피, 0.44% 상승한 5,246.43 마감…미래대응기금 호재 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T16:08:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_ETODAY_CLOSE",
-      "url": "https://www.etoday.co.kr/news/view/2665257",
-      "title": "반도체 산타 왔다?…외국인 하루 만의 변심에 반쪽 선물 그친 코스피 | 이투데이",
-      "publisher": "이투데이",
-      "published_at": "2026-12-24T17:00:00+09:00",
-      "source_type": "news"
-    },
-    {
-      "id": "KR24_EINFOMAX_FX",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451286",
-      "title": "[외환-마감] 산타 대신 네고…성탄절 앞두고 1,330원대서 하락 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T18:07:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_EINFOMAX_BOND",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451291",
-      "title": "[채권-마감] 연휴 전 미래대응기금·외국인 수급 영향…국고 3년 0.7bp↓ | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-24T18:37:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "MEM24_DRAMEXCHANGE",
+      "id": "MEM25_DRAMEXCHANGE",
       "url": "https://www.dramexchange.com/",
-      "title": "DRAMeXchange DRAM Spot Price & DXI (Dec.24 2026 18:10 GMT+8)",
+      "title": "DRAMeXchange DRAM Spot Price & DXI (latest update Dec.24 2026 18:10 GMT+8)",
       "publisher": "DRAMeXchange (TrendForce)",
       "published_at": "2026-12-24T19:10:00+09:00",
       "source_type": "market_data"
-    },
-    {
-      "id": "US24_EINFOMAX_SIGN",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451302",
-      "title": "트럼프, 대중 반도체 수출통제법 서명키로…거부권 행사 안해(상보) | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T03:18:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "US24_EINFOMAX_STOCK",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451303",
-      "title": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T03:43:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "US24_EINFOMAX_OIL",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451304",
-      "title": "[뉴욕유가] 트럼프 이란 신중론 속 혼조…WTI 0.44%↓ | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T04:04:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "US24_EINFOMAX_BOND",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451306",
-      "title": "[뉴욕채권] 국채가 보합권 혼조…휴장 앞두고 제한적 움직임 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T06:50:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "US25_EINFOMAX_CN",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451312",
-      "title": "주미 中대사관, 트럼프 반도체법 서명 표명에 경고 리트윗(상보) | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T07:24:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "US24_EINFOMAX_FX",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451317",
-      "title": "[뉴욕환시] 달러 약세…산타 랠리 속 美中 무역 휴전 연장에 위안 강세 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T08:13:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "US25_EINFOMAX_BONUS",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451320",
-      "title": "삼전·하닉 성과급만 60조원 전망…달러 얼마나 풀까 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T09:20:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "US24_EINFOMAX_FX_KR",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451321",
-      "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T09:41:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "US25_EINFOMAX_FLEX",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451324",
-      "title": "트럼프 칩 통제법 세부 사항 대통령에 달려 | 연합인포맥스",
-      "publisher": "연합인포맥스",
-      "published_at": "2026-12-25T11:54:00+09:00",
-      "source_type": "news_wire"
-    },
-    {
-      "id": "KR24_HK_005930",
-      "url": "https://markets.hankyung.com/stock/005930",
-      "title": "삼성전자 (005930) 시세 | 한국경제 마켓",
-      "publisher": "한국경제",
-      "published_at": "2026-12-24T15:30:00+09:00",
-      "source_type": "market_quote"
-    },
-    {
-      "id": "KR24_HK_000660",
-      "url": "https://markets.hankyung.com/stock/000660",
-      "title": "SK하이닉스 (000660) 시세 | 한국경제 마켓",
-      "publisher": "한국경제",
-      "published_at": "2026-12-24T15:30:00+09:00",
-      "source_type": "market_quote"
-    },
-    {
-      "id": "Q_KR_005930",
-      "url": "https://finance.yahoo.com/quote/005930.KS/",
-      "title": "Yahoo Finance 005930.KS",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-24T15:30:00+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_KR_000660",
-      "url": "https://finance.yahoo.com/quote/000660.KS/",
-      "title": "Yahoo Finance 000660.KS",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-24T15:30:00+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_SOX",
-      "url": "https://finance.yahoo.com/quote/%5ESOX/",
-      "title": "Yahoo Finance ^SOX quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T04:15:59+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_SOXX_ETF",
-      "url": "https://finance.yahoo.com/quote/SOXX/",
-      "title": "Yahoo Finance SOXX quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:00:00+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_NASDAQ_COMPOSITE",
-      "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "title": "Yahoo Finance ^IXIC quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T04:15:59+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_SP500",
-      "url": "https://finance.yahoo.com/quote/%5EGSPC/",
-      "title": "Yahoo Finance ^GSPC quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:41:06+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_DOW",
-      "url": "https://finance.yahoo.com/quote/%5EDJI/",
-      "title": "Yahoo Finance ^DJI quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:50:51+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_NVDA",
-      "url": "https://finance.yahoo.com/quote/NVDA/",
-      "title": "Yahoo Finance NVDA quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:00:00+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_MU",
-      "url": "https://finance.yahoo.com/quote/MU/",
-      "title": "Yahoo Finance MU quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:00:01+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_AMD",
-      "url": "https://finance.yahoo.com/quote/AMD/",
-      "title": "Yahoo Finance AMD quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:00:01+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_AVGO",
-      "url": "https://finance.yahoo.com/quote/AVGO/",
-      "title": "Yahoo Finance AVGO quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:00:01+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_TSM",
-      "url": "https://finance.yahoo.com/quote/TSM/",
-      "title": "Yahoo Finance TSM quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:00:02+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_VIX",
-      "url": "https://finance.yahoo.com/quote/%5EVIX/",
-      "title": "Yahoo Finance ^VIX quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:15:00+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_DXY",
-      "url": "https://finance.yahoo.com/quote/DX-Y.NYB/",
-      "title": "Yahoo Finance DX-Y.NYB quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T08:04:34+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_TNX",
-      "url": "https://finance.yahoo.com/quote/%5ETNX/",
-      "title": "Yahoo Finance ^TNX quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T04:59:54+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_WTI",
-      "url": "https://finance.yahoo.com/quote/CL%3DF/",
-      "title": "Yahoo Finance CL=F quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T03:44:59+09:00",
-      "source_type": "market_data_api"
-    },
-    {
-      "id": "Q_USDKRW",
-      "url": "https://finance.yahoo.com/quote/KRW%3DX/",
-      "title": "Yahoo Finance KRW=X quote chart",
-      "publisher": "Yahoo Finance",
-      "published_at": "2026-12-25T12:04:30+09:00",
-      "source_type": "market_data_api"
     }
   ],
   "limitations": [
-    "금일 2026-12-25(금)은 성탄절 한·미 증시 휴장일이며 12:13 KST 이후 지연 실행으로 실제 조사 시각을 as_of에 기록했다. 직전 완료 KRX 세션은 2026-12-24(목)이다.",
-    "12/24 KRX 코스피 전체 수급은 연합인포맥스 마감 집계(외국인 -4,073억·기관 +1조5,423억·개인 -1조1,799억)를 주 수치로 두고 이투데이 17:00 마감 보도(외국인 -3,937억·기관 +1조7,874억)와의 집계 범위·시점 차이를 병기했다. 종목별 수급(삼성전자 기관 +5,540억/외인 -958억, SK하이닉스 기관 +4,577억/외인 -1,603억)은 이투데이 보도 기준이다.",
-    "12/24 KRX 거래량은 한국경제 정규장 표기(삼성전자 11,210,688주·SK하이닉스 1,769,312주)를 주 수치로 사용했으며 Yahoo 1d(12,222,643주·1,819,439주) 및 5분봉 합산(9,168,521주·1,547,056주)과 집계 범위 차이가 있다.",
-    "12/24 KRX 마감 뒤 발생한 르메르디앙 부지 매입 보도(15:37 KST), DDR5 현물가 -0.67%($49.167, 19:10 KST), 12/24 미국 조기폐장(13:00 ET = 12/25 03:00 KST) 결과 및 트럼프 대통령 수출통제법 서명 선회·중국 대사관 경고·대통령 재량 언급(12/25 03:18~11:54 KST)은 모두 12/24 KRX 원인에서 제외하고 12/28 이후 신호로만 분리했다.",
-    "신규 DRAM 월간 계약가격 발표가 없어 DRAM_CONTRACT_CHANGE는 null로 남겼다.",
-    "요인 순위는 근거 기반 편집 판단이며 주가 기여율이나 인과효과 추정치가 아니다."
+    "12/25(금) 성탄절 한·미 동시 휴장 및 12/26(토) 주말 휴장으로 새 국내 정규장이 없어 equities=[] 및 status=no_new_session으로 기록하고 누적 31거래일·62행을 유지했다.",
+    "12/25 서울 외환시장 주간 거래는 체결 없이 전일 야간 종가(1,334.10원)로 대체 고시됐으며 야간 체결도 극히 제한적이었다.",
+    "DRAMeXchange 신규 현물 업데이트 및 DRAM 월간 계약가격 발표는 없어 DRAM_CONTRACT_CHANGE는 null로 남겼다."
   ]
 }
